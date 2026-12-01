@@ -16,10 +16,7 @@ Fundstelle
 :   BGBl I: 2016, 2879
 
 Zuletzt geändert durch
-:   Art. 51 G v. 23.6.2021 I 1858
-
-Änderung durch
-:   Art. 1 G v. 20.7.2026 I Nr. 214 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 1 G v. 20.7.2026 I Nr. 214
 
 [^F796193_01_BJNR287910016]:     Dieses Gesetz dient der Umsetzung der Richtlinie 2014/30/EU des
     Europäischen Parlaments und des Rates vom 26. Februar 2014 zur

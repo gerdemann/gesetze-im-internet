@@ -16,10 +16,7 @@ Fundstelle
 :   BGBl I: 2017, 1947
 
 Zuletzt geändert durch
-:   Art. 1 G v. 6.5.2024 I Nr. 148
-
-Änderung durch
-:   Art. 2 G v. 20.7.2026 I Nr. 214 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 2 G v. 20.7.2026 I Nr. 214
 
 [^F798863_01_BJNR194710017]:     Dieses Gesetz dient der Umsetzung der Richtlinie 2014/53/EU des
     Europäischen Parlaments und des Rates vom 16. April 2014 über die

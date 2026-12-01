@@ -13,7 +13,7 @@ Ausfertigungsdatum
 :   2026-03-11
 
 Fundstelle
-:   BGBl. I: 2026, Nr. 67, 2 (Nr. 115)
+:   BGBl. I: 2026, Nr. 67, 2 (2026 I Nr. 115)
 
 Stand: Ersetzt V 2030-7-3-1 v. 12.2.2009 I 284 (BLV 2009)
 

@@ -1,46 +1,41 @@
 ---
 Title: Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes
-jurabk: BImSchV 4 2013
+jurabk: BImSchV 4 2026
 layout: default
-origslug: BJNR097310013
-slug: bimschv_4_2013
+origslug: BJNR1600B0026
+slug: bimschv_4_2026
 
 ---
 
-# Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (BImSchV 4 2013)
+# Vierte Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (BImSchV 4 2026)
 
 Ausfertigungsdatum
-:   2013-05-02
+:   2026-11-19
 
 Fundstelle
-:   BGBl I: 2013, 973 (3756)
+:   BGBl. I: 2026, Nr. 352, 2
 
-Neugefasst durch
-:   Bek. v. 31.5.2017 I 1440;
-
-Zuletzt geändert durch
-:   Art. 1 V v. 12.11.2024 I Nr. 355
-
+Stand: Ersetzt V 2129-8-4-3 v. 2.5.2013 I 973 (3756) (BImSchV 4 2013)
 
 ## § 1 Genehmigungsbedürftige Anlagen
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2013/BJNR097310013.html#BJNR097310013BJNE000102116)
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000100000)
 
 (1) Die Errichtung und der Betrieb der im Anhang 1 genannten Anlagen
-bedürfen einer Genehmigung, soweit den Umständen nach zu erwarten ist,
+bedürfen einer Genehmigung, wenn den Umständen nach zu erwarten ist,
 dass sie länger als während der zwölf Monate, die auf die
 Inbetriebnahme folgen, an demselben Ort betrieben werden. Für die in
 Nummer 8 des Anhangs 1 genannten Anlagen, ausgenommen Anlagen zur
-Behandlung am Entstehungsort, gilt Satz 1 auch, soweit sie weniger als
-während der zwölf Monate, die auf die Inbetriebnahme folgen, an
-demselben Ort betrieben werden sollen. Für die in den Nummern 2.10.2,
-7\.4, 7.5, 7.25, 7.28, 9.1, 9.3 und 9.11 des Anhangs 1 genannten
-Anlagen gilt Satz 1 nur, soweit sie gewerblichen Zwecken dienen oder
-im Rahmen wirtschaftlicher Unternehmungen verwendet werden. Hängt die
-Genehmigungsbedürftigkeit der im Anhang 1 genannten Anlagen vom
-Erreichen oder Überschreiten einer bestimmten Leistungsgrenze oder
-Anlagengröße ab, ist jeweils auf den rechtlich und tatsächlich
-möglichen Betriebsumfang der durch denselben Betreiber betriebenen
-Anlage abzustellen.
+Behandlung am Entstehungsort und Anlagen zur zeitweiligen Lagerung von
+nicht gefährlichem Gleisschotter, gilt Satz 1 auch, wenn sie weniger
+als 12 Monate ab Inbetriebnahme an demselben Ort betrieben werden
+sollen. Für die in den Nummern 2.10.2, 7.5, 7.6, 7.7, 7.23, 7.26, 9.1,
+9\.3 und 9.11 des Anhangs 1 genannten Anlagen gilt Satz 1 nur, wenn sie
+gewerblichen Zwecken dienen oder im Rahmen wirtschaftlicher
+Unternehmungen verwendet werden. Hängt die Genehmigungsbedürftigkeit
+der im Anhang 1 genannten Anlagen vom Erreichen oder Überschreiten
+einer bestimmten Leistungsgrenze oder Anlagengröße ab, ist jeweils auf
+den rechtlich und tatsächlich möglichen Betriebsumfang der durch
+denselben Betreiber betriebenen Anlage abzustellen.
 
 (2) Das Genehmigungserfordernis erstreckt sich auf alle vorgesehenen
 
@@ -67,12 +62,13 @@ Anlage abzustellen.
 
 
 
-(3) Die im Anhang 1 bestimmten Voraussetzungen sind auch erfüllt, wenn
-mehrere Anlagen derselben Art in einem engen räumlichen und
-betrieblichen Zusammenhang stehen (gemeinsame Anlage) und zusammen die
-maßgebenden Leistungsgrenzen oder Anlagengrößen erreichen oder
-überschreiten werden. Ein enger räumlicher und betrieblicher
-Zusammenhang ist gegeben, wenn die Anlagen
+(3) Die in Anhang 1 bestimmten Voraussetzungen für die
+Genehmigungsbedürftigkeit sind auch erfüllt, wenn mehrere Anlagen
+derselben Art in einem engen räumlichen und betrieblichen Zusammenhang
+stehen (gemeinsame Anlage) und zusammen die maßgebenden
+Leistungsgrenzen oder Anlagengrößen erreichen oder überschreiten
+werden. Ein enger räumlicher und betrieblicher Zusammenhang ist
+gegeben, wenn die Anlagen
 
 1.  auf demselben Betriebsgelände liegen,
 
@@ -109,7 +105,7 @@ Gefahrenabwehr sichergestellt hat.
 
 
 ## § 2 Zuordnung zu den Verfahrensarten
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2013/BJNR097310013.html#BJNR097310013BJNE000201116)
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000200000)
 
 (1) Das Genehmigungsverfahren wird durchgeführt nach
 
@@ -119,14 +115,17 @@ Gefahrenabwehr sichergestellt hat.
         gekennzeichnet sind,
 
 
-    b)  Anlagen, die sich aus in Spalte c des Anhangs 1 mit dem Buchstaben G
+    b)  Anlagen, die sich aus in Spalte c des Anhang 1 mit dem Buchstaben G
         und dem Buchstaben V gekennzeichneten Anlagen zusammensetzen,
 
 
     c)  Anlagen, die in Spalte c des Anhangs 1 mit dem Buchstaben V
-        gekennzeichnet sind und zu deren Genehmigung nach den §§ 3a bis 3f des
-        Gesetzes über die Umweltverträglichkeitsprüfung eine
-        Umweltverträglichkeitsprüfung durchzuführen ist,
+        gekennzeichnet sind und zu deren Genehmigung eine
+        Umweltverträglichkeitsprüfung nach dem Gesetz über die
+        Umweltverträglichkeitsprüfung in der Fassung der Bekanntmachung vom
+        18\. März 2021 (BGBl. I S. 540), das zuletzt durch Artikel 5 des
+        Gesetzes vom 13. Oktober 2026 (BGBl. 2026 I Nr. 304) geändert worden
+        ist, in der jeweils geltenden Fassung, durchzuführen ist,
 
 
 
@@ -142,9 +141,9 @@ Soweit die Zuordnung zu den Genehmigungsverfahren von der
 Leistungsgrenze oder Anlagengröße abhängt, gilt § 1 Absatz 1 Satz 4
 entsprechend.
 
-(2) Kann eine Anlage vollständig verschiedenen Anlagenbezeichnungen im
-Anhang 1 zugeordnet werden, so ist die speziellere Anlagenbezeichnung
-maßgebend.
+(2) Kann eine Anlage vollständig verschiedenen Anlagenbezeichnungen
+aus Anhang 1 zugeordnet werden, so ist die speziellere
+Anlagenbezeichnung maßgebend.
 
 (3) Für in Spalte c des Anhangs 1 mit dem Buchstaben G gekennzeichnete
 Anlagen, die ausschließlich oder überwiegend der Entwicklung und
@@ -153,13 +152,13 @@ dienen (Versuchsanlagen), wird das vereinfachte Verfahren
 durchgeführt, wenn die Genehmigung für einen Zeitraum von höchstens
 drei Jahren nach Inbetriebnahme der Anlage erteilt werden soll; dieser
 Zeitraum kann auf Antrag um höchstens ein Jahr verlängert werden. Satz
-1 ist auf Anlagen der Anlage 1 (Liste „UVP-pflichtige Vorhaben“) zum
-Gesetz über die Umweltverträglichkeitsprüfung nur anzuwenden, soweit
-nach den Vorschriften dieses Gesetzes keine
-Umweltverträglichkeitsprüfung durchzuführen ist. Soll die Lage, die
-Beschaffenheit oder der Betrieb einer nach Satz 1 genehmigten Anlage
-für einen anderen Entwicklungs- oder Erprobungszweck geändert werden,
-ist ein Verfahren nach Satz 1 durchzuführen.
+1 ist auf Anlagen der Anlage 1 zum Gesetz über die
+Umweltverträglichkeitsprüfung nur anzuwenden, soweit nach den
+Vorschriften dieses Gesetzes keine Umweltverträglichkeitsprüfung
+durchzuführen ist. Soll die Lage, die Beschaffenheit oder der Betrieb
+einer nach Satz 1 genehmigten Versuchsanlage für einen anderen
+Entwicklungs- oder Erprobungszweck geändert werden, so ist ein
+Verfahren nach Satz 1 durchzuführen.
 
 (4) Wird die für die Zuordnung zu einer Verfahrensart maßgebende
 Leistungsgrenze oder Anlagengröße durch die Errichtung und den Betrieb
@@ -170,33 +169,86 @@ Leistung oder Größe entspricht.
 
 
 ## § 3 Anlagen nach der Industrieemissions-Richtlinie
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2013/BJNR097310013.html#BJNR097310013BJNE000301116)
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000300000)
 
 Anlagen nach Artikel 10 in Verbindung mit Anhang I der Richtlinie
-2010/75/EU des Europäischen Parlaments und des Rates vom 24. November
-2010 über Industrieemissionen (integrierte Vermeidung und Verminderung
-der Umweltverschmutzung) (Neufassung) (ABl. L 334 vom 17.12.2010, S.
-17) sind Anlagen, die in Spalte d des Anhangs 1 mit dem Buchstaben E
-gekennzeichnet sind.
+2010/75/EU in der Fassung vom 24. April 2024 und Anlagen nach Artikel
+10 in Verbindung mit Nummer 6.6 des Anhangs I der Richtlinie
+2010/75/EU in der Fassung vom 24. November 2010 sind Anlagen, die in
+Spalte d des Anhangs 1 zu dieser Verordnung mit dem Buchstaben E
+gekennzeichnet sind. Ausgenommen sind gemäß § 2 Absatz 3 befristet
+genehmigte Anlagen.
 
 
-## Anhang 1
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2013/BJNR097310013.html#BJNR097310013BJNE000406130)
+## § 4 Schlussvorschriften
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000400000)
 
-(Fundstelle: BGBl. I 2017, 1443 — 1465;
-bzgl. der einzelnen Änderungen vgl. Fußnote)
+(1) Anhang 1 Nummer 3.11 in der ab dem 25. November 2026 geltenden
+Fassung ist erst ab dem Tag anzuwenden, an dem der
+Durchführungsbeschluss der Kommission über BVT-Schlussfolgerungen,
+welche das Schmieden mit Hämmern, deren Schlagenergie 50 Kilojoule pro
+Hammer überschreitet, auch bei einer Wärmeleistung von 20 Megawatt und
+weniger, als Haupttätigkeit umfassen, im Amtsblatt der Europäischen
+Union veröffentlicht wird, spätestens jedoch ab dem 1. September 2034.
+Das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und
+nukleare Sicherheit gibt den Tag der Veröffentlichung im
+Bundesgesetzblatt bekannt. Bis zu dem in Satz 1 genannten Zeitpunkt
+ist Anhang 1 Nummer 3.11 in der am 24. November 2026 geltenden Fassung
+weiter anzuwenden.
+
+(2) Anhang 1 Nummer 3.12 in der ab dem 25. November 2026 geltenden
+Fassung ist erst ab dem Tag anzuwenden, an dem der
+Durchführungsbeschluss der Kommission über BVT-Schlussfolgerungen,
+welche das Schmieden mit Schmiedepressen, deren Leistung 30 Meganewton
+je Presse überschreitet, als Haupttätigkeit umfassen, im Amtsblatt der
+Europäischen Union veröffentlicht wird, spätestens jedoch ab dem 1.
+September 2034. Das Bundesministerium für Umwelt, Klimaschutz,
+Naturschutz und nukleare Sicherheit gibt den Tag der Veröffentlichung
+im Bundesgesetzblatt bekannt.
+
+(3) Anhang 1 Nummer 3.26 in der ab dem 25. November 2026 geltenden
+Fassung ist erst ab dem Tag anzuwenden, an dem der
+Durchführungsbeschluss der Kommission über BVT-Schlussfolgerungen,
+welche die Herstellung von Batterien, mit Ausnahme der alleinigen
+Montage, mit einer Produktionskapazität von 15 000 Tonnen
+Batteriezellen oder mehr pro Jahr, als Haupttätigkeit umfassen, im
+Amtsblatt der Europäischen Union veröffentlicht wird, spätestens
+jedoch ab dem 1. September 2034. Das Bundesministerium für Umwelt,
+Klimaschutz, Naturschutz und nukleare Sicherheit gibt den Tag der
+Veröffentlichung im Bundesgesetzblatt bekannt.
+
+
+## Anhang 1 (zu § 1 Absatz 1 und 3, § 2 Absatz 1 bis 3, den §§ 3 und 4)
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000500000)
+
+(Fundstelle: BGBl. 2026 I Nr. 352, S. 4 - 25)
+
+**Begriff der organischen Lösungsmittel in Nummer 5 und Nummer 10**
+
+Der in Anlagenbeschreibungen unter den Nummern 5.1, 5.10 und 10.8
+verwendete Begriff „organische Lösungsmittel“ bezieht sich auf eine
+organische Verbindung, die bei 293,15 Kelvin einen Dampfdruck von 0,01
+Kilopascal oder mehr hat oder unter den jeweiligen
+Verwendungsbedingungen eine entsprechende Flüchtigkeit aufweist und
+die, ohne sich chemisch zu verändern, allein oder in Kombination mit
+anderen Stoffen Rohstoffe, Produkte oder Abfallstoffe auflöst oder als
+Reinigungsmittel, Dispersionsmittel, Konservierungsmittel, Weichmacher
+oder als Mittel zur Einstellung der Viskosität oder der
+Oberflächenspannung verwendet wird.
 
 **Rohstoffbegriff in Nummer 7**
 
-Der in Anlagenbeschreibungen unter Nummer 7 verwendete Begriff
-„Rohstoff“ gilt unabhängig davon, ob dieser zuvor verarbeitet wurde
+Der in Anlagenbeschreibungen unter Nummer 7 verwendete Begriff des
+Rohstoffs gilt unabhängig davon, ob dieser zuvor verarbeitet wurde
 oder nicht.
 
 **Abfallbegriff in Nummer 8**
 
-Der in den Anlagenbeschreibungen unter den Nummern 8.2 bis 8.15
-verwendete Begriff „Abfall“ betrifft jeweils ausschließlich Abfälle,
-auf die die Vorschriften des Kreislaufwirtschaftsgesetzes Anwendung
+Der in den Anlagenbeschreibungen unter den Nummern 8 verwendete
+Begriff des Abfalls betrifft diejenigen Abfälle, auf die die
+Vorschriften des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012
+(BGBl. I S. 212), das zuletzt durch Artikel 3 des Gesetzes vom 13.
+Oktober 2026 (BGBl. 2026 I Nr. 304) geändert worden ist, Anwendung
 finden.
 
 **Mischungsregel**
@@ -205,54 +257,61 @@ Wird in Anlagenbeschreibungen unter Nummer 7 auf diese Mischungsregel
 Bezug genommen, errechnet sich die Produktionskapazität **P** beim
 Einsatz tierischer und pflanzlicher Rohstoffe wie folgt:
 
-![bgbl1_2017_j1440-1_0010.jpg](bgbl1_2017_j1440-1_0010.jpg)
+![bgbl1_2026_j03520_0010.jpg](bgbl1_2026_j03520_0010.jpg)
 wobei **A** den gewichtsprozentualen Anteil der tierischen Rohstoffe
-an den insgesamt eingesetzten Rohstoffen darstellt.
+an der Produktionskapazität von Fertigerzeugnissen darstellt.
 
 **Legende**
 
-Nr.:
-Ordnungsnummer der Anlagenart
+Nummer:
+
+*    *
+    *   Ordnungsnummer der Anlagenart
+
+
+
 
 Anlagenbeschreibung:
 
-Die vollständige Beschreibung der Anlagenart ergibt sich aus dem
-fortlaufenden Text von der 2. bis zur jeweils letzten Gliederungsebene
-der Ordnungsnummer.
-(z. B. ergibt sich die vollständige Beschreibung der Anlagenart von
-Nummer 1.2.4.1 aus dem fortlaufenden Text der Nummern 1.2, 1.2.4 und
-1\.2.4.1)
+*    *
+    *   Die vollständige Beschreibung der Anlagenart ergibt sich aus dem
+        fortlaufenden Text von der zweiten bis zur jeweils letzten
+        Gliederungsebene der Ordnungsnummer
+        (z. B. ergibt sich die vollständige Beschreibung der Anlagenart von
+        Nummer 1.2.4.1 aus dem fortlaufenden Text der Nummern 1.2, 1.2.4 und
+        1\.2.4.1).
+
+
+
 
 Verfahrensart:
 
 *    *
-    *   **G**:
+    *   **G:**
 
-    *   **G**enehmigungsverfahren gemäß § 10 BImSchG (mit
-        Öffentlichkeitsbeteiligung)
+    *   Genehmigungsverfahren gemäß § 10 des Bundes-Immissionsschutzgesetzes
 
 
 *    *
-    *   **V**:
+    *   **V:**
 
-    *   **V**ereinfachtes Verfahren gemäß § 19 BImSchG (ohne
-        Öffentlichkeitsbeteiligung)
-
+    *   Vereinfachtes Verfahren gemäß § 19 des Bundes-Immissionsschutzgesetzes
 
 
 
-Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
+
+Anlage gemäß Artikel 10 der Richtlinie 2010/75/EU:
 
 *    *
-    *   **E**:
+    *   **E:**
 
-    *   Anlage gemäß § 3
-
-
+    *   Anlagen gemäß § 3
 
 
 
-*    *   Nr.
+
+
+*    *   Nummer
 
     *   Anlagenbeschreibung
 
@@ -309,12 +368,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Kohle, Koks einschließlich Petrolkoks, Kohlebriketts, Torfbriketts,
         Brenntorf, naturbelassenem Holz sowie in der eigenen Produktionsanlage
-        anfallendem gestrichenem, lackiertem oder beschichtetem Holz oder
-        Sperrholz, Spanplatten, Faserplatten oder sonst verleimtem Holz sowie
-        daraus anfallenden Resten, soweit keine Holzschutzmittel aufgetragen
-        oder infolge einer Behandlung enthalten sind und Beschichtungen keine
-        halogenorganischen Verbindungen oder Schwermetalle enthalten,
-        emulgiertem Naturbitumen, Heizölen, ausgenommen Heizöl EL, mit einer
+        anfallendem Holz mit Ausnahme von Holz, das infolge einer Behandlung
+        mit Holzschutzmitteln oder infolge einer Beschichtung
+        halogenorganische Verbindungen oder Schwermetalle enthält, emulgiertem
+        Naturbitumen, Heizölen, ausgenommen Heizöl EL, mit einer
         Feuerungswärmeleistung von 1 Megawatt bis weniger als 50 Megawatt,
 
     *   **V**
@@ -351,7 +408,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   1.2.3
 
-    *   Heizöl EL, Dieselkraftstoff, Methanol, Ethanol, naturbelassenen
+    *   Heizöl EL, Dieselkraftstoffen, Methanol, Ethanol, naturbelassenen
         Pflanzenölen oder Pflanzenölmethylestern, naturbelassenem Erdgas,
         Flüssiggas, Gasen der öffentlichen Gasversorgung oder Wasserstoff mit
         einer Feuerungswärmeleistung von
@@ -403,7 +460,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   1.4.1
 
-    *   Heizöl EL, Dieselkraftstoff, Methanol, Ethanol, naturbelassenen
+    *   Heizöl EL, Dieselkraftstoffen, Methanol, Ethanol, naturbelassenen
         Pflanzenölen, Pflanzenölmethylestern, Koksofengas, Grubengas,
         Stahlgas, Raffineriegas, Synthesegas, Erdölgas aus der
         Tertiärförderung von Erdöl, Klärgas, Biogas, naturbelassenem Erdgas,
@@ -425,7 +482,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   1.4.1.2
 
     *   1 Megawatt bis weniger als 50 Megawatt, ausgenommen
-        Verbrennungsmotoranlagen für Bohranlagen,
+        Verbrennungsmotoranlagen für Bohranlagen und zum Notbetrieb,
 
     *   **V**
 
@@ -465,23 +522,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **1.6**
 
-    *   Anlagen zur Nutzung von Windenergie mit einer Gesamthöhe von mehr als
-        50 Metern und
-
-    *
-    *
-
-*    *   1.6.1
-
-    *   20 oder mehr Windkraftanlagen,
-
-    *   **G**
-
-    *
-
-*    *   1.6.2
-
-    *   weniger als 20 Windkraftanlagen;
+    *   Windenergieanlagen mit einer Gesamthöhe von mehr als 50 Metern;
 
     *   **V**
 
@@ -491,14 +532,15 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   (nicht besetzt)
 
-    *
+    *   ****
+
     *
 
 *    *   **1.8**
 
-    *   Elektroumspannanlagen mit einer Oberspannung von 220 Kilovolt oder
-        mehr einschließlich der Schaltfelder, ausgenommen eingehauste
-        Elektroumspannanlagen;
+    *   Elektroumspann-, Konverter- oder Phasenschieberanlagen mit einer
+        Oberspannung von 220 Kilovolt oder mehr, einschließlich der
+        Schaltfelder, ausgenommen eingehauste Elektroumspannanlagen;
 
     *   **V**
 
@@ -523,9 +565,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **1.11**
 
-    *   Anlagen zur Trockendestillation (z. B. Kokereien, Gaswerke und
-        Schwelereien), insbesondere von Steinkohle oder Braunkohle, Holz, Torf
-        oder Pech, ausgenommen Holzkohlenmeiler;
+    *   Anlagen zur Erzeugung von Koks;
 
     *   **G**
 
@@ -537,7 +577,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Anlagen zur Destillation oder Weiterverarbeitung von Teer oder
         Teererzeugnissen oder von Teer- oder Gaswasser;
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -550,7 +590,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **1.14**
 
-    *   Anlagen zur Vergasung oder Verflüssigung von
+    *   Anlagen zur Vergasung, Verflüssigung oder Pyrolyse von
 
     *
     *
@@ -566,7 +606,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   1.14.2
 
-    *   bituminösem Schiefer mit einem Energieäquivalent von
+    *   bituminösem Schiefer mit einer Brennstoffleistung von
 
     *
     *
@@ -590,10 +630,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   1.14.3
 
-    *   anderen Brennstoffen als Kohle oder bituminösem Schiefer, insbesondere
-        zur Erzeugung von Generator-, Wasser-, oder Holzgas, mit einer
-        Produktionskapazität an Stoffen, entsprechend einem Energieäquivalent
-        von
+    *   anderen Brennstoffen als Kohle oder bituminösem Schiefer, soweit nicht
+        von Nummer 8.2 erfasst, in Anlagen mit einer Brennstoffleistung von
 
     *
     *
@@ -609,7 +647,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   1.14.3.2
 
-    *   1 Megawatt bis weniger als 20 Megawatt;
+    *   weniger als 20 Megawatt, ausgenommen Anlagen mit einer
+        Brennstoffleistung von 100 Kilowatt oder weniger, in denen
+        ausschließlich naturbelassenes Holz eingesetzt wird, und
+        Holzkohlemeiler;
 
     *   **V**
 
@@ -617,9 +658,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **1.15**
 
-    *   Anlagen zur Erzeugung von Biogas, soweit nicht von Nummer 8.6 erfasst,
-        mit einer Produktionskapazität von 1,2 Million Normkubikmetern je Jahr
-        Rohgas oder mehr;
+    *   Anlagen zur Erzeugung von Biogas, soweit nicht von Nummer 8.4.1
+        erfasst, mit einer Produktionskapazität von 1,2 Million
+        Normkubikmetern je Jahr Rohgas oder mehr;
 
     *   **V**
 
@@ -629,6 +670,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zur Aufbereitung von Biogas mit einer Verarbeitungskapazität
         von 1,2 Million Normkubikmetern je Jahr Rohgas oder mehr;
+
+    *   **V**
+
+    *
+
+*    *   **1.17**
+
+    *   Anlagen zur Erzeugung von Methan mit einer Produktionskapazität von
+        bis zu 25 Tonnen Methan je Tag durch die Elektrolyse von Wasser unter
+        Verwendung des Kohlenstoffdioxidanteils von Biogas aus einer
+        Biogasanlage;
 
     *   **V**
 
@@ -650,13 +702,21 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.1.1
 
-    *   10 Hektar oder mehr,
+    *   mehr als 25 Hektar,
 
     *   **G**
 
     *
 
 *    *   2.1.2
+
+    *   10 Hektar bis 25 Hektar,
+
+    *   **V**
+
+    *
+
+*    *   2.1.3
 
     *   weniger als 10 Hektar, soweit Sprengstoffe verwendet werden;
 
@@ -677,15 +737,15 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **2.3**
 
-    *   Anlagen zur Herstellung von Zementklinker oder Zementen mit einer
-        Produktionskapazität von
+    *   Anlagen zur Herstellung von Zementklinker oder Zementen
 
     *
     *
 
 *    *   2.3.1
 
-    *   500 Tonnen oder mehr je Tag,
+    *   mit einer Produktionskapazität von 500 Tonnen oder mehr je Tag, soweit
+        in Drehrohröfen hergestellt,
 
     *   **G**
 
@@ -694,8 +754,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.3.2
 
-    *   50 Tonnen bis weniger als 500 Tonnen je Tag, soweit nicht in
-        Drehrohröfen hergestellt,
+    *   mit einer Produktionskapazität von 50 Tonnen oder mehr je Tag, soweit
+        in anderen als Drehrohröfen hergestellt,
 
     *   **G**
 
@@ -704,7 +764,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.3.3
 
-    *   weniger als 500 Tonnen je Tag, soweit in Drehrohröfen hergestellt,
+    *   mit einer Produktionskapazität von weniger als 500 Tonnen je Tag,
+        soweit in Drehrohröfen hergestellt,
 
     *   **V**
 
@@ -712,8 +773,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.3.4
 
-    *   weniger als 50 Tonnen je Tag, soweit nicht in Drehrohröfen
-        hergestellt;
+    *   mit einer Produktionskapazität von weniger als 50 Tonnen je Tag,
+        soweit in anderen als Drehrohröfen hergestellt,
+
+    *   **V**
+
+    *
+
+*    *   2.3.5
+
+    *   ohne verbundenen Brennprozess (reine Mahlanlagen);
 
     *   **V**
 
@@ -752,7 +821,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.4.2
 
-    *   Bauxit, Gips, Kieselgur, Quarzit oder Ton zu Schamotte;
+    *   Bauxit, Gips, Kieselgur, Quarzit oder Ton zu Schamotte oder Ton zu
+        kalziniertem Ton;
 
     *   **V**
 
@@ -786,9 +856,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **2.8**
 
-    *   Anlagen zur Herstellung von Glas, auch soweit es aus Altglas
-        hergestellt wird, einschließlich Anlagen zur Herstellung von
-        Glasfasern, mit einer Schmelzkapazität von
+    *   Anlagen zur Herstellung von Glas, auch soweit es aus Altglas und
+        Mineralwolle-Recyclingfasern hergestellt wird, einschließlich Anlagen
+        zur Herstellung von Glasfasern, mit einer Schmelzkapazität von
 
     *
     *
@@ -838,9 +908,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   2.10.2
 
-    *   weniger als 75 Tonnen je Tag, soweit der Rauminhalt der Brennanlage 4
-        Kubikmeter oder mehr beträgt oder die Besatzdichte mehr als 100
-        Kilogramm je Kubikmeter Rauminhalt der Brennanlage beträgt,
+    *   2 Tonnen bis weniger als 75 Tonnen je Tag, soweit der Rauminhalt der
+        Brennanlage 4 Kubikmeter oder mehr beträgt oder die Besatzdichte mehr
+        als 100 Kilogramm je Kubikmeter Rauminhalt der Brennanlage beträgt,
         ausgenommen elektrisch beheizte Brennöfen, die diskontinuierlich und
         ohne Abluftführung betrieben werden;
 
@@ -850,8 +920,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **2.11**
 
-    *   Anlagen zum Schmelzen mineralischer Stoffe einschließlich Anlagen zur
-        Herstellung von Mineralfasern mit einer Schmelzkapazität von
+    *   Anlagen zum Schmelzen mineralischer Stoffe, auch soweit diese aus
+        Altglas und Mineralwolle-Recyclingfasern hergestellt werden,
+        einschließlich Anlagen zur Herstellung von Mineralfasern mit einer
+        Schmelzkapazität von
 
     *
     *
@@ -891,8 +963,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zur Herstellung von Formstücken unter Verwendung von Zement
         oder anderen Bindemitteln durch Stampfen, Schocken, Rütteln oder
-        Vibrieren mit einer Produktionskapazität von 10 Tonnen oder mehr je
-        Stunde;
+        Vibrieren mit einer Produktionskapazität von 100 Tonnen oder mehr je
+        Tag;
 
     *   **V**
 
@@ -929,16 +1001,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **3.2**
 
-    *   Anlagen zur Herstellung oder zum Erschmelzen von Roheisen
+    *   Anlagen zur Herstellung von
 
     *
     *
 
 *    *   3.2.1
 
-    *   und zur Weiterverarbeitung zu Rohstahl, bei denen sich Gewinnungs- und
-        Weiterverarbeitungseinheiten nebeneinander befinden und in
-        funktioneller Hinsicht miteinander verbunden sind (Integrierte
+    *   Roheisen und zur Weiterverarbeitung zu Rohstahl, bei denen sich
+        Gewinnungs- und Weiterverarbeitungseinheiten nebeneinander befinden
+        und in funktioneller Hinsicht miteinander verbunden sind (Integrierte
         Hüttenwerke), mit einer Schmelzkapazität von
 
     *
@@ -963,8 +1035,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.2.2
 
-    *   oder Stahl, einschließlich Stranggießen, auch soweit Konzentrate oder
-        sekundäre Rohstoffe eingesetzt werden, mit einer Schmelzkapazität von
+    *   Roheisen oder Stahl, einschließlich Stranggießen, auch soweit
+        Konzentrate oder sekundäre Rohstoffe eingesetzt werden, mit einer
+        Schmelzkapazität von
 
     *
     *
@@ -980,17 +1053,46 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.2.2.2
 
-    *   weniger als 2,5 Tonnen je Stunde;
+    *   weniger als 2,5 Tonnen je Stunde,
 
     *   **V**
 
     *
 
+*    *   3.2.3
+
+    *   direkt reduziertem Eisen mit einer Produktionskapazität von
+
+    *   ****
+
+    *   ****
+
+
+*    *   3.2.3.1
+
+    *   2,5 Tonnen oder mehr je Stunde,
+
+    *   **G**
+
+    *   ****
+
+
+*    *   3.2.3.2
+
+    *   weniger als 2,5 Tonnen je Stunde;
+
+    *   **V**
+
+    *   ****
+
+
 *    *   **3.3**
 
     *   Anlagen zur Herstellung von Nichteisenrohmetallen aus Erzen,
         Konzentraten oder sekundären Rohstoffen durch metallurgische,
-        chemische oder elektrolytische Verfahren;
+        chemische oder elektrolytische Verfahren sowie Anlagen zur Gewinnung
+        von Nichteisenmetallverbindungen aus Stahlwerksstäuben im Drehrohr
+        oder in einer Wirbelschicht;
 
     *   **G**
 
@@ -1000,7 +1102,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   **3.4**
 
     *   Anlagen zum Schmelzen, zum Legieren oder zur Raffination von
-        Nichteisenmetallen mit einer Schmelzkapazität von
+        Nichteisenmetallen, ausgenommen Anlagen zum Schmelzen von
+        Nichteisenmetallen in Gießereien, mit einer Schmelzkapazität von
 
     *
     *
@@ -1028,20 +1131,14 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
             Feinzink und Aluminium in Verbindung mit Kupfer oder Magnesium,
 
 
-        3.  Schmelzanlagen, die Bestandteil von Druck- oder Kokillengießmaschinen
-            sind oder die ausschließlich im Zusammenhang mit einzelnen Druck-
-            oder Kokillengießmaschinen gießfertige Nichteisenmetalle oder
-            gießfertige Legierungen niederschmelzen,
-
-
-        4.  Schmelzanlagen für Edelmetalle oder für Legierungen, die nur aus
+        3.  Schmelzanlagen für Edelmetalle oder für Legierungen, die nur aus
             Edelmetallen oder aus Edelmetallen und Kupfer bestehen,
 
 
-        5.  Schwalllötbäder und
+        4.  Schwalllötbäder und
 
 
-        6.  Heißluftverzinnungsanlagen;
+        5.  Heißluftverzinnungsanlagen;
 
 
 
@@ -1061,7 +1158,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **3.6**
 
-    *   Anlagen zur Umformung von
+    *   Anlagen zur Umformung (einschließlich Wärmebehandlung) von
 
     *
     *
@@ -1075,7 +1172,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.6.1.1
 
-    *   20 Tonnen oder mehr,
+    *   mehr als 20 Tonnen Rohgut,
 
     *   **G**
 
@@ -1084,16 +1181,34 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.6.1.2
 
-    *   weniger als 20 Tonnen,
+    *   20 Tonnen oder weniger Rohgut,
 
     *   **V**
 
-    *
+    *   ****
+
 
 *    *   3.6.2
 
-    *   Stahl durch Kaltwalzen mit einer Bandbreite von 650 Millimetern oder
-        mehr,
+    *   Stahl durch Kaltwalzen mit einer Kapazität je Stunde von
+
+    *   ****
+
+    *
+
+*    *   3.6.2.1
+
+    *   mehr als 10 Tonnen Rohgut,
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   3.6.2.2
+
+    *   10 Tonnen oder weniger Rohgut, soweit die Bandbreite 650 Millimeter
+        oder mehr beträgt,
 
     *   **V**
 
@@ -1101,7 +1216,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.6.3
 
-    *   Schwermetallen, ausgenommen Eisen oder Stahl, durch Walzen mit einer
+    *   Schwermetallen, ausgenommen Eisenmetalle, durch Walzen mit einer
         Kapazität von 1 Tonne oder mehr je Stunde,
 
     *   **V**
@@ -1144,8 +1259,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **3.8**
 
-    *   Gießereien für Nichteisenmetalle mit einer Verarbeitungskapazität an
-        Flüssigmetall von
+    *   Gießereien für Nichteisenmetalle, einschließlich der dazugehörigen
+        Schmelzanlagen, mit einer Verarbeitungskapazität an Flüssigmetall von
 
     *
     *
@@ -1173,10 +1288,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
         3.  Gießereien, in denen das Material in ortsbeweglichen Tiegeln
+            niedergeschmolzen wird;
 
 
 
-        niedergeschmolzen wird;
 
     *   **V**
 
@@ -1199,7 +1314,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.9.1.1
 
-    *   2 Tonnen oder mehr Rohstahl je Stunde,
+    *   2 Tonnen oder mehr Rohgut aus Eisenmetallen je Stunde,
 
     *   **G**
 
@@ -1208,17 +1323,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.9.1.2
 
-    *   2 Tonnen oder mehr Rohgut je Stunde, soweit nicht von der Nummer
-        3\.9.1.1 erfasst,
+    *   2 Tonnen oder mehr Rohgut je Stunde, soweit nicht von Nummer 3.9.1.1
+        erfasst,
 
-    *   **G**
+    *   **V**
 
     *
 
 *    *   3.9.1.3
 
     *   500 Kilogramm bis weniger als 2 Tonnen Rohgut je Stunde, ausgenommen
-        Anlagen zum kontinuierlichen Verzinken nach dem Sendzimirverfahren,
+        Anlagen zum kontinuierlichen Verzinken,
 
     *   **V**
 
@@ -1234,7 +1349,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   3.9.2.1
 
     *   auf Metalloberflächen mit einer Verarbeitungskapazität von 2 Tonnen
-        oder mehr Rohstahl je Stunde,
+        oder mehr Rohgut aus Eisenmetallen, je Stunde,
 
     *   **G**
 
@@ -1245,7 +1360,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   auf Metall- oder Kunststoffoberflächen mit einem Durchsatz an Blei,
         Zinn, Zink, Nickel, Kobalt oder ihren Legierungen von 2 Kilogramm oder
-        mehr je Stunde;
+        mehr je Stunde, soweit nicht von Nummer 3.9.2.1 erfasst;
 
     *   **V**
 
@@ -1290,8 +1405,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.11.1
 
-    *   50 Kilojoule oder mehr und die Feuerungswärmeleistung der
-        Wärmebehandlungsöfen 20 Megawatt oder mehr beträgt,
+    *   mehr als 50 Kilojoule,
 
     *   **G**
 
@@ -1300,16 +1414,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   3.11.2
 
-    *   50 Kilojoule oder mehr beträgt, soweit nicht von Nummer 3.11.1
-        erfasst,
-
-    *   **G**
-
-    *
-
-*    *   3.11.3
-
-    *   1 Kilojoule bis weniger als 50 Kilojoule beträgt;
+    *   1 Kilojoule bis 50 Kilojoule beträgt;
 
     *   **V**
 
@@ -1317,10 +1422,13 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **3.12**
 
-    *   (nicht besetzt)
+    *   Anlagen zum Schmieden von Eisenmetallen mit Schmiedepressen, deren
+        Presskraft mehr als 30 Meganewton (MN) je Presse beträgt;
 
-    *
-    *
+    *   **G**
+
+    *   **E**
+
 
 *    *   **3.13**
 
@@ -1331,12 +1439,25 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   **3.14 – 3.15**
+*    *   **3.14**
+
+    *   Anlagen zur Herstellung von Kohlenstoff (Hartbrandkohle) oder
+        Elektrographit durch Brennen oder Graphitieren, zum Beispiel für
+        Elektroden, Stromabnehmer oder Apparateteile;
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   **3.15**
 
     *   (nicht besetzt)
 
-    *
-    *
+    *   ****
+
+    *   ****
+
 
 *    *   **3.16**
 
@@ -1359,7 +1480,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   weniger als 20 Tonnen je Stunde;
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -1376,7 +1497,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         -sektionen (Schiffswerft) aus Metall mit einer Länge von 20 Metern
         oder mehr;
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -1388,7 +1509,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         Wagen eines Triebzuges, 1 Triebkopf, 1 Personenwagen oder 3
         Güterwagen;
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -1406,7 +1527,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **3.21**
 
-    *   Anlagen zur Herstellung von Bleiakkumulatoren;
+    *   Anlagen zur Herstellung von Bleiakkumulatoren, soweit nicht von Nummer
+        3\.26 erfasst;
 
     *   **V**
 
@@ -1415,23 +1537,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   **3.22**
 
     *   Anlagen zur Behandlung von Schrotten in Schredderanlagen, sofern nicht
-        von Nummer 8.9 erfasst, mit einer Durchsatzkapazität an
-        Eingangsstoffen von
-
-    *
-    *
-
-*    *   3.22.1
-
-    *   50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *
-
-*    *   3.22.2
-
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag;
+        von Nummer 8.3.1 erfasst, mit einer Durchsatzkapazität an
+        Eingangsstoffen von 10 Tonnen oder mehr je Tag;
 
     *   **V**
 
@@ -1454,34 +1561,31 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         für den Bau von Kraftfahrzeugmotoren mit einer Kapazität von jeweils
         100 000 Stück oder mehr je Jahr;
 
-    *   **G**
+    *   **V**
 
     *
 
 *    *   **3.25**
 
     *   Anlagen für Bau und Instandhaltung, ausgenommen die Wartung
-        einschließlich kleinerer Reparaturen, von Luftfahrzeugen,
-
-    *
-    *
-
-*    *   3.25.1
-
-    *   soweit je Jahr mehr als 50 Luftfahrzeuge hergestellt werden können,
-
-    *   **G**
-
-    *
-
-*    *   3.25.2
-
-    *   soweit je Jahr mehr als 50 Luftfahrzeuge instand gehalten werden
-        können;
+        einschließlich kleinerer Reparaturen, von mehr als 50 Luftfahrzeugen
+        je Jahr;
 
     *   **V**
 
     *
+
+*    *   **3.26**
+
+    *   Anlagen zur Herstellung von Batterien, mit Ausnahme der alleinigen
+        Montage, mit einer Produktionskapazität von 15 000 Tonnen
+        Batteriezellen (Kathode, Anode, Elektrolyt, Separator, Kapsel) oder
+        mehr pro Jahr;
+
+    *   **G**
+
+    *   **E**
+
 
 *    *   **4.**
 
@@ -1503,8 +1607,31 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.1.1
 
-    *   Kohlenwasserstoffen (lineare oder ringförmige, gesättigte oder
-        ungesättigte, aliphatische oder aromatische),
+    *
+        –   ungesättigten kurzkettigen Kohlenwasserstoffen, Ethylbenzol,
+            Styrolmonomer,
+
+
+        –   Ethylenoxid, Ethylenglykole, Phenol, Formaldehyd,
+
+
+        –   Toluoldiisocyanat (TDI) aus TDA, Methylendiphenyldiisocyanat (MDI) aus
+            MDA,
+
+
+        –   Dinitrotoluol (DNT) aus Toluol, Toluoldiamin (TDA) aus DNT sowie
+            Methylendiphenyldiamin (MDA) aus Anilin,
+
+
+        –   1,2-Dichlorethan, Vinylchlorid,
+
+
+        –   Wasserstoffperoxid,
+
+
+
+        mit einer Herstellungskapazität von insgesamt 20 000 Tonnen je Jahr
+        oder mehr in kontinuierlichen Prozessen,
 
     *   **G**
 
@@ -1513,8 +1640,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.1.2
 
-    *   sauerstoffhaltigen Kohlenwasserstoffen wie Alkohole, Aldehyde, Ketone,
-        Carbonsäuren, Ester, Acetate, Ether, Peroxide, Epoxide,
+    *   Chlor, Kaliumhydroxid, Natriumhydroxid, Wasserstoff durch Elektrolyse
+        einer Sole,
 
     *   **G**
 
@@ -1523,7 +1650,29 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.1.3
 
-    *   schwefelhaltigen Kohlenwasserstoffen,
+    *
+        –   Ammoniak, Wasserstoff, sofern die Herstellung nicht durch eine
+            Elektrolyse erfolgt,
+
+
+        –   Salpetersäure, Schwefelsäure, Oleum, Phosphorsäure, Flusssäure,
+
+
+        –   Soda, Calciumchlorid, Calciumcarbonat, Natriumkarbonat,
+            Natriumbikarbonat, Eisenchlorid, Eisensulfat (Vitriole und verwandte
+            Produkte, etwa Chlorsulfate), anorganische Phosphate, Natriumchlorat,
+
+
+        –   Titandioxid, Calciumcarbid, Kieselsäure, Natriumsilikat, Industrieruß,
+
+
+        –   phosphor-, stickstoff- oder kaliumhaltigen Düngemitteln (Einnährstoff-
+            oder Mehrnährstoffdünger), einschließlich Ammoniumnitrat (AN),
+            Calcium-Ammoniumnitrat (CAN), Calciumnitrat (CN), Harnstoff-
+            Ammoniumnitrat, Harnstoff, Kaliumsulfat, Superphosphat,
+
+
+
 
     *   **G**
 
@@ -1532,8 +1681,29 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.1.4
 
-    *   stickstoffhaltigen Kohlenwasserstoffen wie Amine, Amide, Nitroso-,
-        Nitro- oder Nitratverbindungen, Nitrile, Cyanate, Isocyanate,
+    *
+        –   organischen Chemikalien, einschließlich Kunststoffe, synthetische
+            Kautschuke, Farbstoffe und Pigmente sowie Tenside,
+
+
+        –   metallorganischen Chemikalien,
+
+
+        –   anorganischen Chemikalien, ausgenommen Wasserstoff, sofern dessen
+            Herstellung durch die Elektrolyse von Wasser erfolgt,
+
+
+        –   Pflanzenschutzmitteln oder Bioziden,
+
+
+        –   Arzneimitteln einschließlich Zwischenerzeugnissen,
+
+
+        –   Explosivstoffen,
+
+
+
+        soweit nicht von Nummer 4.1.1, 4.1.2 oder 4.1.3 erfasst,
 
     *   **G**
 
@@ -1542,170 +1712,6 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.1.5
 
-    *   phosphorhaltigen Kohlenwasserstoffen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.6
-
-    *   halogenhaltigen Kohlenwasserstoffen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.7
-
-    *   metallorganischen Verbindungen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.8
-
-    *   Kunststoffen (Kunstharzen, Polymeren, Chemiefasern, Fasern auf
-        Zellstoffbasis),
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.9
-
-    *   synthetischen Kautschuken,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.10
-
-    *   Farbstoffen und Pigmenten sowie von Ausgangsstoffen für Farben und
-        Anstrichmittel,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.11
-
-    *   Tensiden,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.12
-
-    *   Gasen wie Ammoniak, Chlor und Chlorwasserstoff, Fluor und
-        Fluorwasserstoff, Kohlenstoffoxiden, Schwefelverbindungen,
-        Stickstoffoxiden, Wasserstoff (sofern die Herstellung nicht durch die
-        Elektrolyse von Wasser erfolgt), Schwefeldioxid, Phosgen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.13
-
-    *   Säuren wie Chromsäure, Flusssäure, Phosphorsäure, Salpetersäure,
-        Salzsäure, Schwefelsäure, Oleum, schwefelige Säuren,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.14
-
-    *   Basen wie Ammoniumhydroxid, Kaliumhydroxid, Natriumhydroxid,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.15
-
-    *   Salzen wie Ammoniumchlorid, Kaliumchlorat, Kaliumkarbonat,
-        Natriumkarbonat, Perborat, Silbernitrat,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.16
-
-    *   Nichtmetallen, Metalloxiden oder sonstigen anorganischen Verbindungen
-        wie Kalziumkarbid, Silizium, Siliziumkarbid, anorganische Peroxide,
-        Schwefel,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.17
-
-    *   phosphor-, stickstoff- oder kaliumhaltigen Düngemitteln (Einnährstoff-
-        oder Mehrnährstoffdünger),
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.18
-
-    *   Pflanzenschutzmittel oder Biozide,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.19
-
-    *   Arzneimittel einschließlich Zwischenerzeugnisse,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.20
-
-    *   Explosivstoffen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.21
-
-    *   Stoffen oder Stoffgruppen, die keiner oder mehreren der Nummern 4.1.1
-        bis 4.1.20 entsprechen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.1.22
-
     *
         –   organischen Grundchemikalien,
 
@@ -1713,15 +1719,15 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         –   anorganischen Grundchemikalien,
 
 
-        –   phosphor-, stickstoff- oder kaliumhaltigen Düngemitteln (Einnährstoff
-            oder Mehrnährstoff),
+        –   phosphor-, stickstoff- oder kaliumhaltigen Düngemitteln (Einnährstoff-
+            oder Mehrnährstoffdünger),
 
 
         –   Ausgangsstoffen für Pflanzenschutzmittel und Bioziden,
 
 
-        –   Grundarzneimitteln unter Verwendung eines chemischen oder
-            biologischen Verfahrens oder
+        –   Grundarzneimitteln unter Verwendung eines chemischen oder biologischen
+            Verfahrens oder
 
 
         –   Explosivstoffen,
@@ -1742,7 +1748,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Anlagen, in denen Pflanzenschutzmittel, Biozide oder ihre Wirkstoffe
         gemahlen oder maschinell gemischt, abgepackt oder umgefüllt werden,
         soweit diese Stoffe in einer Menge von 5 Tonnen je Tag oder mehr
-        gehandhabt werden;
+        gehandhabt werden, soweit nicht von Nummer 4.1.4 erfasst;
 
     *   **V**
 
@@ -1752,7 +1758,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zur Herstellung von Arzneimitteln oder
         Arzneimittelzwischenprodukten im industriellen Umfang, soweit nicht
-        von Nummer 4.1.19 erfasst, ausgenommen Anlagen, die ausschließlich der
+        von Nummer 4.1 erfasst, ausgenommen Anlagen, die ausschließlich der
         Herstellung der Darreichungsform dienen, in denen
 
     *
@@ -1779,15 +1785,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **4.4**
 
-    *   Anlagen zur Destillation oder Raffination oder sonstigen
-        Weiterverarbeitung von Erdöl oder Erdölerzeugnissen in
+    *   Anlagen zur
 
-    *
-    *
+    *   ****
+
+    *   ****
+
 
 *    *   4.4.1
 
-    *   Mineralölraffinerien,
+    *   Raffination von Mineralöl oder Gas,
 
     *   **G**
 
@@ -1796,28 +1803,14 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   4.4.2
 
-    *   Schmierstoffraffinerien,
+    *   Weiterverarbeitung von Mineralöl oder Mineralölbestandteilen in
+        petrochemischen Werken oder bei der Gewinnung von Paraffin, soweit
+        nicht von Nummer 4.1 oder 4.4.1 erfasst;
 
-    *   **G**
+    *   **V**
 
-    *
+    *   ****
 
-*    *   4.4.3
-
-    *   Gasraffinerien,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   4.4.4
-
-    *   petrochemischen Werken oder bei der Gewinnung von Paraffin;
-
-    *   **G**
-
-    *
 
 *    *   **4.5**
 
@@ -1830,23 +1823,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **4.6**
 
-    *   Anlagen zur Herstellung von Ruß;
+    *   (nicht besetzt)
 
-    *   **G**
-
-    *   **E**
-
+    *
+    *
 
 *    *   **4.7**
 
-    *   Anlagen zur Herstellung von Kohlenstoff (Hartbrandkohle) oder
-        Elektrographit durch Brennen oder Graphitieren, zum Beispiel für
-        Elektroden, Stromabnehmer oder Apparateteile;
+    *   (nicht besetzt)
 
-    *   **G**
-
-    *   **E**
-
+    *
+    *
 
 *    *   **4.8**
 
@@ -1876,7 +1863,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         Verbindungen, die bei einer Temperatur von 293,15 Kelvin einen
         Dampfdruck von mindestens 0,01 Kilopascal haben;
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -1891,12 +1878,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **5.1**
 
-    *   Anlagen zur Behandlung von Oberflächen, ausgenommen Anlagen, soweit
-        die Farben oder Lacke ausschließlich hochsiedende Öle (mit einem
-        Dampfdruck von weniger als 0,01 Kilopascal bei einer Temperatur von
-        293,15 Kelvin) als organische Lösungsmittel enthalten und die
-        Lösungsmittel unter den jeweiligen Verwendungsbedingungen keine höhere
-        Flüchtigkeit aufweisen,
+    *   Anlagen zur Behandlung von Oberflächen
 
     *
     *
@@ -1923,8 +1905,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   5.1.1.2
 
-    *   25 Kilogramm bis weniger als 150 Kilogramm je Stunde oder 15 Tonnen
-        bis weniger als 200 Tonnen je Jahr, ausgenommen zum Bedrucken,
+    *   15 Tonnen oder mehr je Jahr, soweit nicht von Nummer 5.1.1.1 erfasst,
+        ausgenommen zum Bedrucken,
 
     *   **V**
 
@@ -1941,10 +1923,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   5.1.2.1
 
-    *   organische Lösungsmittel mit einem Anteil von mehr als 50 Gew.-% an
-        Ethanol enthalten und in der Anlage insgesamt 50 Kilogramm bis weniger
-        als 150 Kilogramm je Stunde oder 30 Tonnen bis weniger als 200 Tonnen
-        je Jahr an organischen Lösungsmitteln verbraucht werden,
+    *   organische Lösungsmittel mit einem Anteil von mehr als 50 Gewichts-%
+        an Ethanol enthalten und in der Anlage insgesamt 30 Tonnen oder mehr
+        je Jahr an organischen Lösungsmitteln verbraucht werden, soweit nicht
+        von Nummer 5.1.1.1 erfasst,
 
     *   **V**
 
@@ -1953,9 +1935,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   5.1.2.2
 
     *   sonstige organische Lösungsmittel enthalten und in der Anlage
-        insgesamt 25 Kilogramm bis weniger als 150 Kilogramm organische
-        Lösungsmittel je Stunde oder 15 Tonnen bis weniger als 200 Tonnen je
-        Jahr an organischen Lösungsmitteln verbraucht werden,
+        insgesamt 15 Tonnen oder mehr je Jahr an organischen Lösungsmitteln
+        verbraucht werden, soweit nicht von Nummer 5.1.1.1 erfasst,
 
     *   **V**
 
@@ -1964,9 +1945,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   5.1.3
 
     *   zum Isolieren von Drähten unter Verwendung von phenol- oder
-        kresolhaltigen Drahtlacken mit einem Verbrauch an organischen
-        Lösungsmitteln von weniger als 150 Kilogramm je Stunde oder von
-        weniger als 200 Tonnen je Jahr;
+        kresolhaltigen Drahtlacken, soweit nicht von Nummer 5.1.1.1 erfasst;
 
     *   **V**
 
@@ -1976,27 +1955,13 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zum Beschichten, Imprägnieren, Kaschieren, Lackieren oder
         Tränken von Gegenständen, Glas- oder Mineralfasern oder bahnen- oder
-        tafelförmigen Materialien einschließlich der zugehörigen
-        Trocknungsanlagen mit Kunstharzen, die unter weitgehender
-        Selbstvernetzung ausreagieren (Reaktionsharze), wie Melamin-,
-        Harnstoff-, Phenol-, Epoxid-, Furan-, Kresol-, Resorcin- oder
-        Polyesterharzen, ausgenommen Anlagen für den Einsatz von
-        Pulverbeschichtungsstoffen, mit einem Harzverbrauch von
-
-    *
-    *
-
-*    *   5.2.1
-
-    *   25 Kilogramm oder mehr je Stunde,
-
-    *   **G**
-
-    *
-
-*    *   5.2.2
-
-    *   10 Kilogramm bis weniger als 25 Kilogramm je Stunde;
+        tafelförmigen Materialien (insbesondere Papier) mit Kunstharzen wie
+        Melamin-, Harnstoff-, Phenol-, Epoxid-, Furan-, Kresol-, Resorcin-
+        oder Polyesterharzen, bei denen Trocknungsanlagen eingesetzt werden,
+        mit einem Harzverbrauch von 10 Kilogramm oder mehr je Stunde,
+        ausgenommen Anlagen für den Einsatz von Pulverbeschichtungsstoffen
+        sowie Anlagen, die aufgrund ihres Lösungsmittelverbrauchs unter die
+        Nummer 5.1 fallen;
 
     *   **V**
 
@@ -2005,8 +1970,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   **5.3**
 
     *   Anlagen zur Konservierung von Holz oder Holzerzeugnissen mit
-        Chemikalien, ausgenommen die ausschließliche Bläueschutzbehandlung,
-        mit einer Produktionskapazität von mehr als 75 Kubikmetern je Tag;
+        Chemikalien, einschließlich dem Tränken oder Überziehen mit Teeröl,
+        ausgenommen die ausschließliche Bläueschutzbehandlung, mit einer
+        Produktionskapazität von mehr als 75 Kubikmetern je Tag;
 
     *   **G**
 
@@ -2129,7 +2095,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **6.2**
 
-    *   Anlagen zur Herstellung von Papier, Karton oder Pappe mit einer
+    *   Anlagen zur Herstellung von Papier, Karton oder Pappe, mit Ausnahme
+        von Anlagen zur Weiterverarbeitung von Papier zu Wellpappe, mit einer
         Produktionskapazität von
 
     *
@@ -2149,7 +2116,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   weniger als 20 Tonnen je Tag, ausgenommen Anlagen, die aus einer oder
         mehreren Maschinen zur Herstellung von Papier, Karton oder Pappe
         bestehen, soweit die Bahnlänge des Papiers, des Kartons oder der Pappe
-        bei allen Maschinen weniger als 75 Meter beträgt;
+        bei allen Maschinen weniger als 75 Meter beträgt,
 
     *   **V**
 
@@ -2157,13 +2124,20 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **6.3**
 
-    *   Anlagen zur Herstellung von Holzspanplatten, Holzfaserplatten oder
-        Holzfasermatten mit einer Produktionskapazität von
+    *   Anlagen zur
 
     *
     *
 
 *    *   6.3.1
+
+    *   Herstellung von Holzspanplatten, Holzfaserplatten oder Holzfasermatten
+        mit einer Produktionskapazität von
+
+    *
+    *
+
+*    *   6.3.1.1
 
     *   600 Kubikmetern oder mehr je Tag,
 
@@ -2172,9 +2146,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
+*    *   6.3.1.2
+
+    *   weniger als 600 Kubikmetern je Tag,
+
+    *   **V**
+
+    *
+
 *    *   6.3.2
 
-    *   weniger als 600 Kubikmetern je Tag;
+    *   Herstellung von Holzspanklötzen;
 
     *   **V**
 
@@ -2182,7 +2164,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **6.4**
 
-    *   Anlagen zur Herstellung von Holzpresslingen (z. B. Holzpellets,
+    *   Anlagen zur Herstellung von Holzpresslingen (z. B. Holzpellets,
         Holzbriketts) mit einer Produktionskapazität von 10 000 Tonnen oder
         mehr je Jahr;
 
@@ -2377,7 +2359,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.1.9.1
 
-    *   6 000 oder mehr Ferkelplätzen,
+    *   9 000 oder mehr Ferkelplätzen,
 
     *   **G**
 
@@ -2385,7 +2367,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.1.9.2
 
-    *   4 500 bis weniger als 6 000 Ferkelplätzen,
+    *   4 500 bis weniger als 9 000 Ferkelplätzen,
 
     *   **V**
 
@@ -2393,22 +2375,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.1.10
 
-    *   Pelztieren mit
-
-    *
-    *
-
-*    *   7.1.10.1
-
-    *   1 000 oder mehr Pelztierplätzen,
-
-    *   **G**
-
-    *
-
-*    *   7.1.10.2
-
-    *   750 bis weniger als 1 000 Pelztierplätzen,
+    *   Pelztieren mit 750 oder mehr Pelztierplätzen,
 
     *   **V**
 
@@ -2436,8 +2403,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   7.1.11.2
 
     *   in den Nummern 7.1.1.1, 7.1.2.1, 7.1.3.1, 7.1.4.1, 7.1.7.1, 7.1.8.1 in
-        Verbindung mit den Nummern 7.1.9.1 oder 7.1.10.1, soweit nicht von
-        Nummer 7.1.11.1 erfasst,
+        Verbindung mit der Nummer 7.1.9.1 soweit nicht von Nummer 7.1.11.1
+        erfasst,
 
     *   **G**
 
@@ -2445,9 +2412,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.1.11.3
 
-    *   in den Nummern 7.1.1.2, 7.1.2.2, 7.1.3.2, 7.1.4.2, 7.1.5, 7.1.6,
-        7\.1.7.2, 7.1.8.2, 7.1.9.2 oder 7.1.10.2, soweit nicht von Nummer
-        7\.1.11.1 oder 7.1.11.2 erfasst;
+    *   in den Nummern 7.1.1.2, 7.1.2.2, 7.1.3.2, 7.1.4.2,7.1.5, 7.1.6,
+        7\.1.7.2, 7.1.8.2, 7.1.9.2 oder 7.1.10 soweit nicht von Nummer 7.1.11.1
+        oder 7.1.11.2 erfasst;
 
     *   **V**
 
@@ -2455,14 +2422,20 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.2**
 
-    *   Anlagen zum Schlachten von Tieren mit einer Kapazität von
+    *   Anlagen zur Herstellung von Nahrungs- oder Futtermittelerzeugnissen,
+        sofern nicht von den Nummern 7.3.1, 7.12.1.1, 7.14.1, 7.25.1, 7.30.1
+        erfasst aus
 
-    *
+    *   ****
+
     *
 
 *    *   7.2.1
 
-    *   50 Tonnen Lebendgewicht oder mehr je Tag,
+    *   tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
+        ausschließlich Milch, oder mit pflanzlichen Rohstoffen mit einer
+        Produktionskapazität von **P**Tonnen Fertigerzeugnissen oder mehr je
+        Tag gemäß Mischungsregel,
 
     *   **G**
 
@@ -2471,80 +2444,45 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.2.2
 
-    *   0,5 Tonnen bis weniger als 50 Tonnen Lebendgewicht je Tag bei
-        Geflügel,
+    *   ausschließlich pflanzlichen Rohstoffen mit einer Produktionskapazität
+        von 300 Tonnen Fertigerzeugnissen oder mehr je Tag oder 600 Tonnen
+        Fertigerzeugnissen oder mehr je Tag, sofern die Anlage an nicht mehr
+        als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist;
 
-    *   **V**
+    *   **G**
 
-    *
+    *   **E**
 
-*    *   7.2.3
-
-    *   4 Tonnen bis weniger als 50 Tonnen Lebendgewicht je Tag bei sonstigen
-        Tieren;
-
-    *   **V**
-
-    *
 
 *    *   **7.3**
 
-    *   Anlagen
+    *   Anlagen zum Schlachten von Tieren mit einer Produktionskapazität von
 
     *
     *
 
 *    *   7.3.1
 
-    *   zur Erzeugung von Speisefetten aus tierischen Rohstoffen, ausgenommen
-        bei Verarbeitung von ausschließlich Milch, mit einer
-        Produktionskapazität von
-
-    *
-    *
-
-*    *   7.3.1.1
-
-    *   75 Tonnen Fertigerzeugnissen oder mehr je Tag,
+    *   50 Tonnen Schlachtkörper oder mehr je Tag,
 
     *   **G**
 
     *   **E**
 
 
-*    *   7.3.1.2
+*    *   7.3.2
 
-    *   weniger als 75 Tonnen Fertigerzeugnissen je Tag, ausgenommen Anlagen
-        zur Erzeugung von Speisefetten aus selbst gewonnenen tierischen Fetten
-        in Fleischereien mit einer Kapazität von weniger als 200 Kilogramm
-        Speisefett je Woche,
+    *   4 Tonnen je Woche bis weniger als 50 Tonnen Schlachtkörper je Tag bei
+        Geflügel,
 
     *   **V**
 
     *
 
-*    *   7.3.2
+*    *   7.3.3
 
-    *   zum Schmelzen von tierischen Fetten mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.3.2.1
-
-    *   75 Tonnen Fertigerzeugnissen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.3.2.2
-
-    *   weniger als 75 Tonnen Fertigerzeugnissen je Tag, ausgenommen Anlagen
-        zur Verarbeitung von selbst gewonnenen tierischen Fetten zu
-        Speisefetten in Fleischereien mit einer Kapazität von weniger als 200
-        Kilogramm Speisefett je Woche;
+    *   20 Tonnen je Woche bis weniger als 50 Tonnen Schlachtkörper je Tag bei
+        sonstigen Tieren;
 
     *   **V**
 
@@ -2552,35 +2490,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.4**
 
-    *   Anlagen zur Herstellung von Nahrungs- oder Futtermittelkonserven aus
+    *   Anlagen
 
     *
     *
 
 *    *   7.4.1
 
-    *   tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
-        ausschließlich Milch, oder mit pflanzlichen Rohstoffen, mit einer
-        Produktionskapazität von
-
-    *
-    *
-
-*    *   7.4.1.1
-
-    *   **P** Tonnen Konserven oder mehr je Tag gemäß Mischungsregel,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.4.1.2
-
-    *   1 Tonne bis weniger als **P** Tonnen Konserven je Tag gemäß
-        Mischungsregel, ausgenommen Anlagen zum Sterilisieren oder
-        Pasteurisieren von Nahrungs- oder Futtermitteln in geschlossenen
-        Behältnissen,
+    *   zur Erzeugung von Speisefetten aus tierischen Rohstoffen, ausgenommen
+        bei Verarbeitung von ausschließlich Milch, soweit nicht von Nummer 7.2
+        erfasst, ausgenommen Anlagen zur Erzeugung von Speisefetten mit einer
+        Kapazität von weniger als 200 Kilogramm Speisefett je Woche,
 
     *   **V**
 
@@ -2588,30 +2508,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.4.2
 
-    *   ausschließlich pflanzlichen Rohstoffen mit einer Produktionskapazität
-        von
-
-    *
-    *
-
-*    *   7.4.2.1
-
-    *   300 Tonnen Konserven oder mehr je Tag oder 600 Tonnen Konserven oder
-        mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.4.2.2
-
-    *   10 Tonnen bis weniger als 300 Tonnen Konserven je Tag, ausgenommen
-        Anlagen zum Sterilisieren oder Pasteurisieren dieser Nahrungsmittel in
-        geschlossenen Behältnissen oder weniger als 600 Tonnen Konserven je
-        Tag, sofern die Anlage an nicht mehr als 90 aufeinander folgenden
-        Tagen im Jahr in Betrieb ist;
+    *   zum Schmelzen von tierischen Fetten, soweit nicht von Nummer 7.2
+        erfasst, ausgenommen Anlagen mit einer Kapazität von weniger als 200
+        Kilogramm Speisefett je Woche;
 
     *   **V**
 
@@ -2619,33 +2518,32 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.5**
 
-    *   Anlagen zum Räuchern von Fleisch- oder Fischwaren mit einer
-        Produktionskapazität von
+    *   Anlagen zur Herstellung von Nahrungs- oder Futtermittelkonserven,
+        soweit nicht von Nummer 7.7 bis 7.31 erfasst, aus
 
     *
     *
 
 *    *   7.5.1
 
-    *   75 Tonnen geräucherten Waren oder mehr je Tag,
+    *   tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
+        ausschließlich Milch, oder mit pflanzlichen Rohstoffen, mit einer
+        Produktionskapazität von 1 Tonne oder mehr Konserven je Tag, soweit
+        nicht von Nummer 7.2 erfasst, ausgenommen Anlagen zum Sterilisieren
+        oder Pasteurisieren von Nahrungs- oder Futtermitteln in geschlossenen
+        Behältnissen ohne vorgelagerte Prozesse, die Erwärmung beinhalten,
 
-    *   **G**
+    *   **V**
 
-    *   **E**
-
+    *
 
 *    *   7.5.2
 
-    *   weniger als 75 Tonnen geräucherten Waren je Tag, ausgenommen
-
-        1.  Anlagen in Gaststätten oder
-
-
-        2.  Räuchereien mit einer Produktionskapazität von weniger als 1 Tonne
-            Fleisch- oder Fischwaren je Woche;
-
-
-
+    *   ausschließlich pflanzlichen Rohstoffen mit einer Produktionskapazität
+        von 10 Tonnen oder mehr Konserven je Tag, soweit nicht von Nummer 7.2
+        erfasst, ausgenommen Anlagen zum Sterilisieren oder Pasteurisieren
+        dieser Nahrungsmittel in geschlossenen Behältnissen ohne vorgelagerte
+        Prozesse, die Erwärmung beinhalten;
 
     *   **V**
 
@@ -2653,39 +2551,34 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.6**
 
-    *   (nicht besetzt)
+    *   Anlagen zur Herstellung wärmebehandelter Nahrungs- oder Futtermittel,
+        ausgenommen Erzeugnisse zum sofortigen Verzehr und Anlagen zum
+        Sterilisieren oder Pasteurisieren von Nahrungs- oder Futtermitteln in
+        geschlossenen Behältnissen ohne vorgelagerte Prozesse, die Erwärmung
+        beinhalten, soweit nicht von Nummer 7.2 bis 7.5 und 7.7 bis 7.31
+        erfasst, mit einer Verarbeitungskapazität von 30 Tonnen je Tag oder
+        mehr;
 
-    *
+    *   **V**
+
     *
 
 *    *   **7.7**
 
-    *   (nicht besetzt)
+    *   Anlagen, ausgenommen Anlagen in Gaststätten oder Flüssigrauchanlagen,
+        zum Räuchern von Nahrungs- und Futtermitteln mit einer
+        Produktionskapazität von 2 Tonnen geräucherten Waren je Woche oder
+        mehr, soweit nicht von Nummer 7.2 erfasst;
 
-    *
+    *   **V**
+
     *
 
 *    *   **7.8**
 
-    *   Anlagen zur Herstellung von Gelatine mit einer Produktionskapazität je
-        Tag von
-
-    *
-    *
-
-*    *   7.8.1
-
-    *   75 Tonnen Fertigerzeugnissen oder mehr,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.8.2
-
-    *   weniger als 75 Tonnen Fertigerzeugnissen, sowie Anlagen zur
-        Herstellung von Hautleim, Lederleim oder Knochenleim;
+    *   Anlagen zur Herstellung von Gelatine, soweit nicht von Nummer 7.2
+        erfasst, sowie Anlagen zur Herstellung von Hautleim, Lederleim oder
+        Knochenleim;
 
     *   **V**
 
@@ -2695,26 +2588,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zur Herstellung von Futter- oder Düngemitteln oder technischen
         Fetten aus den Schlachtnebenprodukten Knochen, Tierhaare, Federn,
-        Hörner, Klauen oder Blut, soweit nicht durch Nummer 9.11 erfasst, mit
-        einer Produktionskapazität von
+        Hörner, Klauen oder Blut, soweit nicht von Nummer 7.2 erfasst;
 
-    *
-    *
-
-*    *   7.9.1
-
-    *   75 Tonnen oder mehr Fertigerzeugnissen je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.9.2
-
-    *   weniger als 75 Tonnen Fertigerzeugnissen je Tag;
-
-    *   **G**
+    *   **V**
 
     *
 
@@ -2730,11 +2606,11 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Anlagen zum Lagern unbehandelter Knochen, ausgenommen Anlagen für
         selbst gewonnene Knochen in
 
-        1.  Fleischereien mit einer Verarbeitungskapazität von weniger als
-            4 000 Kilogramm Fleisch je Woche,
+        1.  Fleischereien mit einer Verarbeitungskapazität von weniger als 4 000
+            Kilogramm Fleisch je Woche,
 
 
-        2.  Anlagen, die nicht durch Nummer 7.2 erfasst werden;
+        2.  Anlagen, die nicht durch Nummer 7.3 erfasst werden;
 
 
 
@@ -2752,8 +2628,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.12.1
 
-    *   Beseitigung oder Verwertung von Tierkörpern oder tierischen Abfällen
-        mit einer Verarbeitungskapazität von
+    *   Beseitigung oder Verwertung von Tierkörpern oder tierischen
+        Nebenprodukten mit einer Verarbeitungskapazität von
 
     *
     *
@@ -2769,16 +2645,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.12.1.2
 
-    *   50 Kilogramm je Stunde bis weniger als 10 Tonnen je Tag,
-
-    *   **G**
-
-    *
-
-*    *   7.12.1.3
-
-    *   weniger als 50 Kilogramm je Stunde und weniger als 50 Kilogramm je
-        Charge,
+    *   weniger als 10 Tonnen je Tag,
 
     *   **V**
 
@@ -2786,15 +2653,27 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.12.2
 
-    *   Sammlung oder Lagerung von Tierkörpern, Tierkörperteilen oder Abfällen
-        tierischer Herkunft zum Einsatz in Anlagen nach Nummer 7.12.1,
+    *   Sammlung, Sortierung oder zum Umschlagen von Tierkörpern und
+        tierischen Nebenprodukten zum Einsatz in Anlagen nach Nummer 7.12.1,
         ausgenommen die Aufbewahrung gemäß § 10 des Tierische Nebenprodukte-
         Beseitigungsgesetzes vom 25. Januar 2004 (BGBl. I S. 82), das zuletzt
-        durch Artikel 1 des Gesetzes vom 4. August 2016 (BGBl. I S. 1966)
-        geändert worden ist, und Anlagen mit einem gekühlten Lagervolumen von
-        weniger als 2 Kubikmetern;
+        durch Artikel 2 Absatz 18 des Gesetzes vom 20. Dezember 2022 (BGBl. I
+        S. 2752) geändert worden ist;
 
-    *   **G**
+    *   **V**
+
+    *
+
+*    *   7.12.3
+
+    *   Lagerung von Tierkörpern und tierischen Nebenprodukten zum Einsatz in
+        Anlagen nach Nummer 7.12.1, ausgenommen die Aufbewahrung gemäß § 10
+        des Tierische Nebenprodukte-Beseitigungsgesetzes, in Anlagen mit einem
+        gekühlten Lagervolumen von mehr als 2 Kubikmetern oder mehr als 20
+        Kubikmetern, sofern es sich um die Lagerung von ganzen toten
+        Heimtieren handelt, oder in ungekühlten Lageranlagen;
+
+    *   **V**
 
     *
 
@@ -2802,8 +2681,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Anlagen zum Trocknen, Einsalzen oder Lagern ungegerbter Tierhäute oder
         Tierfelle, ausgenommen Anlagen, in denen weniger Tierhäute oder
-        Tierfelle je Tag behandelt werden können als beim Schlachten von
-        weniger als 4 Tonnen sonstiger Tiere nach Nummer 7.2.3 anfallen;
+        Tierfelle je Woche behandelt werden können als beim Schlachten von
+        weniger als 20 Tonnen je Woche sonstiger Tiere nach Nummer 7.3.3
+        anfallen;
 
     *   **V**
 
@@ -2812,7 +2692,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   **7.14**
 
     *   Anlagen zum Gerben einschließlich Nachgerben von Tierhäuten oder
-        Tierfellen mit einer Verarbeitungskapazität von
+        Tierfellen mit einer Produktionskapazität von
 
     *
     *
@@ -2829,9 +2709,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   7.14.2
 
     *   weniger als 12 Tonnen Fertigerzeugnissen je Tag, ausgenommen Anlagen,
-        in denen weniger Tierhäute oder Tierfelle behandelt werden können als
-        beim Schlachten von weniger als 4 Tonnen sonstiger Tiere nach Nummer
-        7\.2.3 anfallen;
+        in denen je Woche weniger Tierhäute oder Tierfelle behandelt werden
+        können als beim Schlachten von weniger als 20 Tonnen je Woche
+        sonstiger Tiere nach Nummer 7.3.3 anfallen;
 
     *   **V**
 
@@ -2847,26 +2727,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.16**
 
-    *   Anlagen zur Herstellung von Fischmehl oder Fischöl mit einer
-        Produktionskapazität von
+    *   Anlagen zur Herstellung von Fischmehl oder Fischöl, soweit nicht von
+        Nummer 7.2 erfasst;
 
-    *
-    *
-
-*    *   7.16.1
-
-    *   75 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.16.2
-
-    *   weniger als 75 Tonnen je Tag;
-
-    *   **G**
+    *   **V**
 
     *
 
@@ -2880,24 +2744,14 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   7.17.1
 
-    *   mit einer Aufbereitungs- oder Verarbeitungskapazität von 75 Tonnen
-        oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.17.2
-
-    *   mit einer Aufbereitungs- oder Verarbeitungskapazität von weniger als
-        75 Tonnen je Tag,
+    *   mit einer Aufbereitungs- oder Verarbeitungskapazität von 0,5 Tonnen
+        oder mehr je Tag, soweit nicht von Nummer 7.2 erfasst,
 
     *   **V**
 
     *
 
-*    *   7.17.3
+*    *   7.17.2
 
     *   in denen Fischmehl ungefasst gelagert wird,
 
@@ -2905,7 +2759,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   7.17.4
+*    *   7.17.3
 
     *   mit einer Umschlagkapazität für ungefasstes Fischmehl von 200 Tonnen
         oder mehr je Tag;
@@ -2916,28 +2770,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.18**
 
-    *   Anlagen zum Brennen von Melasse, soweit nicht von Nummer 4.1.2
-        erfasst, mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.18.1
-
-    *   300 Tonnen oder mehr je Tag oder 600 Tonnen oder mehr je Tag, sofern
-        die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im Jahr in
-        Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.18.2
-
-    *   weniger als 300 Tonnen je Tag oder weniger als 600 Tonnen je Tag,
-        sofern die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im
-        Jahr in Betrieb ist;
+    *   Anlagen zur Herstellung von Sauerkraut mit einer Produktionskapazität
+        von 10 Tonnen oder mehr je Tag, soweit nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -2945,28 +2779,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.19**
 
-    *   Anlagen zur Herstellung von Sauerkraut mit einer Produktionskapazität
-        von
-
-    *
-    *
-
-*    *   7.19.1
-
-    *   300 Tonnen Sauerkraut oder mehr je Tag oder 600 Tonnen Sauerkraut oder
-        mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.19.2
-
-    *   10 Tonnen bis weniger als 300 Tonnen Sauerkraut je Tag oder weniger
-        als 600 Tonnen Sauerkraut je Tag, sofern die Anlage an nicht mehr als
-        90 aufeinander folgenden Tagen im Jahr in Betrieb ist;
+    *   Anlagen zur Herstellung von Darrmalz (Mälzereien) mit einer
+        Produktionskapazität von 10 Tonnen oder mehr Darrmalz je Tag, soweit
+        nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -2974,28 +2789,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.20**
 
-    *   Anlagen zur Herstellung von Braumalz (Mälzereien) mit einer
-        Produktionskapazität von
-
-    *
-    *
-
-*    *   7.20.1
-
-    *   300 Tonnen Darrmalz oder mehr je Tag oder 600 Tonnen Braumalz oder
-        mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.20.2
-
-    *   weniger als 300 Tonnen Darrmalz je Tag oder weniger als 600 Tonnen
-        Braumalz je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist;
+    *   Anlagen zur Herstellung von Hefe oder Stärkemehlen mit einer
+        Produktionskapazität von 1 Tonne oder mehr Hefe oder Stärkemehlen je
+        Tag, soweit nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -3003,43 +2799,29 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.21**
 
-    *   Anlagen zum Mahlen von Nahrungsmitteln, Futtermitteln oder ähnlichen
-        nicht als Nahrungs- oder Futtermittel bestimmten pflanzlichen Stoffen
-        (Mühlen) mit einer Produktionskapazität von 300 Tonnen
-        Fertigerzeugnissen oder mehr je Tag oder 600 Tonnen Fertigerzeugnissen
-        oder mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist;
+    *   Anlagen zur Herstellung oder Raffination von Ölen oder Fetten aus
+        pflanzlichen Rohstoffen mit Hilfe von Extraktionsmitteln, ausgenommen
 
-    *   **G**
+        –   Anlagen, die von Nummer 7.2 erfasst sind, und
 
-    *   **E**
 
+        –   Anlagen, mit einer Produktionskapazität von weniger als 300 Tonnen
+            Fertigerzeugnissen je Tag mit Hilfe von Extraktionsmitteln, soweit die
+            Menge des eingesetzten Extraktionsmittels weniger als 1 Tonne je Tag
+            beträgt oder soweit überkritisches Kohlendioxid als Extraktionsmittel
+            eingesetzt wird;
+
+
+
+
+    *   **V**
+
+    *
 
 *    *   **7.22**
 
-    *   Anlagen zur Herstellung von Hefe oder Stärkemehlen mit einer
-        Produktionskapazität von
-
-    *
-    *
-
-*    *   7.22.1
-
-    *   300 Tonnen oder mehr Hefe oder Stärkemehlen je Tag oder 600 Tonnen
-        Hefe oder Stärkemehlen oder mehr je Tag, sofern die Anlage an nicht
-        mehr als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.22.2
-
-    *   1 Tonne bis weniger als 300 Tonnen Hefe oder Stärkemehlen je Tag oder
-        weniger als 600 Tonnen Hefe oder Stärkemehlen je Tag, sofern die
-        Anlage an nicht mehr als 90 aufeinander folgenden Tagen im Jahr in
-        Betrieb ist;
+    *   Anlagen zur Herstellung oder Raffination von Zucker unter Verwendung
+        von Zuckerrüben oder Rohzucker, soweit nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -3047,31 +2829,11 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.23**
 
-    *   Anlagen zur Herstellung oder Raffination von Ölen oder Fetten aus
-        pflanzlichen Rohstoffen mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.23.1
-
-    *   300 Tonnen Fertigerzeugnissen oder mehr je Tag oder 600 Tonnen
-        Fertigerzeugnissen oder mehr je Tag, sofern die Anlage an nicht mehr
-        als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.23.2
-
-    *   weniger als 300 Tonnen Fertigerzeugnissen je Tag mit Hilfe von
-        Extraktionsmitteln, soweit die Menge des eingesetzten
-        Extraktionsmittels 1 Tonne oder mehr beträgt oder weniger als 600
-        Tonnen Fertigerzeugnissen je Tag mit Hilfe von Extraktionsmittel,
-        sofern die Anlage an nicht mehr als 90 aufeinander folgenden Tagen im
-        Jahr in Betrieb ist;
+    *   Anlagen zur Trocknung von Grünfutter, soweit nicht von Nummer 7.2
+        erfasst, ausgenommen Anlagen zur Trocknung von selbst gewonnenem
+        Grünfutter im landwirtschaftlichen Betrieb sowie Anlagen zur Trocknung
+        von Grünfutter in Niedertemperaturtrocknern mit einer
+        Wasserverdampfungsleistung von weniger als 1 t/h;
 
     *   **V**
 
@@ -3079,101 +2841,21 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.24**
 
-    *   Anlagen zur Herstellung oder Raffination von Zucker unter Verwendung
-        von Zuckerrüben oder Rohzucker mit einer Produktionskapazität je Tag
-        von
+    *   Anlagen zur Trocknung von Biertreber, soweit nicht von Nummer 7.2
+        erfasst;
 
-    *
-    *
-
-*    *   7.24.1
-
-    *   300 Tonnen Fertigerzeugnissen oder mehr oder 600 Tonnen
-        Fertigerzeugnissen oder mehr je Tag, sofern die Anlage an nicht mehr
-        als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.24.2
-
-    *   weniger als 300 Tonnen Fertigerzeugnissen oder weniger als 600 Tonnen
-        Fertigerzeugnissen je Tag, sofern die Anlage an nicht mehr als 90
-        aufeinander folgenden Tagen im Jahr in Betrieb ist;
-
-    *   **G**
+    *   **V**
 
     *
 
 *    *   **7.25**
-
-    *   Anlagen zur Trocknung von Grünfutter mit einer Produktionskapazität
-        von
-
-    *
-    *
-
-*    *   7.25.1
-
-    *   300 Tonnen oder mehr je Tag oder 600 Tonnen oder mehr je Tag, sofern
-        die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im Jahr in
-        Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.25.2
-
-    *   weniger als 300 Tonnen je Tag oder weniger als 600 Tonnen je Tag,
-        sofern die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im
-        Jahr in Betrieb ist, ausgenommen Anlagen zur Trocknung von selbst
-        gewonnenem Grünfutter im landwirtschaftlichen Betrieb;
-
-    *   **V**
-
-    *
-
-*    *   **7.26**
-
-    *   Anlagen zur Trocknung von Biertreber mit einer Produktionskapazität
-        von
-
-    *
-    *
-
-*    *   7.26.1
-
-    *   300 Tonnen oder mehr je Tag oder 600 Tonnen oder mehr je Tag, sofern
-        die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im Jahr in
-        Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.26.2
-
-    *   weniger als 300 Tonnen je Tag oder weniger als 600 Tonnen je Tag,
-        sofern die Anlage an nicht mehr als 90 aufeinanderfolgenden Tagen im
-        Jahr in Betrieb ist;
-
-    *   **V**
-
-    *
-
-*    *   **7.27**
 
     *   Brauereien mit einer Produktionskapazität von
 
     *
     *
 
-*    *   7.27.1
+*    *   7.25.1
 
     *   3 000 Hektoliter Bier oder mehr je Tag oder 6 000 Hektoliter Bier oder
         mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
@@ -3184,11 +2866,30 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   7.27.2
+*    *   7.25.2
 
     *   200 Hektoliter Bier oder mehr je Tag als
-        Vierteljahresdurchschnittswert, soweit nicht durch Nummer 7.27.1
+        Vierteljahresdurchschnittswert, soweit nicht von Nummer 7.25.1
         erfasst;
+
+    *   **V**
+
+    *
+
+*    *   **7.26**
+
+    *   Anlagen zur Herstellung von Speisewürzen, soweit nicht von Nummer 7.2
+        erfasst;
+
+    *   **V**
+
+    *
+
+*    *   **7.27**
+
+    *   Anlagen zum Rösten oder Mahlen von Kaffee oder Abpacken von gemahlenem
+        Kaffee mit einer Produktionskapazität von 0,5 Tonnen oder mehr
+        geröstetem Kaffee je Tag, soweit nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -3196,61 +2897,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.28**
 
-    *   Anlagen zur Herstellung von Speisewürzen aus
-
-    *
-    *
-
-*    *   7.28.1
-
-    *   tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
-        ausschließlich Milch, oder mit pflanzlichen Rohstoffen mit einer
-        Produktionskapazität von
-
-    *
-    *
-
-*    *   7.28.1.1
-
-    *   **P** Tonnen Speisewürzen oder mehr je Tag gemäß Mischungsregel,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.28.1.2
-
-    *   weniger als **P** Tonnen Speisewürzen je Tag gemäß Mischungsregel,
-
-    *   **V**
-
-    *
-
-*    *   7.28.2
-
-    *   ausschließlich pflanzlichen Rohstoffen mit einer Produktionskapazität
-        von
-
-    *
-    *
-
-*    *   7.28.2.1
-
-    *   300 Tonnen Speisewürzen oder mehr je Tag oder 600 Tonnen Speisewürzen
-        oder mehr je Tag, sofern die Anlage an nicht mehr als 90 aufeinander
-        folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.28.2.2
-
-    *   weniger als 300 Tonnen Speisewürzen je Tag oder weniger als 600 Tonnen
-        Speisewürzen je Tag, sofern die Anlage an nicht mehr als 90
-        aufeinander folgenden Tagen im Jahr in Betrieb ist;
+    *   Anlagen zum Rösten von Kaffee-Ersatzprodukten, Getreide, Kakaobohnen
+        oder Nüssen mit einer Produktionskapazität von 1 Tonne oder mehr
+        gerösteten Erzeugnissen je Tag, soweit nicht von Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -3258,28 +2907,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.29**
 
-    *   Anlagen zum Rösten oder Mahlen von Kaffee oder Abpacken von gemahlenem
-        Kaffee mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.29.1
-
-    *   300 Tonnen geröstetem Kaffee oder mehr je Tag oder 600 Tonnen
-        geröstetem Kaffee oder mehr je Tag, sofern die Anlage an nicht mehr
-        als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.29.2
-
-    *   0,5 Tonnen bis weniger als 300 Tonnen geröstetem Kaffee je Tag oder
-        weniger als 600 Tonnen geröstetem Kaffee je Tag, sofern die Anlage an
-        nicht mehr als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist;
+    *   Anlagen zur Herstellung von Kakaomasse aus Rohkakao oder zur
+        thermischen Veredelung von Kakao oder Schokoladenmasse oder zur
+        Herstellung von Lakritz mit einer Produktionskapazität von 50
+        Kilogramm oder mehr je Tag, soweit nicht in Nummer 7.2 erfasst;
 
     *   **V**
 
@@ -3287,138 +2918,12 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **7.30**
 
-    *   Anlagen zum Rösten von Kaffee-Ersatzprodukten, Getreide, Kakaobohnen
-        oder Nüssen mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.30.1
-
-    *   300 Tonnen gerösteten Erzeugnissen oder mehr je Tag oder 600 Tonnen
-        Erzeugnissen oder mehr je Tag, sofern die Anlage an nicht mehr als 90
-        aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.30.2
-
-    *   1 Tonne bis weniger als 300 Tonnen gerösteten Erzeugnissen je Tag oder
-        weniger als 600 Tonnen Erzeugnissen je Tag, sofern die Anlage an nicht
-        mehr als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist;
-
-    *   **V**
-
-    *
-
-*    *   **7.31**
-
-    *   Anlagen zur Herstellung von
-
-    *
-    *
-
-*    *   7.31.1
-
-    *   Süßwaren oder Sirup mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.31.1.1
-
-    *   **P** Tonnen oder mehr je Tag gemäß Mischungsregel bei der Verwendung
-        von tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
-        ausschließlich Milch, oder mit pflanzlichen Rohstoffen,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.31.1.2
-
-    *   300 Tonnen oder mehr je Tag bei der Verwendung ausschließlich
-        pflanzlicher Rohstoffe oder 600 Tonnen oder mehr je Tag bei der
-        Verwendung ausschließlich pflanzlicher Rohstoffe, sofern die Anlage an
-        nicht mehr als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.31.2
-
-    *   Kakaomasse aus Rohkakao oder thermischen Veredelung von Kakao oder
-        Schokoladenmasse mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.31.2.1
-
-    *   50 Kilogramm bis weniger als **P** Tonnen je Tag gemäß Mischungsregel
-        bei der Verwendung tierischer Rohstoffe, allein, ausgenommen bei
-        Verarbeitung von ausschließlich Milch, oder mit pflanzlichen
-        Rohstoffen,
-
-    *   **V**
-
-    *
-
-*    *   7.31.2.2
-
-    *   50 Kilogramm bis weniger als 300 Tonnen je Tag bei der Verwendung
-        ausschließlich pflanzlicher Rohstoffe oder weniger als 600 Tonnen je
-        Tag bei der Verwendung ausschließlich pflanzlicher Rohstoffe, sofern
-        die Anlage an nicht mehr als 90 aufeinander folgenden Tagen im Jahr in
-        Betrieb ist,
-
-    *   **V**
-
-    *
-
-*    *   7.31.3
-
-    *   Lakritz mit einer Produktionskapazität von
-
-    *
-    *
-
-*    *   7.31.3.1
-
-    *   50 Kilogramm bis weniger als **P** Tonnen je Tag gemäß Mischungsregel
-        bei der Verwendung tierischer Rohstoffe, allein, ausgenommen bei
-        Verarbeitung von ausschließlich Milch, oder mit pflanzlichen
-        Rohstoffen,
-
-    *   **V**
-
-    *
-
-*    *   7.31.3.2
-
-    *   weniger als 300 Tonnen je Tag bei der Verwendung ausschließlich
-        pflanzlicher Rohstoffe oder weniger als 600 Tonnen je Tag bei der
-        Verwendung ausschließlich pflanzlicher Rohstoffe, sofern die Anlage an
-        nicht mehr als 90 aufeinander folgenden Tagen im Jahr in Betrieb ist;
-
-    *   **V**
-
-    *
-
-*    *   **7.32**
-
     *   Anlagen zur Behandlung oder Verarbeitung von
 
     *
     *
 
-*    *   7.32.1
+*    *   7.30.1
 
     *   ausschließlich Milch mit einer Kapazität der eingehenden Milchmenge
         als Jahresdurchschnittswert von 200 Tonnen oder mehr Milch je Tag,
@@ -3428,7 +2933,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   7.32.2
+*    *   7.30.2
 
     *   ausschließlich Milch in Sprühtrocknern mit einer Kapazität der
         eingehenden Milchmenge als Jahresdurchschnittswert von 5 Tonnen bis
@@ -3438,54 +2943,27 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   7.32.3
+*    *   7.30.3
 
     *   Milcherzeugnissen oder Milchbestandteilen in Sprühtrocknern mit einer
         Produktionskapazität von 5 Tonnen oder mehr je Tag, soweit nicht von
-        Nummer 7.34.1 erfasst;
+        Nummer 7.2.1 erfasst;
 
     *   **V**
 
     *
 
-*    *   **7.33**
+*    *   **7.31**
 
-    *   (nicht besetzt)
+    *   Anlagen zur Aufzucht oder zur Devitalisierung durch Wärmebehandlung
+        von 20 Tonnen Insekten oder deren Entwicklungsstadien oder mehr je
+        Woche, soweit nicht von Nummer 7.2 erfasst;
 
-    *
-    *
-
-*    *   **7.34**
-
-    *   Anlagen zur Herstellung von sonstigen Nahrungs- oder
-        Futtermittelerzeugnissen aus
+    *   **V**
 
     *
-    *
 
-*    *   7.34.1
-
-    *   tierischen Rohstoffen, allein, ausgenommen bei Verarbeitung von
-        ausschließlich Milch, oder mit pflanzlichen Rohstoffen mit einer
-        Produktionskapazität von **P** Tonnen Fertigerzeugnissen oder mehr je
-        Tag gemäß Mischungsregel,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   7.34.2
-
-    *   ausschließlich pflanzlichen Rohstoffen mit einer Produktionskapazität
-        von 300 Tonnen Fertigerzeugnissen oder mehr je Tag;
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   **7.35**
+*    *   **7.32 – 7.35**
 
     *   (nicht besetzt)
 
@@ -3501,80 +2979,161 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **8.1**
 
-    *   Anlagen zur Beseitigung oder Verwertung fester, flüssiger oder in
-        Behältern gefasster gasförmiger Abfälle, Deponiegas oder anderer
-        gasförmiger Stoffe mit brennbaren Bestandteilen durch
+    *   Anlagen zur Behandlung gefährlicher Abfälle, soweit nicht von Nummer
+        8\.2.1, 8.2.6, 8.4.2 oder 8.4.3 erfasst, mit einer Durchsatzkapazität
+        von
 
     *
     *
 
 *    *   8.1.1
 
-    *   thermische Verfahren, insbesondere Entgasung, Plasmaverfahren,
-        Pyrolyse, Vergasung, Verbrennung oder eine Kombination dieser
-        Verfahren mit einer Durchsatzkapazität von
-
-    *
-    *
-
-*    *   8.1.1.1
-
-    *   10 Tonnen gefährlichen Abfällen oder mehr je Tag,
+    *   10 Tonnen oder mehr je Tag,
 
     *   **G**
 
     *   **E**
 
-
-*    *   8.1.1.2
-
-    *   weniger als 10 Tonnen gefährlichen Abfällen je Tag,
-
-    *   **G**
-
-    *
-
-*    *   8.1.1.3
-
-    *   3 Tonnen nicht gefährlichen Abfällen oder mehr je Stunde,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.1.1.4
-
-    *   weniger als 3 Tonnen nicht gefährlichen Abfällen je Stunde,
-        ausgenommen die Verbrennung von Altholz der Altholzkategorie A I und A
-        II nach der Altholzverordnung vom 15. August 2002 (BGBl. I S. 3302),
-        die zuletzt durch Artikel 6 der Verordnung vom 2. Dezember 2016 (BGBl.
-        I S. 2770) geändert worden ist,
-
-    *   **V**
-
-    *
-
-*    *   8.1.1.5
-
-    *   weniger als 3 Tonnen nicht gefährlichen Abfällen je Stunde, soweit
-        ausschließlich Altholz der Altholzkategorie A I und A II nach der
-        Altholzverordnung verbrannt wird und die Feuerungswärmeleistung 1
-        Megawatt oder mehr beträgt,
-
-    *   **V**
-
-    *
 
 *    *   8.1.2
 
-    *   Verbrennen von Altöl oder Deponiegas in einer Verbrennungsmotoranlage
-        mit einer Feuerungswärmeleistung von
+    *   weniger als 10 Tonnen je Tag, soweit eine chemische Behandlung
+        erfolgt, insbesondere chemische Emulsionsspaltung, Fällung, Flockung,
+        Neutralisation oder Oxidation,
 
-    *
-    *
+    *   **G**
 
-*    *   8.1.2.1
+    *   ****
+
+
+*    *   8.1.3
+
+    *   1 Tonne bis weniger als 10 Tonnen je Tag, soweit nicht von Nummer
+        8\.1.2. erfasst;
+
+    *   **V**
+
+    *   ****
+
+
+*    *   **8.2**
+
+    *   Anlagen zur thermischen Behandlung, insbesondere Entgasung,
+        Plasmaverfahren, Pyrolyse, Vergasung, Verbrennung oder eine
+        Kombination dieser Verfahren für feste, flüssige oder in Behältern
+        gefasste gasförmige Abfälle, für Deponiegas sowie für das Abfackeln
+        anderer gasförmiger Stoffe mit brennbaren Bestandteilen
+
+    *   ****
+
+    *   ****
+
+
+*    *   8.2.1
+
+    *   von gefährlichen Abfällen mit einer Durchsatzkapazität von
+
+    *   ****
+
+    *   ****
+
+
+*    *   8.2.1.1
+
+    *   10 Tonnen oder mehr je Tag,
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   8.2.1.2
+
+    *   weniger als 10 Tonnen je Tag,
+
+    *   **G**
+
+    *   ****
+
+
+*    *   8.2.2
+
+    *   von nicht gefährlichen Abfällen mit einer Durchsatzkapazität von
+
+    *   ****
+
+    *   ****
+
+
+*    *   8.2.2.1
+
+    *   3 Tonnen oder mehr je Stunde,
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   8.2.2.2
+
+    *   weniger als 3 Tonnen je Stunde, ausgenommen die Verbrennung von
+        Altholz der Altholzkategorie A I und A II nach der Altholzverordnung
+        vom 15. August 2002 (BGBl. I S. 3302), die zuletzt durch Artikel 120
+        der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden
+        ist, in der jeweils geltenden Fassung, welches keine Schwermetalle
+        infolge einer Behandlung oder Beschichtung enthält,
+
+    *   **V**
+
+    *   ****
+
+
+*    *   8.2.2.3
+
+    *   weniger als 3 Tonnen je Stunde, soweit ausschließlich Altholz der
+        Altholzkategorie A I und A II nach der Altholzverordnung verbrannt
+        wird und dieses keine Schwermetalle infolge einer Behandlung oder
+        Beschichtung enthält und die Feuerungswärmeleistung 1 Megawatt oder
+        mehr beträgt,
+
+    *   **V**
+
+    *   ****
+
+
+*    *   8.2.3
+
+    *   von nicht gefährlichen Abfällen zum Zwecke der Rückgewinnung von
+        Metallen oder Metallverbindungen soweit ausschließlich
+
+        –   edelmetallhaltige Abfälle, einschließlich der Präparation, ausgenommen
+            Anlagen die weniger als 10 Kilogramm Einsatzstoffe je Tag behandeln,
+            oder
+
+
+        –   mit organischen Verbindungen verunreinigte Metalle, Metallspänen oder
+            Walzzunder
+
+
+
+        behandelt werden,
+
+    *   **V**
+
+    *   ****
+
+
+*    *   8.2.4
+
+    *   von Deponiegas in einer Verbrennungsmotoranlage, mit einer
+        Feuerungswärmeleistung von
+
+    *   ****
+
+    *   ****
+
+
+*    *   8.2.4.1
 
     *   50 Megawatt oder mehr,
 
@@ -3583,96 +3142,159 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   8.1.2.2
+*    *   8.2.4.2
 
     *   weniger als 50 Megawatt,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   8.1.3
 
-    *   Abfackeln von Deponiegas oder anderen gasförmigen Stoffen, ausgenommen
-        über Notfackeln, die für den nicht bestimmungsgemäßen Betrieb
-        erforderlich sind;
+*    *   8.2.5
+
+    *   von Deponiegas (einschließlich durch Abfackeln), außer in einer
+        Verbrennungsmotoranlage, oder von anderen gasförmigen Stoffen durch
+        Abfackeln, ausgenommen über Notfackeln, die für den nicht
+        bestimmungsgemäßen Betrieb erforderlich sind,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.2**
 
-    *   (nicht besetzt)
+*    *   8.2.6
 
-    *
-    *
+    *   von teer- oder pechhaltigen Straßenausbaustoffen zur Rückgewinnung
+        mineralischer Stoffe (Gesteinskörnung) mit einer Durchsatzkapazität
+        von
+
+    *   ****
+
+    *   ****
+
+
+*    *   8.2.6.1
+
+    *   10 Tonnen oder mehr je Tag,
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   8.2.6.2
+
+    *   weniger als 10 Tonnen je Tag;
+
+    *   **G**
+
+    *   ****
+
 
 *    *   **8.3**
 
-    *   Anlagen zur
+    *   Anlagen zur Behandlung nicht gefährlicher Abfälle, soweit nicht von
+        Nummer 8.2.2 erfasst, durch
 
     *
     *
 
 *    *   8.3.1
 
-    *   thermischen Aufbereitung von Stahlwerksstäuben für die Gewinnung von
-        Metallen oder Metallverbindungen im Drehrohr oder in einer
-        Wirbelschicht,
+    *
+        i)  biologische Behandlung (wie z. B. die anaerobe Vergärung oder
+            Ko-Vergärung), soweit nicht von Nummer 8.3.3 oder 8.4.1 erfasst,
+
+
+        ii) physikalisch-chemische Behandlung, ausgenommen rein mechanische
+            Behandlung sowie Aufbereitung von Bodenmaterial, Baggergut,
+            Gleisschotter und mineralischen Abfällen, die aus Baumaßnahmen sowie
+            der Herstellung mineralischer Bauprodukte stammen, durch
+            nassmechanische Aufbereitung ausschließlich mit Wasser zu dem
+            Hauptzweck der güteüberwachten Verwertung der gewonnenen Stoffe,
+
+
+        iii) Abfallvorbehandlung für die Verbrennung oder Mitverbrennung,
+
+
+        iv) Behandlung von Schlacken und Asche,
+
+
+        v)  Behandlung von metallischen Abfällen – unter Einschluss von
+            schadstoffentfrachteten Elektro- und Elektronik-Altgeräten sowie
+            schadstoffentfrachteten Altfahrzeugen und ihren Bestandteilen – in
+            Schredderanlagen,
+
+
+
+        mit einer Durchsatzkapazität von
+
+    *
+    *
+
+*    *   8.3.1.1
+
+    *   50 Tonnen oder mehr je Tag,
 
     *   **G**
 
-    *
+    *   **E**
+
+
+*    *   8.3.1.2
+
+    *   von 10 Tonnen bis weniger als 50 Tonnen je Tag,
+
+    *   **V**
+
+    *   ****
+
 
 *    *   8.3.2
 
-    *   Behandlung zum Zweck der Rückgewinnung von Metallen oder
-        Metallverbindungen durch thermische Verfahren, insbesondere Pyrolyse,
-        Verbrennung oder eine Kombination dieser Verfahren, sofern diese
-        Abfälle nicht gefährlich sind, von
-
-    *
-    *
-
-*    *   8.3.2.1
-
-    *   edelmetallhaltigen Abfällen, einschließlich der Präparation, soweit
-        die Menge der Einsatzstoffe 10 Kilogramm oder mehr je Tag beträgt,
+    *   sonstige Behandlung, insbesondere für das Recycling, soweit nicht von
+        Nummer 8.3.1, 8.3.3, 8.4.1 oder 8.4.2 erfasst, mit einer
+        Durchsatzkapazität von 10 Tonnen oder mehr je Tag, ausgenommen Anlagen
+        zum Häckseln von ausschließlich Grünabfall und Anlagen zum Brechen
+        mineralischer Abfälle, soweit die Behandlung an nicht mehr als 10
+        Tagen im Jahr erfolgt,
 
     *   **V**
 
     *
 
-*    *   8.3.2.2
+*    *   8.3.3
 
-    *   von mit organischen Verbindungen verunreinigten Metallen, Metallspänen
-        oder Walzzunder;
+    *   biologische Behandlung zur Verwertung von Bioabfällen durch aerobe
+        Verfahren (Kompostierung), anaerobe Verfahren (Vergärung) oder eine
+        Kombination aus den genannten Verfahren (Kaskadennutzung), soweit
+        nicht von Nummer 8.4.1 erfasst, mit einer Durchsatzkapazität von
+
+    *
+    *
+
+*    *   8.3.3.1
+
+    *   100 Tonnen oder mehr je Tag, wenn die anaerobe Vergärung als einzige
+        Abfallbehandlungstätigkeit besteht,
+
+    *   **G**
+
+    *   **E**
+
+
+*    *   8.3.3.2
+
+    *   10 Tonnen bis weniger als 100 Tonnen je Tag, wenn die anaerobe
+        Vergärung als einzige Abfallbehandlungstätigkeit besteht,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.4**
 
-    *   Anlagen, in denen Stoffe aus in Haushaltungen anfallenden oder aus
-        hausmüllähnlichen Abfällen durch Sortieren für den
-        Wirtschaftskreislauf zurückgewonnen werden, mit einer
-        Durchsatzkapazität von 10 Tonnen Einsatzstoffen oder mehr je Tag;
-
-    *   **V**
-
-    *
-
-*    *   **8.5**
-
-    *   Anlagen zur Erzeugung von Kompost aus organischen Abfällen mit einer
-        Durchsatzkapazität an Einsatzstoffen von
-
-    *
-    *
-
-*    *   8.5.1
+*    *   8.3.3.3
 
     *   75 Tonnen oder mehr je Tag,
 
@@ -3681,82 +3303,34 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   8.5.2
+*    *   8.3.3.4
 
     *   10 Tonnen bis weniger als 75 Tonnen je Tag;
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.6**
 
-    *   Anlagen zur biologischen Behandlung, soweit nicht durch Nummer 8.5
-        oder 8.7 erfasst, von
+*    *   **8.4**
 
-    *
-    *
-
-*    *   8.6.1
-
-    *   gefährlichen Abfällen mit einer Durchsatzkapazität an Einsatzstoffen
-        von
+    *   Anlagen zur
 
     *
     *
 
-*    *   8.6.1.1
+*    *   8.4.1
 
-    *   10 Tonnen oder mehr je Tag,
+    *   biologischen Behandlung von Gülle, soweit die Behandlung
+        ausschließlich zur Verwertung durch anaerobe Vergärung
+        (Biogaserzeugung) erfolgt, mit einer Durchsatzkapazität von
 
-    *   **G**
+    *   ****
 
-    *   **E**
-
-
-*    *   8.6.1.2
-
-    *   1 Tonne bis weniger als 10 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.6.2
-
-    *   nicht gefährlichen Abfällen, soweit nicht durch Nummer 8.6.3 erfasst,
-        mit einer Durchsatzkapazität an Einsatzstoffen von
-
-    *
-    *
-
-*    *   8.6.2.1
-
-    *   50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
+    *   ****
 
 
-*    *   8.6.2.2
-
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.6.3
-
-    *   Gülle, soweit die Behandlung ausschließlich zur Verwertung durch
-        anaerobe Vergärung (Biogaserzeugung) erfolgt, mit einer
-        Durchsatzkapazität von
-
-    *
-    *
-
-*    *   8.6.3.1
+*    *   8.4.1.1
 
     *   100 Tonnen oder mehr je Tag,
 
@@ -3765,352 +3339,69 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   8.6.3.2
+*    *   8.4.1.2
 
     *   weniger als 100 Tonnen je Tag, soweit die Produktionskapazität von
-        Rohgas 1,2 Mio. Normkubikmetern je Jahr oder mehr beträgt;
+        Rohgas 1,2 Million Normkubikmeter je Jahr oder mehr beträgt,
 
     *   **V**
 
-    *
-
-*    *   **8.7**
-
-    *   Anlagen zur Behandlung von verunreinigtem Boden durch biologische
-        Verfahren, Entgasen, Strippen oder Waschen mit einem Einsatz an
-        verunreinigtem Boden bei
-
-    *
-    *
-
-*    *   8.7.1
-
-    *   gefährlichen Abfällen von
-
-    *
-    *
-
-*    *   8.7.1.1
-
-    *   10 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
+    *   ****
 
 
-*    *   8.7.1.2
+*    *   8.4.2
 
-    *   1 Tonne bis weniger als 10 Tonnen je Tag,
+    *   Behandlung von
+
+        1.  Altfahrzeugen gemäß § 2 Absatz 1 Nummer 2 der Altfahrzeug-Verordnung
+            in der Fassung der Bekanntmachung vom 21. Juni 2002 (BGBl. I S. 2214),
+            die zuletzt durch Artikel 1 der Verordnung vom 18. November 2020
+            (BGBl. I S. 2451) geändert worden ist – einschließlich Trockenlegung –
+            mit einer Durchsatzkapazität von 5 oder mehr Fahrzeugen je Woche oder
+
+
+        2.  sonstigen Nutzfahrzeugen, Bussen, Sonderfahrzeugen oder
+            Schienenfahrzeugen – einschließlich Trockenlegung – mit einer
+            Durchsatzkapazität von 10 Tonnen oder mehr je Woche,
+
+
+
+        ausgenommen Anlagen, die durch die Nummern 8.3.1 erfasst werden,
 
     *   **V**
 
-    *
-
-*    *   8.7.2
-
-    *   nicht gefährlichen Abfällen von
-
-    *
-    *
-
-*    *   8.7.2.1
-
-    *   50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
+    *   ****
 
 
-*    *   8.7.2.2
+*    *   8.4.3
 
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag;
+    *   Demontage von Schiffen, Booten und Schwimmkörpern aus der Binnen- und
+        Seeschifffahrt, die Abfall sind, mit einer wöchentlichen
+        Durchsatzkapazität von 10 Tonnen oder mehr;
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.8**
 
-    *   Anlagen zur chemischen Behandlung, insbesondere zur chemischen
-        Emulsionsspaltung, Fällung, Flockung, Kalzinierung, Neutralisation
-        oder Oxidation, von
-
-    *
-    *
-
-*    *   8.8.1
-
-    *   gefährlichen Abfällen mit einer Durchsatzkapazität an Einsatzstoffen
-        von
-
-    *
-    *
-
-*    *   8.8.1.1
-
-    *   10 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.8.1.2
-
-    *   weniger als 10 Tonnen je Tag,
-
-    *   **G**
-
-    *
-
-*    *   8.8.2
-
-    *   nicht gefährlichen Abfällen mit einer Durchsatzkapazität an
-        Einsatzstoffen von
-
-    *
-    *
-
-*    *   8.8.2.1
-
-    *   50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.8.2.2
-
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag;
-
-    *   **V**
-
-    *
-
-*    *   **8.9**
-
-    *   Anlagen zur Behandlung von
-
-    *
-    *
-
-*    *   8.9.1
-
-    *   nicht gefährlichen metallischen Abfällen in Schredderanlagen mit einer
-        Durchsatzkapazität an Einsatzstoffen von
-
-    *
-    *
-
-*    *   8.9.1.1
-
-    *   50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.9.1.2
-
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.9.2
-
-    *   Altfahrzeugen, sonstigen Nutzfahrzeugen, Bussen oder Sonderfahrzeugen
-        (einschließlich der Trockenlegung) mit einer Durchsatzkapazität je
-        Woche von 5 oder mehr Altfahrzeugen, sonstigen Nutzfahrzeugen, Bussen
-        oder Sonderfahrzeugen;
-
-    *   **V**
-
-    *
-
-*    *   **8.10**
-
-    *   Anlagen zur physikalisch-chemischen Behandlung, insbesondere zum
-        Destillieren, Trocknen oder Verdampfen, mit einer Durchsatzkapazität
-        an Einsatzstoffen bei
-
-    *
-    *
-
-*    *   8.10.1
-
-    *   gefährlichen Abfällen von
-
-    *
-    *
-
-*    *   8.10.1.1
-
-    *   10 Tonnen je Tag oder mehr,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.10.1.2
-
-    *   1 Tonne bis weniger als 10 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.10.2
-
-    *   nicht gefährlichen Abfällen von
-
-    *
-    *
-
-*    *   8.10.2.1
-
-    *   50 Tonnen je Tag oder mehr,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.10.2.2
-
-    *   10 Tonnen bis weniger als 50 Tonnen je Tag;
-
-    *   **V**
-
-    *
-
-*    *   **8.11**
-
-    *   Anlagen zur
-
-    *
-    *
-
-*    *   8.11.1
-
-    *   Behandlung von gefährlichen Abfällen, ausgenommen Anlagen, die durch
-        die Nummern 8.1 und 8.8 erfasst werden,
-
-        1.  durch Vermengung oder Vermischung sowie durch Konditionierung,
-
-
-        2.  zum Zweck der Hauptverwendung als Brennstoff oder der Energieerzeugung
-            durch andere Mittel,
-
-
-        3.  zum Zweck der Ölraffination oder anderer Wiedergewinnungsmöglichkeiten
-            von Öl,
-
-
-        4.  zum Zweck der Regenerierung von Basen oder Säuren,
-
-
-        5.  zum Zweck der Rückgewinnung oder Regenerierung von organischen
-            Lösungsmitteln oder
-
-
-        6.  zum Zweck der Wiedergewinnung von Bestandteilen, die der Bekämpfung
-            von Verunreinigungen dienen, einschließlich der Wiedergewinnung von
-            Katalysatorbestandteilen,
-
-
-
-        mit einer Durchsatzkapazität an Einsatzstoffen von
-
-    *
-    *
-
-*    *   8.11.1.1
-
-    *   10 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.11.1.2
-
-    *   1 Tonne bis weniger als 10 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.11.2
-
-    *   sonstigen Behandlung, ausgenommen Anlagen, die durch die Nummern 8.1
-        bis 8.10 erfasst werden, mit einer Durchsatzkapazität von
-
-    *
-    *
-
-*    *   8.11.2.1
-
-    *   gefährlichen Abfällen von 10 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.11.2.2
-
-    *   gefährlichen Abfällen von 1 Tonne bis weniger als 10 Tonnen je Tag,
-
-    *   **V**
-
-    *
-
-*    *   8.11.2.3
-
-    *   nicht gefährlichen Abfällen, soweit diese für die Verbrennung oder
-        Mitverbrennung vorbehandelt werden oder es sich um Schlacken oder
-        Aschen handelt, von 50 Tonnen oder mehr je Tag,
-
-    *   **G**
-
-    *   **E**
-
-
-*    *   8.11.2.4
-
-    *   nicht gefährlichen Abfällen, soweit nicht durch die Nummer 8.11.2.3
-        erfasst, von 10 Tonnen oder mehr je Tag;
-
-    *   **V**
-
-    *
-
-*    *   **8.12**
+*    *   **8.5**
 
     *   Anlagen zur zeitweiligen Lagerung von Abfällen, auch soweit es sich um
         Schlämme handelt, ausgenommen die zeitweilige Lagerung bis zum
         Einsammeln auf dem Gelände der Entstehung der Abfälle und Anlagen, die
-        durch Nummer 8.14 erfasst werden bei
+        durch Nummer 8.7 erfasst werden, bei
 
     *
     *
 
-*    *   8.12.1
+*    *   8.5.1
 
     *   gefährlichen Abfällen mit einer Gesamtlagerkapazität von
 
     *
     *
 
-*    *   8.12.1.1
+*    *   8.5.1.1
 
     *   50 Tonnen oder mehr,
 
@@ -4119,49 +3410,48 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   **E**
 
 
-*    *   8.12.1.2
+*    *   8.5.1.2
 
     *   30 Tonnen bis weniger als 50 Tonnen,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   8.12.2
+
+*    *   8.5.2
 
     *   nicht gefährlichen Abfällen mit einer Gesamtlagerkapazität von 100
-        Tonnen oder mehr,
+        Tonnen oder mehr, ausgenommen Anlagen, die durch Nummer 8.5.4 erfasst
+        werden,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   8.12.3
 
-    *   Eisen- oder Nichteisenschrotten, einschließlich Autowracks, mit
+*    *   8.5.3
 
-    *
-    *
-
-*    *   8.12.3.1
-
-    *   einer Gesamtlagerfläche von 15 000 Quadratmetern oder mehr oder einer
-        Gesamtlagerkapazität von 1 500 Tonnen oder mehr,
-
-    *   **G**
-
-    *
-
-*    *   8.12.3.2
-
-    *   einer Gesamtlagerfläche von 1 000 bis weniger als 15 000 Quadratmetern
-        oder einer Gesamtlagerkapazität von 100 bis weniger als 1 500 Tonnen;
+    *   Eisen- oder Nichteisenschrotten, einschließlich Autowracks, mit einer
+        Gesamtlagerkapazität von 100 Tonnen oder mehr,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.13**
+
+*    *   8.5.4
+
+    *   als nicht gefährlicher Abfall eingestufter Boden und Steine, Baggergut
+        oder Gleisschotter mit einer Gesamtlagerkapazität von 500 Tonnen oder
+        mehr;
+
+    *   **V**
+
+    *   ****
+
+
+*    *   **8.6**
 
     *   Anlagen zur zeitweiligen Lagerung von nicht gefährlichen Abfällen,
         soweit es sich um Gülle oder Gärreste handelt, mit einer
@@ -4169,119 +3459,114 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.14**
+
+*    *   **8.7**
 
     *   Anlagen zum Lagern von Abfällen über einen Zeitraum von jeweils mehr
-        als einem Jahr mit
+        als einem Jahr
 
     *
     *
 
-*    *   8.14.1
+*    *   8.7.1
 
-    *   einer Gesamtlagerkapazität von mehr als 50 Tonnen, soweit die Lagerung
-        untertägig erfolgt,
+    *   mit einer Gesamtlagerkapazität von mehr als 50 Tonnen gefährlicher
+        Abfälle, soweit die Lagerung untertägig erfolgt,
 
     *   **G**
 
     *   **E**
 
 
-*    *   8.14.2
+*    *   8.7.2
 
-    *   einer Aufnahmekapazität von 10 Tonnen oder mehr je Tag oder einer
-        Gesamtlagerkapazität von 25 000 Tonnen oder mehr,
+    *   mit einer Aufnahmekapazität von 10 Tonnen oder mehr je Tag oder einer
+        Gesamtlagerkapazität von 25 000 Tonnen oder mehr für
 
-    *
-    *
+    *   ****
 
-*    *   8.14.2.1
+    *   ****
 
-    *   für andere Abfälle als Inertabfälle,
+
+*    *   8.7.2.1
+
+    *   andere Abfälle als Inertabfälle,
 
     *   **G**
 
     *   **E**
 
 
-*    *   8.14.2.2
+*    *   8.7.2.2
 
-    *   für Inertabfälle,
+    *   Inertabfälle,
 
-    *   **G**
+    *   **V**
 
-    *
+    *   ****
 
-*    *   8.14.3
 
-    *   einer Aufnahmekapazität von weniger als 10 Tonnen je Tag und einer
+*    *   8.7.3
+
+    *   mit einer Aufnahmekapazität von weniger als 10 Tonnen je Tag und einer
         Gesamtlagerkapazität von
 
-    *
-    *
+    *   ****
 
-*    *   8.14.3.1
+    *   ****
+
+
+*    *   8.7.3.1
 
     *   weniger als 25 000 Tonnen, soweit es sich um gefährliche Abfälle
         handelt,
 
     *   **G**
 
-    *
+    *   ****
 
-*    *   8.14.3.2
 
-    *   150 Tonnen bis weniger als 25 000 Tonnen, soweit es sich um nicht
-        gefährliche Abfälle handelt,
+*    *   8.7.3.2
 
-    *   **G**
-
-    *
-
-*    *   8.14.3.3
-
-    *   weniger als 150 Tonnen, soweit es sich um nicht gefährliche Abfälle
-        handelt;
+    *   weniger als 25 000 Tonnen, soweit es sich um nicht gefährliche Abfälle
+        oder Inertabfälle handelt;
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   **8.15**
+
+*    *   **8.8**
 
     *   Anlagen zum Umschlagen von Abfällen, ausgenommen Anlagen zum
         Umschlagen von Erdaushub oder von Gestein, das bei der Gewinnung oder
-        Aufbereitung von Bodenschätzen anfällt, soweit nicht von Nummer 8.12
-        oder 8.14 erfasst, mit einer Kapazität von
+        Aufbereitung von Bodenschätzen anfällt, soweit nicht von Nummer 8.5
+        oder 8.7 erfasst, mit einer Kapazität von
 
-    *
-    *
+    *   ****
 
-*    *   8.15.1
+    *   ****
 
-    *   10 Tonnen oder mehr gefährlichen Abfällen je Tag,
 
-    *   **G**
+*    *   8.8.1
 
-    *
-
-*    *   8.15.2
-
-    *   1 Tonne bis weniger als 10 Tonnen gefährlichen Abfällen je Tag,
+    *   1 Tonne oder mehr gefährlichen Abfällen je Tag,
 
     *   **V**
 
-    *
+    *   ****
 
-*    *   8.15.3
+
+*    *   8.8.2
 
     *   100 Tonnen oder mehr nicht gefährlichen Abfällen je Tag;
 
     *   **V**
 
-    *
+    *   ****
+
 
 *    *   **9.**
 
@@ -4296,7 +3581,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         Temperatur von 293,15 Kelvin und einem Standarddruck von 101,3
         Kilopascal vollständig gasförmig vorliegen und dabei einen
         Explosionsbereich in Luft haben (entzündbare Gase), in Behältern oder
-        von Erzeugnissen, die diese Stoffe oder Gemische z. B. als Treibmittel
+        von Erzeugnissen, die diese Stoffe oder Gemische z. B. als Treibmittel
         oder Brenngas enthalten, dienen, ausgenommen Erdgasröhrenspeicher und
         Anlagen, die von Nummer 9.3 erfasst werden,
 
@@ -4307,14 +3592,15 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   soweit es sich nicht ausschließlich um Einzelbehältnisse mit einem
         Volumen von jeweils nicht mehr als 1 000 Kubikzentimeter handelt, mit
-        einem Fassungsvermögen von
+        einem Fassungsvermögen entzündbarer Gase von
 
-    *
+    *   ****
+
     *
 
 *    *   9.1.1.1
 
-    *   50 Tonnen oder mehr,
+    *   200 000 Tonnen oder mehr,
 
     *   **G**
 
@@ -4322,7 +3608,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   9.1.1.2
 
-    *   3 Tonnen bis weniger als 50 Tonnen,
+    *   10 Tonnen bis weniger als 200 000 Tonnen,
 
     *   **V**
 
@@ -4332,7 +3618,22 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   soweit es sich ausschließlich um Einzelbehältnisse mit einem Volumen
         von jeweils nicht mehr als 1 000 Kubikzentimeter handelt, mit einem
-        Fassungsvermögen entzündbarer Gase von 30 Tonnen oder mehr;
+        Fassungsvermögen entzündbarer Gase von
+
+    *
+    *
+
+*    *   9.1.2.1
+
+    *   200 000 Tonnen oder mehr,
+
+    *   **G**
+
+    *
+
+*    *   9.1.2.2
+
+    *   30 Tonnen bis weniger als 200 000 Tonnen;
 
     *   **V**
 
@@ -4349,14 +3650,23 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   9.2.1
 
-    *   10 000 Tonnen oder mehr, soweit die Flüssigkeiten einen Flammpunkt von
-        373,15 Kelvin oder weniger haben,
+    *   200 000 Tonnen oder mehr, soweit die Flüssigkeiten einen Flammpunkt
+        von 373,15 Kelvin oder weniger haben,
 
     *   **G**
 
     *
 
 *    *   9.2.2
+
+    *   10 000 Tonnen bis weniger als 200 000 Tonnen, soweit die Flüssigkeiten
+        einen Flammpunkt von 373,15 Kelvin oder weniger haben,
+
+    *   **V**
+
+    *
+
+*    *   9.2.3
 
     *   5 000 Tonnen bis weniger als 10 000 Tonnen, soweit die Flüssigkeiten
         einen Flammpunkt unter 294,15 Kelvin haben und deren Siedepunkt bei
@@ -4368,16 +3678,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **9.3**
 
-    *   Anlagen, die der Lagerung von in der Stoffliste zu Nummer 9.3 (Anhang
-        2) genannten Stoffen dienen, mit einer Lagerkapazität von
+    *   Anlagen, die der Lagerung von Stoffen aus der Stoffliste in Anhang 2
+        dienen, unter Beachtung der Quotienten-/Additionsregel nach Anhang 2,
+        mit einer Lagerkapazität von
 
-    *
+    *   ****
+
     *
 
 *    *   9.3.1
 
-    *   den in Spalte 4 der Stoffliste (Anhang 2) ausgewiesenen Mengen oder
-        mehr,
+    *   200 000 Tonnen oder mehr,
 
     *   **G**
 
@@ -4385,8 +3696,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   9.3.2
 
-    *   den in Spalte 3 der Stoffliste (Anhang 2) bis weniger als den in
-        Spalte 4 der Anlage ausgewiesenen Mengen;
+    *   den in Spalte 3 der Stoffliste (Anhang 2) ausgewiesenen Mengen oder
+        mehr, soweit nicht von der Nummer 9.3.1 erfasst;
 
     *   **V**
 
@@ -4432,8 +3743,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   9.12 –
-        **9.35**
+*    *   **9.12 – 9.35**
 
     *   (nicht besetzt)
 
@@ -4454,9 +3764,24 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Anlagen, die der Lagerung von Erdöl, petrochemischen oder chemischen
         Stoffen oder Erzeugnissen dienen, ausgenommen Anlagen, die von den
         Nummern 9.1, 9.2 oder 9.3 erfasst werden, mit einem Fassungsvermögen
-        von 25 000 Tonnen oder mehr;
+        von
+
+    *
+    *
+
+*    *   9.37.1
+
+    *   200 000 Tonnen oder mehr,
 
     *   **G**
+
+    *
+
+*    *   9.37.2
+
+    *   25 000 Tonnen bis weniger als 200 000 Tonnen;
+
+    *   **V**
 
     *
 
@@ -4470,7 +3795,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   **10.1**
 
     *   Anlagen, in denen mit explosionsgefährlichen oder explosionsfähigen
-        Stoffen im Sinne des Sprengstoffgesetzes umgegangen wird zur
+        Stoffen im Sinne des Sprengstoffgesetzes umgegangen wird, zur
 
         1.  Herstellung, Bearbeitung oder Verarbeitung dieser Stoffe, zur
             Verwendung als Sprengstoffe, Zündstoffe, Treibstoffe, pyrotechnische
@@ -4479,12 +3804,29 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
             ortsbewegliche Mischladegeräte, oder
 
 
-        2.  Wiedergewinnung oder Vernichtung dieser Stoffe;
+        2.  Wiedergewinnung oder Vernichtung dieser Stoffe,
 
 
 
+        soweit nicht von Nummer 4.1 erfasst, mit einer Kapazität von
+
+    *   ****
+
+    *
+
+*    *   10.1.1
+
+    *   10 Tonnen und mehr Nettoexplosivmasse je Jahr,
 
     *   **G**
+
+    *
+
+*    *   10.1.2
+
+    *   weniger als 10 Tonnen Nettoexplosivmasse je Jahr;
+
+    *   **V**
 
     *
 
@@ -4497,16 +3839,17 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **10.3**
 
-    *   Eigenständig betriebene Anlagen zur Behandlung der Abgase
-        (Verminderung von Luftschadstoffen) aus nach den Nummern dieses
-        Anhangs genehmigungsbedürftigen Anlagen,
+    *   Eigenständig betriebene Anlagen zur Behandlung der Abgase zur
+        Verminderung von Luftschadstoffen aus nach den Nummern dieses Anhangs
+        genehmigungsbedürftigen Anlagen,
 
     *
     *
 
 *    *   10.3.1
 
-    *   soweit in Spalte d mit dem Buchstaben **E** gekennzeichnet,
+    *   soweit in Spalte d mit dem Buchstaben **E**gekennzeichnet und nicht
+        von Nummer 10.4 erfasst,
 
     *   **G**
 
@@ -4515,14 +3858,14 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.3.2
 
-    *   soweit in Spalte d mit dem Buchstaben **E** nicht gekennzeichnet und
+    *   soweit in Spalte d mit dem Buchstaben **E**nicht gekennzeichnet und
 
     *
     *
 
 *    *   10.3.2.1
 
-    *   in Spalte c mit dem Buchstaben **G** gekennzeichnet,
+    *   in Spalte c mit dem Buchstaben **G**gekennzeichnet,
 
     *   **G**
 
@@ -4530,7 +3873,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.3.2.2
 
-    *   in Spalte c mit dem Buchstaben **V** gekennzeichnet;
+    *   in Spalte c mit dem Buchstaben **V**gekennzeichnet;
 
     *   **V**
 
@@ -4576,24 +3919,11 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.7.1
 
-    *   Schwefel oder Schwefelverbindungen mit einem Einsatz von
-
-    *
-    *
-
-*    *   10.7.1.1
-
-    *   25 Tonnen oder mehr Kautschuk je Stunde,
-
-    *   **G**
-
-    *
-
-*    *   10.7.1.2
-
-    *   weniger als 25 Tonnen Kautschuk je Stunde, ausgenommen Anlagen, in
-        denen weniger als 50 Kilogramm Kautschuk je Stunde verarbeitet werden
-        oder ausschließlich vorvulkanisierter Kautschuk eingesetzt wird,
+    *   Schwefel oder Schwefelverbindungen mit einer Verarbeitungskapazität
+        von 50 Kilogramm oder mehr Kautschuk je Stunde, ausgenommen Anlagen,
+        mit einer Verarbeitungskapazität von weniger als 25 Tonnen Kautschuk
+        je Stunde, in denen ausschließlich vorvulkanisierter Kautschuk
+        eingesetzt wird,
 
     *   **V**
 
@@ -4601,23 +3931,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.7.2
 
-    *   halogenierten Peroxiden mit einem Einsatz von
-
-    *
-    *
-
-*    *   10.7.2.1
-
-    *   25 Tonnen oder mehr Kautschuk je Stunde,
-
-    *   **G**
-
-    *
-
-*    *   10.7.2.2
-
-    *   weniger als 25 Tonnen Kautschuk je Stunde, ausgenommen Anlagen, in
-        denen weniger als 30 Kilogramm Kautschuk je Stunde verarbeitet werden;
+    *   halogenierten Peroxiden mit Verarbeitungskapazität von 30 Kilogramm
+        oder mehr Kautschuk je Stunde;
 
     *   **V**
 
@@ -4644,16 +3959,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **10.10**
 
-    *   Anlagen zur Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder zum
-        Färben von Fasern oder Textilien mit
+    *   Anlagen zur
 
     *
     *
 
 *    *   10.10.1
 
-    *   einer Verarbeitungskapazität von 10 Tonnen oder mehr Fasern oder
-        Textilien je Tag,
+    *   Vorbehandlung (Waschen, Bleichen, Mercerisieren), zum Färben oder zur
+        Ausrüstung von Fasern oder Textilien mit einer Verarbeitungskapazität
+        von 10 Tonnen oder mehr Fasern oder Textilien je Tag,
 
     *   **G**
 
@@ -4661,6 +3976,15 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 *    *   10.10.2
+
+    *   Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder zum Färben von
+        Fasern oder Textilien mit
+
+    *   ****
+
+    *
+
+*    *   10.10.2.1
 
     *   einer Färbekapazität von 2 Tonnen bis weniger als 10 Tonnen Fasern
         oder Textilien je Tag bei Anlagen zum Färben von Fasern oder Textilien
@@ -4672,7 +3996,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   10.10.3
+*    *   10.10.2.2
 
     *   einer Bleichkapazität von weniger als 10 Tonnen Fasern oder Textilien
         je Tag bei Anlagen zum Bleichen von Fasern oder Textilien unter
@@ -4682,7 +4006,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *
 
-*    *   **10.11 –10.14**
+*    *   **10.11 – 10.14**
 
     *   (nicht besetzt)
 
@@ -4708,7 +4032,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 
-        mit einer Feuerungswärmeleistung von insgesamt 300 Kilowatt oder mehr,
+        mit einer Feuerungswärmeleistung von insgesamt 1 Megawatt oder mehr,
 
     *   **V**
 
@@ -4716,23 +4040,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.15.2
 
-    *   Gasturbinen oder Triebwerken mit einer Feuerungswärmeleistung von
-        insgesamt
-
-    *
-    *
-
-*    *   10.15.2.1
-
-    *   200 Megawatt oder mehr,
-
-    *   **G**
-
-    *
-
-*    *   10.15.2.2
-
-    *   weniger als 200 Megawatt;
+    *   Gasturbinen oder Triebwerken;
 
     *   **V**
 
@@ -4740,7 +4048,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **10.16**
 
-    *   Prüfstände für oder mit Luftschrauben;
+    *   Prüfstände für oder mit Luftschrauben, ausgenommen Windkanäle, die in
+        geschlossenen Räumen betrieben werden;
 
     *   **V**
 
@@ -4748,16 +4057,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **10.17**
 
-    *   Renn- oder Teststrecken für Kraftfahrzeuge,
+    *   Anlagen für die Nutzung motorbetriebener Fahrzeuge
 
     *
     *
 
 *    *   10.17.1
 
-    *   als ständige Anlagen,
+    *   als ständige Renn- oder Teststrecken für Kraftfahrzeuge,
 
-    *   **G**
+    *   **V**
 
     *
 
@@ -4776,7 +4085,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Schießstände für Handfeuerwaffen, ausgenommen solche in geschlossenen
         Räumen und solche für Schusswaffen bis zu einem Kaliber von 5,6 mm lfB
         (.22 l.r.) für Munition mit Randfeuerzündung, wenn die Mündungsenergie
-        der Geschosse höchstens 200 Joule (J) beträgt, (Kleinkaliberwaffen)
+        der Geschosse höchstens 200 Joule (J) beträgt, (Kleinkaliberwaffen),
         und Schießplätze, ausgenommen solche für Kleinkaliberwaffen;
 
     *   **V**
@@ -4826,16 +4135,10 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   mit einem Rauminhalt der Begasungs- oder Sterilisationskammer oder des
         zu begasenden Behälters von 1 Kubikmeter oder mehr, soweit Stoffe oder
         Gemische eingesetzt werden, die gemäß der Verordnung (EG) Nr.
-        1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember
-        2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
-        Gemischen, zur Änderung und Aufhebung der Richtlinie 67/548/EWG und
-        1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L
-        353 vom 31.12.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr.
-        2016/918 (ABl. L 156 vom 14.6.2016, S. 1) geändert worden ist, in die
-        Gefahrenklassen „akute Toxizität“ Kategorien 1, 2 oder 3, „spezifische
-        Zielorgan-Toxizität (einmalige Exposition)“ Kategorie 1 oder
-        „Spezifische Zielorgan-Toxizität (wiederholte Exposition)“ Kategorie 1
-        einzustufen sind,
+        1272/2008 in die Gefahrenklassen „akute Toxizität“ Kategorien 1, 2
+        oder 3, „spezifische Zielorgan-Toxizität (einmalige Exposition)“
+        Kategorie 1 oder „spezifische Zielorgan-Toxizität (wiederholte
+        Exposition)“ Kategorie 1 einzustufen sind,
 
     *   **V**
 
@@ -4856,7 +4159,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
         Thermosolieren, Beschichten, Imprägnieren oder Appretieren,
         einschließlich der zugehörigen Trocknungsanlagen, ausgenommen Anlagen,
         in denen weniger als 500 Quadratmeter Textilien je Stunde behandelt
-        werden;
+        werden, soweit nicht von Nummer 10.10.1 erfasst;
 
     *   **V**
 
@@ -4871,8 +4174,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   **10.25**
 
-    *   Kälteanlagen mit einem Gesamtinhalt an Kältemittel von 3 Tonnen
-        Ammoniak oder mehr;
+    *   Kälteanlagen und Wärmepumpen mit einem Gesamtinhalt an Kältemittel von
+        3 Tonnen Ammoniak oder mehr;
 
     *   **V**
 
@@ -4883,7 +4186,8 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
     *   Anlagen zur Herstellung von Wasserstoff durch die Elektrolyse von
         Wasser mit
 
-    *
+    *   ****
+
     *
 
 *    *   10.26.1
@@ -4897,7 +4201,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   10.26.2
 
-    *   einer elektrischen Nennleistung von 5 Megawatt oder mehr, sofern nicht
+    *   einer elektrischen Nennleistung von 5 Megawatt oder mehr, soweit nicht
         von Nummer 10.26.1 erfasst.
 
     *   **V**
@@ -4906,10 +4210,12 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 
-## Anhang 2 Stoffliste zu Nr. 9.3 des Anhangs 1
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2013/BJNR097310013.html#BJNR097310013BJNE000502116)
+   (zu Anhang 1 Nummer 9.3)
 
-   (Fundstelle: BGBl. I 2017, 1466 — 1467)
+## Anhang 2 Stoffliste zu Nummer 9.3 des Anhang 1
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_4_2026/BJNR1600B0026.html#BJNR1600B0026BJNE000600000)
+
+(Fundstelle: BGBl. 2026 I Nr. 352, S. 26 - 27)
 
 
 *    *   Nr.
@@ -4918,14 +4224,16 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
     *   Mengen-
         schwelle
-        Nr. 9.3.2
+        Nr. 9.3
         Anhang 1
+        4\. BImSchV
         (Tonnen)
 
     *   Mengen-
         schwelle
         Nr. 9.3.1
-        Anhang 1
+        Anlage 1
+        UVPG
         (Tonnen)
 
 
@@ -5005,7 +4313,9 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 *    *   8
 
     *   ammoniumnitrathaltige Zubereitungen der Gruppe B nach Anhang I Nummer
-        5 der Gefahrstoffverordnung
+        5 der Gefahrstoffverordnung vom 26. November 2010 (BGBl. I S. 1643,
+        1644), die zuletzt durch Artikel 1 der Verordnung vom 17. Dezember
+        2025 (BGBl. 2025 I Nr. 377; 2026 I Nr. 44) geändert worden ist
 
     *   100
 
@@ -5122,7 +4432,7 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 *    *   21
 
-    *   Formaldehyd oder Paraformaldehyd (Konzentration* 90 %)
+    *   Formaldehyd oder Paraformaldehyd (Konzentration ≥ 90 %)
 
     *   5
 
@@ -5239,7 +4549,6 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 
-
             einzustufen sind, ausgenommen Stoffe oder Gemische, die in die
             Gefahrenklassen
 
@@ -5254,18 +4563,12 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 
-
             einzustufen sind, sowie
 
 
         2.  Stoffe und Gemische mit explosiven Eigenschaften nach Methode A.14 der
-            Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur
-            Festlegung von Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006
-            des Europäischen Parlaments und des Rates zur Registrierung,
-            Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl.
-            L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr.
-            2016/266 (ABl. L 54 vom 1.3.2016, S. 1) geändert worden ist, die nicht
-            einzustufen sind in die Gefahrenklassen
+            Verordnung (EG) Nr. 440/2008, die nicht einzustufen sind in die
+            Gefahrenklassen
 
             –   „explosive Stoffe, Gemische und Erzeugnisse mit Explosivstoff“,
 
@@ -5277,14 +4580,31 @@ Anlage gemäß Art. 10 der Richtlinie 2010/75/EU:
 
 
 
+            gemäß der Verordnung (EG) Nr. 1272/2008
 
 
 
-        gemäß der Verordnung (EG) Nr. 1272/2008
 
     *   10
 
     *   200
 
 
+
+
+**Quotienten-/Additionsregel:**
+
+Bei der Lagerung von mehreren Stoffen oder Gemischen der Nummern 1 bis
+30, die für sich betrachtet die Mengenschwellen der Spalte 3 nicht
+erreichen, sind die Quotienten aus den jeweiligen maximalen
+Lagermengen und der Menge in Spalte 3 zu bilden. Dabei geht die
+speziellere Nennung der Stoffe in den Nummern 1 bis 28 einer Zuordnung
+zu den Nummern 29 und 30 vor.
+
+Für die Ermittlung der Genehmigungsbedürftigkeit sind die Quotienten
+der unter Nummer 1 bis Nummer 28 genannten Stoffe mit dem Quotienten
+der Stoffe und Gemische der Nummer 29 oder Nummer 30 zu addieren,
+wobei der größere von beiden Quotienten heranzuziehen ist. Eine
+Genehmigungsbedürftigkeit ist gegeben, wenn die Summe der Quotienten
+größer oder gleich 1 ist.
 

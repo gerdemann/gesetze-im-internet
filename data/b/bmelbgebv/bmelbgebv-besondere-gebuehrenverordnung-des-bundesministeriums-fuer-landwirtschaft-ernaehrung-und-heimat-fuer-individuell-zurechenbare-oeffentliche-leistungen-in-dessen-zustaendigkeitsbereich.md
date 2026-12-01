@@ -17,10 +17,7 @@ Fundstelle
 :   BGBl I: 2021, 2874
 
 Zuletzt geändert durch
-:   Art. 9 V v. 24.6.2024 I Nr. 215, Nr. 350
-
-Änderung durch
-:   Art. 1 V v. 9.6.2026 I Nr. 169 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 1 V v. 9.6.2026 I Nr. 169
 
 
 ## Eingangsformel
@@ -6026,10 +6023,3 @@ nach Fischetikettierungsgesetz, Fischetikettierungsverordnung,
 
 
 
-    Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6.
-    November 2001 zur Schaffung eines Gemeinschaftskodexes für
-    Tierarzneimittel (ABl. L 311 vom 28.11.2001, S. 1), die zuletzt durch
-    die Verordnung (EG) Nr. 596/2009 (ABl. L 188 vom 18.7.2009, S. 14; L
-    86 vom 24.3.2012, S. 25) geändert worden ist, in der jeweils geltenden
-    Fassung.
-[^F817307_01_BJNR287400021BJNE001003131]: 

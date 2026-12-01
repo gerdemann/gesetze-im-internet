@@ -15,8 +15,8 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2006, 2355
 
-Zuletzt geändert durch
-:   Art. 3 Abs. 2 G v. 4.3.2026 I Nr. 60
+Neugefasst durch
+:   Bek. v. 12.11.2026 I Nr. 344
 
 Diese Verordnung dient der Umsetzung der Richtlinie 2001/82/EG des
 Europäischen Parlaments und des Rates vom 6. November 2001 zur
@@ -25,30 +25,17 @@ L 311 S. 1), geändert durch die Richtlinie 2004/28/EG des Europäischen
 Parlaments und des Rates vom 31. März 2004 (ABl. EU Nr. L 136 S. 58).
 
 
-## Eingangsformel
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000100000)
-
-Auf Grund des § 7 Abs. 1 und 1a Nr. 2, des § 17c Abs. 2, des § 17d
-Abs. 6, 6a Nr. 2 und Abs. 7 Nr. 1, des § 73a Satz 1, auch in
-Verbindung mit Satz 2 Nr. 4, des § 79 Abs. 1 Nr. 1 in Verbindung mit §
-17 Abs. 1 Nr. 11, 14 und 20 und des § 79 Abs. 1 Nr. 2 in Verbindung
-mit den §§ 18 und 24 Abs. 1 bis 3 des Tierseuchengesetzes in der
-Fassung der Bekanntmachung vom 22. Juni 2004 (BGBl. I S. 1260, 3588)
-verordnet das Bundesministerium für Ernährung, Landwirtschaft und
-Verbraucherschutz:
-
-
 ## Abschnitt 1 - Allgemeines
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000100000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000101129)
 
 
 
 ### § 1 Begriffsbestimmungen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000302119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000303129)
 
 Im Sinne dieser Verordnung ist oder sind
 
-1.  In-vitro-Diagnostikum: ein In-vitro-Diagnostikum im Sinne des § 2
+1.  In-vitro-Diagnostikum: ein In-vitro-Diagnostikum im Sinne des § 2
     Absatz 3 Nummer 3 des Tiergesundheitsgesetzes;
 
 
@@ -98,7 +85,7 @@ Im Sinne dieser Verordnung ist oder sind
 
 
 ### § 2 Zuständige Behörden
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000404119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000405129)
 
 (1) Zuständig für die Durchführung dieser Verordnung sind
 vorbehaltlich des Absatzes 2 die nach Landesrecht zuständigen
@@ -109,12 +96,12 @@ staatliche Chargenprüfung von In-vitro-Diagnostika zuständig.
 
 
 ## Abschnitt 2 - Herstellung von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000201119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000202129)
 
 
 
 ### § 3 Herstellungserlaubnis
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000502119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000503129)
 
 (1) Der Antrag auf Erlaubnis nach § 12 Absatz 1 des
 Tiergesundheitsgesetzes (Herstellungserlaubnis) muss folgende Angaben
@@ -142,8 +129,7 @@ und Unterlagen enthalten:
 
 
 2.  eine Beschreibung der Räume und Einrichtungen für die Herstellung,
-    Prüfung und Lagerung der
-    In-vitro-Diagnostika,
+    Prüfung und Lagerung der In-vitro-Diagnostika,
 
 
 3.  eine Beschreibung der Betriebsorganisation einschließlich der Aufgaben
@@ -159,7 +145,7 @@ und Unterlagen enthalten:
 
 
 
-Aus der Beschreibung nach Satz 1 Nr. 3 muss insbesondere die
+Aus der Beschreibung nach Satz 1 Nummer 3 muss insbesondere die
 Abgrenzung der Aufgaben und Verantwortungsbereiche des
 Herstellungsleiters und des Kontrollleiters hervorgehen.
 
@@ -194,7 +180,7 @@ zuständigen Behörde gesetzten Frist gehemmt.
 
 
 ### § 4 Inhalt der Herstellungserlaubnis
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000602119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000603129)
 
 (1) Die Herstellungserlaubnis beinhaltet mindestens:
 
@@ -240,7 +226,7 @@ Verordnung fort.
 
 
 ### § 5 Sachkundige Personen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000702119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000703129)
 
 (1) Der Herstellungsleiter, der Kontrollleiter und die sachkundige
 Person haben die erforderliche Sachkunde nur, wenn er oder sie
@@ -297,7 +283,7 @@ weiter ausüben.
 
 
 ### § 6 Anzeigepflichten
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000800000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000801129)
 
 (1) Der Inhaber der Herstellungserlaubnis hat der zuständigen Behörde
 14 Tage vor der Aufnahme der jeweiligen Tätigkeit anzuzeigen
@@ -313,7 +299,7 @@ weiter ausüben.
 
 
 
-§ 5 Abs. 1 Satz 3 gilt entsprechend.
+§ 5 Absatz 1 Satz 3 gilt entsprechend.
 
 (2) Bei einem unvorhergesehenen Wechsel in der Person des
 Herstellungsleiters, des Kontrollleiters, der sachkundigen Person oder
@@ -321,7 +307,7 @@ des Vertriebsleiters hat die Anzeige unverzüglich zu erfolgen.
 
 
 ### § 7 Ruhen der Erlaubnis
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000902119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE000903129)
 
 Anstelle der Rücknahme oder des Widerrufs nach § 12 Absatz 5 Satz 1
 des Tiergesundheitsgesetzes kann die zuständige Behörde bis zur
@@ -332,7 +318,7 @@ das Ende des Ruhens der Herstellungserlaubnis.
 
 
 ### § 8 Anforderungen an die Herstellung oder das Lagern von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001001119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001002129)
 
 (1) Der Inhaber einer Herstellungserlaubnis hat sicherzustellen, dass
 die In-vitro-Diagnostika so hergestellt, geprüft und gelagert werden,
@@ -375,7 +361,7 @@ unterzeichnen, bevor ein In-vitro-Diagnostikum abgegeben wird.
 
 
 ### § 9 Besondere Anforderungen an Betriebe, die In-vitro-Diagnostika unter Verwendung exotischer Seuchenerreger herstellen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001101119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001102129)
 
 (1) Ein Betrieb, in dem In-vitro-Diagnostika unter Verwendung
 exotischer Seuchenerreger oder nach dem jeweiligen Stand der
@@ -495,7 +481,7 @@ aufzukochen.
 
 
 ### § 10 Besondere Vorschriften für die Tierhaltung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001201119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001202129)
 
 (1) Der Inhaber der Herstellungserlaubnis hat sicherzustellen, dass
 
@@ -559,7 +545,7 @@ Tod oder von der Abgabe des jeweiligen Tieres an aufzubewahren.
 
 
 ### § 11 Verwendung von Tieren zur Herstellung oder Prüfung von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001301119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001302129)
 
 (1) Zur Herstellung oder Prüfung von In-vitro-Diagnostika dürfen nur
 Tiere verwendet werden, die frei von übertragbaren Krankheiten sind
@@ -590,17 +576,17 @@ hierüber eine Niederschrift anzufertigen.
 
 
 ### § 12 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001402119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001403129)
 
 
 
 ### § 13 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001502119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001503129)
 
 
 
 ### § 14 Abfüllen der Charge
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001601119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001602129)
 
 Für das Abfüllen einer Charge gelten die Anforderungen an die
 Herstellung nach § 8 Absatz 1, 2 Satz 1 Nummer 1, 2 und 4, Satz 2
@@ -620,7 +606,7 @@ Abfüllen einer Charge
 
 
 ### § 15 Aufbewahrung von Proben abgefüllter Chargen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001701119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001702129)
 
 (1) Der Inhaber der Herstellungserlaubnis für ein In-vitro-
 Diagnostikum hat von jeder Charge, die abgefüllt wird, Proben in einer
@@ -632,7 +618,7 @@ der Zulassung im Hinblick auf die Kennzeichnung der Behältnisse oder
 Inhaber der Herstellungserlaubnis für das In-vitro-Diagnostikum hat
 sicherzustellen, dass die Identität der Proben mit der Charge gewahrt
 ist. Für die Aufbewahrung der Proben gelten die Anforderungen an die
-Lagerung nach § 8 Absatz 1 und 2 Satz 1 Nummer 4 sowie Absatz 4
+Lagerung nach § 8 Absatz 1 und 2 Satz 1 Nummer 4 sowie Absatz 4
 entsprechend.
 
 (2) Der Inhaber der Herstellungserlaubnis hat der zuständigen Behörde
@@ -641,7 +627,7 @@ stellen.
 
 
 ### § 16 Verfahren zur Herstellung oder Prüfung von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001801119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001802129)
 
 Verfahren, die zur Herstellung oder Prüfung von In-vitro-Diagnostika
 angewandt werden, müssen dem jeweiligen Stand von Wissenschaft und
@@ -649,7 +635,7 @@ Technik entsprechen.
 
 
 ### § 17 Reinigung und Desinfektion, Beseitigung von Abfällen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001901119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE001902129)
 
 (1) Schutzkleidung ist regelmäßig in kurzen Abständen, mindestens
 jedoch wöchentlich, zu reinigen und zu desinfizieren. Einrichtungen,
@@ -685,28 +671,28 @@ gesundheitlichen Gefahren hervorrufen können.
 
 
 ### § 18 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002002119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002003129)
 
 
 
 ### § 19 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002101119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002102129)
 
 
 
 ## Abschnitt 3 - Zulassung von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000301119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000302129)
 
 
 
 ### § 20 Zulassungsantrag
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002204119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002205129)
 
 (1) Die Zulassung von In-vitro-Diagnostika nach § 11 Absatz 2 Satz 1
 des Tiergesundheitsgesetzes ist vom pharmazeutischen Unternehmer
 schriftlich oder elektronisch und in deutscher Sprache nach einem von
 der zuständigen Zulassungsstelle im Bundesanzeiger bekannt gemachten
-Muster zu beantragen.Abweichend von Satz 1 kann die zuständige
+Muster zu beantragen. Abweichend von Satz 1 kann die zuständige
 Zulassungsstelle in begründeten Ausnahmefällen die Verwendung einer
 anderen als der deutschen Sprache, insbesondere hinsichtlich der dem
 Antrag beizufügenden Unterlagen, zulassen.
@@ -750,7 +736,7 @@ Verfügung gestellten Materialien und Geräten erfolgen kann.
 
 
 ### § 21 Zusammenfassung der Merkmale des In-vitro-Diagnostikums
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002301119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002302129)
 
 Dem Antrag auf Zulassung eines In-vitro-Diagnostikums ist eine
 Zusammenfassung der Merkmale des In-vitro-Diagnostikums nach Anlage 2
@@ -758,7 +744,7 @@ beizufügen.
 
 
 ### § 22 Zulassungsverfahren
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002401119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002402129)
 
 (1) Die zuständige Zulassungsstelle entscheidet innerhalb von 210
 Tagen über die Zulassung nach § 23 auf Grundlage
@@ -794,14 +780,14 @@ Angaben und Unterlagen nicht behoben hat.
 
 
 ### § 23 Zulassung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002502119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002503129)
 
 (1) Die zuständige Zulassungsstelle darf die Zulassung vorbehaltlich
 des Satzes 2 nur versagen, wenn die Prüfung des In-vitro-Diagnostikums
 ergeben hat, dass
 
-1.  die vorgelegten Angaben und Unterlagen nicht den Anforderungen nach
-    § 20 Absatz 3 oder § 21 entsprechen oder der Antragsteller einem
+1.  die vorgelegten Angaben und Unterlagen nicht den Anforderungen nach §
+    20 Absatz 3 oder § 21 entsprechen oder der Antragsteller einem
     Verlangen der zuständigen Zulassungsstelle nach § 20 Absatz 5 nicht
     oder nur unzureichend nachgekommen ist,
 
@@ -892,12 +878,12 @@ gilt als Zulassung nach dieser Verordnung fort.
 
 
 ### § 24 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002603119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002604129)
 
 
 
 ### § 25 Erlöschen der Zulassung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002702119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002703129)
 
 (1) Die Zulassung nach § 23 erlischt,
 
@@ -933,11 +919,11 @@ Bekanntmachung des Erlöschens nach § 31 Absatz 1 Nummer 4 folgenden 1.
 Januar oder 1. Juli, abgegeben und angewendet werden. Dies gilt nicht,
 wenn die zuständige Zulassungsstelle feststellt, dass eine der
 Voraussetzungen für die Rücknahme oder den Widerruf der Zulassung nach
-§ 27 vorgelegen hat.
+§ 27 vorgelegen hat.
 
 
 ### § 26 Verlängerung der Zulassung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002801119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002802129)
 
 (1) Die Zulassung nach § 23 wird auf Antrag des Inhabers der Zulassung
 verlängert, wenn sie nicht zurückzunehmen oder zu widerrufen ist oder
@@ -962,9 +948,9 @@ Diagnostikums nicht auszuschließen sind.
 
 
 ### § 27 Rücknahme, Widerruf und Ruhen der Zulassung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002901119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE002902129)
 
-(1) Die zuständige Zulassungsstelle hat die Zulassung nach § 23
+(1) Die zuständige Zulassungsstelle hat die Zulassung nach § 23
 zurückzunehmen, wenn nachträglich bekannt wird, dass einer der
 Versagungsgründe des § 23 Absatz 1 Satz 1 Nummer 2, 3 oder 4 oder Satz
 2 vorgelegen hat. Sie hat die Zulassung nach § 23 zu widerrufen, wenn
@@ -1008,14 +994,14 @@ oder des Widerrufs nach Absatz 1 Satz 2 oder Absatz 2 Nummer 2 kann
 die zuständige Zulassungsstelle bis zur Beseitigung der Rücknahme-
 oder Widerrufsgründe das Ruhen der Zulassung anordnen.
 
-(4) In den Fällen des Absatzes 2 Nummer 2 Buchstabe b ist § 49 Absatz
+(4) In den Fällen des Absatzes 2 Nummer 2 Buchstabe b ist § 49 Absatz
 6 des Verwaltungsverfahrensgesetzes nicht anzuwenden. Im Übrigen
 bleiben die verwaltungsverfahrensrechtlichen Vorschriften über die
 Aufhebung von Verwaltungsakten unberührt.
 
 
 ### § 28 Pflichten des Zulassungsinhabers
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003001119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003002129)
 
 (1) Der Antragsteller hat der zuständigen Zulassungsstelle
 unverzüglich neue Tatsachen mitzuteilen, wenn diese die Angaben und
@@ -1055,15 +1041,15 @@ anzuzeigen.
 
 
 ### § 29 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003102119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003103129)
 
 
 
 ### § 29a Änderung der Zulassung eines In-vitro-Diagnostikums
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005501119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005502129)
 
-(1) Soweit sich Änderungen gegenüber den Angaben und Unterlagen nach
-§ 20 Absatz 3 oder der Zusammenfassung nach § 21 ergeben, hat der
+(1) Soweit sich Änderungen gegenüber den Angaben und Unterlagen nach §
+20 Absatz 3 oder der Zusammenfassung nach § 21 ergeben, hat der
 Zulassungsinhaber dies der zuständigen Zulassungsstelle unverzüglich
 anzuzeigen. Der Anzeige sind die Angaben und Unterlagen beizufügen,
 die die Änderungen belegen.
@@ -1099,12 +1085,12 @@ Zulassung zu beantragen.
 
 
 ### § 30 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003202119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003203129)
 
 
 
 ### § 31 Bekanntmachung, Veröffentlichung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003301119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003302129)
 
 (1) Die zuständige Zulassungsstelle hat im Bundesanzeiger
 bekanntzumachen:
@@ -1152,12 +1138,12 @@ zu veröffentlichen:
 
 
 ## Abschnitt 4 - Staatliche Chargenprüfung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000400000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000401129)
 
 
 
 ### § 32 Durchführung der staatlichen Chargenprüfung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003402119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003403129)
 
 (1) Eine Charge darf nur abgegeben oder angewendet werden, wenn sie
 freigegeben worden ist.
@@ -1217,7 +1203,7 @@ festgestellt hat, dass die Voraussetzungen nach Satz 1 erfüllt sind.
 (5) Die Freigabe der Charge wird schriftlich oder elektronisch
 erteilt.
 
-(6) Die Freigabe der Charge kann mit Auflagen verbunden werden. § 23
+(6) Die Freigabe der Charge kann mit Auflagen verbunden werden. § 23
 Absatz 4 Satz 2 und 3 gilt entsprechend.
 
 (7) Die zuständige Zulassungsstelle hat den für die Chargenprüfung
@@ -1240,7 +1226,7 @@ Chargenprüfung mitzuteilen.
 
 
 ### § 33 Umfang der staatlichen Chargenprüfung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003503119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003504129)
 
 (1) Die zuständige Zulassungsstelle trifft die Entscheidung darüber,
 ob die Charge eines In-vitro-Diagnostikums auf der Grundlage der
@@ -1259,7 +1245,7 @@ Dabei berücksichtigt sie
 
 
 (2) Auf Antrag kann die zuständige Zulassungsstelle In-vitro-
-Diagnostika abweichend von § 32 Absatz 1 aufgrund einer
+Diagnostika abweichend von § 32 Absatz 1 aufgrund einer
 Risikoabschätzung im Hinblick auf das In-vitro-Diagnostikum von der
 staatlichen Chargenprüfung freistellen. Die zuständige
 Zulassungsstelle hat dem Antragsteller die Freistellung schriftlich
@@ -1272,7 +1258,7 @@ der staatlichen Chargenprüfung widerrufen.
 
 
 ### § 34 Rücknahme und Widerruf der Freigabe
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003601119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003602129)
 
 (1) Die zuständige Zulassungsstelle kann die Freigabe einer Charge
 zurücknehmen, wenn nachträglich bekannt wird, dass
@@ -1306,12 +1292,12 @@ Gründe zu unterrichten.
 
 
 ## Abschnitt 5 - Kennzeichnung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000500000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000501129)
 
 
 
 ### § 35 Kennzeichnung von Behältnis und äußerer Umhüllung
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003701119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003702129)
 
 (1) Ein In-vitro-Diagnostikum darf nur abgegeben werden, wenn auf dem
 Behältnis und, sofern verwendet, auf der äußeren Umhüllung in
@@ -1382,7 +1368,7 @@ Unternehmens allgemein bekannt ist.
 
 
 ### § 36 Packungsbeilage
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003801119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003802129)
 
 Ein In-vitro-Diagnostikum darf nur abgegeben werden, wenn ihm eine
 Packungsbeilage beigefügt ist, die die Überschrift
@@ -1425,22 +1411,22 @@ von diesen getrennt aufgeführt sein.
 
 
 ## Abschnitt 6 - (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000601119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000602129)
 
 
 
 ### (XXXX) §§ 37 bis 39 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003902119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE003903129)
 
 
 
 ## Abschnitt 7 - Abgabe und Anwendung von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000701119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000702129)
 
 
 
 ### § 40 Vertriebsweg
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004202119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004203129)
 
 (1) In-vitro-Diagnostika dürfen im Inland nur durch einen
 pharmazeutischen Unternehmer oder einen Großhändler abgegeben werden,
@@ -1454,12 +1440,12 @@ beauftragte Person darf In-vitro-Diagnostika nicht an andere abgeben.
 
 
 ### § 41 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004302119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004303129)
 
 
 
 ### § 42 Abgabeverbote
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004402119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004403129)
 
 (1) Es ist verboten, In-vitro-Diagnostika abzugeben, bei denen nach
 dem jeweiligen Stand der wissenschaftlichen Erkenntnis Anhaltspunkte
@@ -1483,26 +1469,26 @@ Verfalls abgelaufen ist.
 
 
 ### § 43 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004501119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004502129)
 
 
 
 ### § 44 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004604119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004605129)
 
 
 
 ### § 45 Vorrätighalten von In-vitro-Diagnostika
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004701119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004702129)
 
 In-vitro-Diagnostika, die an den Tierhalter oder eine von diesem
 beauftragte Person abgegeben worden sind, dürfen nicht zusammen mit
-Lebensmitteln oder Bedarfsgegenständen im Sinne des § 2 Absatz 6 des
+Lebensmitteln oder Bedarfsgegenständen im Sinne des § 2 Absatz 6 des
 Lebensmittel- und Futtermittelgesetzbuches gelagert werden.
 
 
 ### § 46 Befugnisse tierärztlicher Bildungsstätten
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004800000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004801129)
 
 Einrichtungen der tierärztlichen Bildungsstätten im Hochschulbereich
 und Einrichtungen der pharmazeutischen Industrie, die der
@@ -1515,17 +1501,17 @@ Hochschulbereich oder der pharmazeutischen Industrie tätig sind.
 
 
 ## Abschnitt 8 - Schlussbestimmungen
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000800000)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNG000801129)
 
 
 
 ### § 47 Ordnungswidrigkeiten
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004902119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE004903129)
 
 (1) Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des
 Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.  entgegen § 9 Absatz 3 Satz 2 oder Satz 3 ein Kleidungsstück, einen
+1.  entgegen § 9 Absatz 3 Satz 2 oder Satz 3 ein Kleidungsstück, einen
     sonstigen Gegenstand oder eine Schutzkleidung nicht oder nicht
     rechtzeitig ablegt oder eine dort genannte Schutzkleidung nicht oder
     nicht rechtzeitig anlegt,
@@ -1583,7 +1569,7 @@ Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
     genannte Probe entnommen wird,
 
 
-8.  entgegen § 15 Absatz 1 Satz 3 nicht sicherstellt, dass die Identität
+8.  entgegen § 15 Absatz 1 Satz 3 nicht sicherstellt, dass die Identität
     einer Probe mit der Charge gewahrt ist, oder
 
 
@@ -1595,26 +1581,19 @@ Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 
 ### § 48 (weggefallen)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005001119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005002129)
 
 
 
-### § 49 Inkrafttreten, Außerkrafttreten
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005100000)
+### § 49 (Inkrafttreten, Außerkrafttreten)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005101129)
 
-Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
-
-
-### Schlussformel
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005200000)
-
-Der Bundesrat hat zugestimmt.
 
 
 ### Anlage 1 (zu § 20 Absatz 3 und § 29a Absatz 4)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005302119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005303129)
 
-(Fundstelle: BGBl. 2026 I Nr. 60, S. 43)
+(Fundstelle: BGBl. 2026 I Nr. 344, S. 19)
 
 Angaben und Unterlagen, die einem Antrag nach § 20 Absatz 3 beizufügen
 sind:
@@ -1704,9 +1683,9 @@ sind:
 
 
 ### Anlage 2 (zu § 21)
-[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005401119)
+[Direktlink](https://www.gesetze-im-internet.de/tierimpfstv_2006/BJNR235500006.html#BJNR235500006BJNE005402129)
 
-(Fundstelle: BGBl. 2026 I Nr. 60, S. 43 – 44)
+(Fundstelle: BGBl. 2026 I Nr. 344, S. 20)
 
 Zusammenfassung der Merkmale, die einem Antrag nach § 20 Absatz 3
 beizufügen ist:

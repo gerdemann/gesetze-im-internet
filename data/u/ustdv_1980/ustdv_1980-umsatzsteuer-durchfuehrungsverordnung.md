@@ -131,7 +131,7 @@ Gebieten sind in diesen Fällen als inländische Beförderungsstrecken
 anzusehen.
 
 (3) Bei grenzüberschreitenden Beförderungen im Passagier- und
-Fährverkehr mit Wasserfahrzeugen für die Seeschiffahrt, die zwischen
+Fährverkehr mit Wasserfahrzeugen für die Seeschifffahrt, die zwischen
 ausländischen Seehäfen oder zwischen einem inländischen Seehafen und
 einem ausländischen Seehafen durchgeführt werden, sind inländische
 Streckenanteile als ausländische Beförderungsstrecken anzusehen und
@@ -925,10 +925,10 @@ der Unternehmer Folgendes aufzuzeichnen:
 
 
 
-### § 18 Buchmäßiger Nachweis bei Umsätzen für die Seeschiffahrt und für die Luftfahrt
+### § 18 Buchmäßiger Nachweis bei Umsätzen für die Seeschifffahrt und für die Luftfahrt
 [Direktlink](https://www.gesetze-im-internet.de/ustdv_1980/BJNR023590979.html#BJNR023590979BJNE004604301)
 
-Bei Umsätzen für die Seeschiffahrt und für die Luftfahrt (§ 8 des
+Bei Umsätzen für die Seeschifffahrt und für die Luftfahrt (§ 8 des
 Gesetzes) ist § 13 Abs. 1 und 2 Nr. 1 bis 4 entsprechend anzuwenden.
 Zusätzlich soll der Unternehmer aufzeichnen, für welchen Zweck der
 Gegenstand der Lieferung oder die sonstige Leistung bestimmt ist.

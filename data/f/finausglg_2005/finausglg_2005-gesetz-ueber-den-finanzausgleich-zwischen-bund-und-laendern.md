@@ -16,13 +16,10 @@ Fundstelle
 :   BGBl I: 2001, 3955, 3956
 
 Zuletzt geändert durch
-:   Art. 2 G v. 27.10.2025 I Nr. 255
+:   Art. 2 G v. 20.11.2026 I Nr. 354
 
 Mittelbare änderung durch
-:   Art. 3 G v. 27.10.2025 I Nr. 255 ist berücksichtigt
-
-Änderung durch
-:   Art. 1 G v. 24.7.2026 I Nr. 227 ist berücksichtigt
+:   Art. 3 G v. 20.11.2026 I Nr. 354 ist berücksichtigt
 
 Das g tritt gem. § 20 mit ablauf des 31.12.2019 außer kraft; § 20 aufgeh. durch
 :   Art. 2 Nr. 21 G v. 14.8.2017 I 3122 mWv 1.1.2020; Art. 2 Nr. 21 aufgeh. durch Art. 4 Nr. 2 G v. 17.12.2018 I 2522; § 20 aufgeh. durch Art. 1 Nr. 2 G v. 17.12.2018 I 2522 mWv 21.12.2018; dadurch ist die Geltung dieses G über den 31.12.2019 hinaus verlängert worden
@@ -34,7 +31,7 @@ Das g tritt gem. § 20 mit ablauf des 31.12.2019 außer kraft; § 20 aufgeh. dur
 
 
 ### § 1 Anteile von Bund und Ländern an der Umsatzsteuer
-[Direktlink](https://www.gesetze-im-internet.de/finausglg_2005/BJNR395600001.html#BJNR395600001BJNE002408119)
+[Direktlink](https://www.gesetze-im-internet.de/finausglg_2005/BJNR395600001.html#BJNR395600001BJNE002410123)
 
 (1) Das Aufkommen der Umsatzsteuer wird auf Bund, Länder und Gemeinden
 nach folgenden Prozentsätzen aufgeteilt:
@@ -126,9 +123,9 @@ Bundes, der Länder und Gemeinden nach Absatz 1:
 
 *    *   2026
 
-    *   minus 13 102 407 683 Euro
+    *   minus 13 602 407 683 Euro
 
-    *   9 086 407 683 Euro
+    *   9 586 407 683 Euro
 
     *   4 016 000 000 Euro
 
@@ -183,7 +180,10 @@ von 2021 bis 2050.
 die während der Geltungsdauer des Beteiligungsverhältnisses
 vereinnahmt oder erstattet werden.
 
-(4) (weggefallen)
+(4) Für die Kalenderjahre 2026 und 2027 erhöhen sich die in Absatz 2
+genannten Beträge für den Bund um jeweils 625 Millionen Euro. Für die
+Länder verringern sich die in Absatz 2 genannten Beträge für die
+Kalenderjahre 2026 und 2027 um jeweils 625 Millionen Euro.
 
 (5) Zum Ausgleich für Belastungen der Länder aus dem KiTa-Qualitäts-
 und Teilhabeverbesserungsgesetz vom 19. Dezember 2018 (BGBl. I S.
@@ -730,6 +730,28 @@ Das Bundesministerium der Finanzen stellt nach Ablauf des
 Ausgleichsjahres die endgültige Höhe der Länderanteile an der
 Umsatzsteuer durch Rechtsverordnung fest, die der Zustimmung des
 Bundesrates bedarf.
+
+
+### § 12a Abweichende Bestimmungen für die Ausgleichsjahre 2022 und 2023
+[Direktlink](https://www.gesetze-im-internet.de/finausglg_2005/BJNR395600001.html#BJNR395600001BJNE002301123)
+
+Für die Ausgleichsjahre 2022 und 2023 sind in der Rechtsverordnung
+nach § 12 die Unterschiede zwischen den fortgeschriebenen
+Einwohnerzahlen der Länder auf der Grundlage des Zensus 2022
+einerseits und den fortgeschriebenen Einwohnerzahlen der Länder auf
+der Grundlage des Zensus 2011 andererseits wie folgt zu
+berücksichtigen: Die Einwohnerzahlen der Länder nach den §§ 2, 7
+Absatz 3 und § 9 Absatz 1 werden ermittelt, indem den Einwohnerzahlen
+der Länder auf der Grundlage des Zensus 2011 für das Ausgleichsjahr
+2022 ein Drittel und für das Ausgleichsjahr 2023 zwei Drittel der
+Unterschiede nach Satz 1 hinzugerechnet werden. Für die in Satz 1
+genannten Jahre wird jeweils eine weitere Zwischenabrechnung im Sinne
+von § 14 Absatz 3 sowie jeweils eine weitere Verrechnung im Sinne von
+§ 16 erstellt. Die sich hieraus ergebenden Zahlungen werden für das
+Ausgleichsjahr 2022 zusammen mit den Zahlungen gemäß § 14 Absatz 3 und
+§ 16 für das zweite Quartal 2025 und für das Ausgleichsjahr 2023
+zusammen mit den Zahlungen gemäß § 14 Absatz 3 und § 16 für das erste
+Quartal 2026 entrichtet.
 
 
 ### § 13 Verteilung der Umsatzsteuer und Vollzug des Finanzkraftausgleichs während des Ausgleichsjahres

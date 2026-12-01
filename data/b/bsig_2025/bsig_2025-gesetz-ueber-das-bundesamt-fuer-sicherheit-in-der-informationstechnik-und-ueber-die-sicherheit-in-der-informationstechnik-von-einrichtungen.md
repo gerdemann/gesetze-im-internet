@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl. I: 2025, Nr. 301, 2
 
 Zuletzt geändert durch
-:   Art. 8 G v. 22.10.2026 I Nr. 318
+:   Art. 1 G v. 20.11.2026 I Nr. 355
 
 Stand: Ersetzt G 206-2 v. 14.8.2009 I 2821 (BSIG 2009)
 
@@ -410,7 +410,7 @@ Im Sinne dieses Gesetzes ist oder sind
 
 
 #### § 3 Aufgaben des Bundesamtes
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000400000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000401131)
 
 (1) Das Bundesamt fördert die Sicherheit in der Informationstechnik.
 Hierzu nimmt es folgende wichtige im öffentlichen Interesse liegende
@@ -617,6 +617,14 @@ Aufgaben wahr:
     dessen Aufgabenerfüllung erforderlichen Informationen.
 
 
+30. Aufgaben und Befugnisse als zuständige Marktüberwachungsbehörde gemäß
+    der Verordnung (EU) 2024/2847 wahrnehmen,
+
+
+31. Aufgaben und Befugnisse als zuständige notifizierende Behörde gemäß
+    der Verordnung (EU) 2024/2847 wahrnehmen.
+
+
 
 
 (2) Das Bundesamt kann die Länder auf Ersuchen bei der Sicherung ihrer
@@ -664,7 +672,7 @@ der gesetzlich geregelten Unabhängigkeit einzelner Stellen stünde.
 
 
 #### § 5 Allgemeine Meldestelle für die Sicherheit in der Informationstechnik
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000600000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000601131)
 
 (1) Zur Wahrnehmung der Aufgaben nach § 3 nimmt das Bundesamt als
 zentrale Stelle für Meldungen von Dritten Informationen über
@@ -721,7 +729,11 @@ Bundesamt soll die gemäß Absatz 2 gemeldeten Informationen nutzen, um
 
 
 5.  seine Aufgaben als zuständige Behörde, CSIRT und zentrale Anlaufstelle
-    im Sinne der NIS-2-Richtlinie wahrzunehmen.
+    im Sinne der NIS-2-Richtlinie wahrzunehmen,
+
+
+6.  seine Aufgaben als CSIRT gemäß der Verordnung (EU) 2024/2847
+    wahrzunehmen.
 
 
 
@@ -4307,6 +4319,44 @@ Inkrafttreten dieser Rechtsverordnung sind § 2 Nummer 22 und 24 sowie
 § 33 Absatz 2 in der bis einschließlich 16. März 2026 geltenden
 Fassung sowie § 33 Absatz 5 in der bis einschließlich 28. Juli 2026
 geltenden Fassung weiter anzuwenden.
+
+
+### § 66 Notifizierung und Akkreditierung
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE007100131)
+
+(1) Das Bundesamt ist die notifizierende Behörde gemäß der Verordnung
+(EU) 2024/2847.
+
+(2) Die Bewertung und Überwachung von Konformitätsbewertungsstellen
+gemäß der Verordnung (EU) 2024/2847 obliegt der nationalen
+Akkreditierungsstelle im Sinne und im Einklang mit der Verordnung (EG)
+Nr. 765/2008. Die Akkreditierung kann unter Bedingungen oder Auflagen
+erteilt werden. Sie kann befristet oder mit dem Vorbehalt des
+Widerrufs erteilt sowie auch nachträglich um Auflagen ergänzt werden.
+
+(3) Das Bundesamt kann abweichend von Absatz 2 die Bewertung von
+Konformitätsbewertungsstellen selbst durchführen, sofern an der
+Notifizierung der Konformitätsbewertungsstellen ein öffentliches
+Interesse besteht. In diesen Fällen obliegt dem Bundesamt auch die
+Überwachung dieser Konformitätsbewertungsstellen. § 3 Absatz 1 des
+Akkreditierungsstellengesetzes gilt entsprechend.
+
+(4) Hat das Bundesamt aufgrund der Bewertung nach Absatz 2, belegt
+durch die Vorlage einer Akkreditierungsurkunde, oder aufgrund eigener
+Bewertung nach Absatz 3 festgestellt, dass eine
+Konformitätsbewertungsstelle die Anforderungen nach Artikel 39 der
+Verordnung (EU) 2024/2847 erfüllt, so erteilt sie dieser die Befugnis,
+Konformitätsbewertungen vorzunehmen und notifiziert diese nach Artikel
+35 Absatz 1 der Verordnung (EU) 2024/2847 der Kommission und den
+anderen Mitgliedstaaten.
+
+(5) Die Befugnis nach Absatz 4 kann unter Bedingungen oder Auflagen
+erteilt werden. Sie kann befristet oder mit dem Vorbehalt des
+Widerrufs erteilt werden sowie auch nachträglich um Auflagen ergänzt
+werden. Die Befugnis ist unter der aufschiebenden Bedingung zu
+erteilen, dass weder die Europäische Kommission noch ein anderer
+Mitgliedstaat Einwände nach Artikel 43 Absatz 5 der Verordnung (EU)
+2024/2847 gegen die Notifizierung erheben.
 
 
 ### Anlage 1 Sektoren besonders wichtiger und wichtiger Einrichtungen

@@ -21,6 +21,9 @@ Neugefasst durch
 Zuletzt geändert durch
 :   Art. 7 G v. 22.10.2026 I Nr. 320
 
+Änderung durch
+:   Art. 1 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 Entfristung durch
 :   Art. 1 G v. 3.12.2020 I 2667 ist berücksichtigt
 
@@ -7794,8 +7797,8 @@ Fahrzeugs nicht ändern.
 amtlichen Informationen abschließend.
 
 
-### § 65 Übergangsbestimmungen
-[Direktlink](https://www.gesetze-im-internet.de/stvg/BJNR004370909.html#BJNR004370909BJNE009718119)
+### § 65 Übergangsbestimmungen; Anwendungsbestimmungen
+[Direktlink](https://www.gesetze-im-internet.de/stvg/BJNR004370909.html#BJNR004370909BJNE009719123)
 
 (1) Registerauskünfte, Führungszeugnisse, Gutachten und
 Gesundheitszeugnisse, die sich am 1. Januar 1999 bereits in den Akten
@@ -8028,6 +8031,25 @@ das Fahreignungs-Bewertungssystem nach folgenden Maßgaben überführt:
 
 
 
+
+(4) Solange dem Kraftfahrt-Bundesamt der Abruf des Lichtbildes nach §
+2d Absatz 5 Satz 2 technisch noch nicht möglich ist,
+
+1.  muss der digitale Führerschein abweichend von § 2d Absatz 4 noch kein
+    Lichtbild enthalten und
+
+
+2.  gilt § 2 Absatz 1a mit der Maßgabe, dass zum Nachweis des
+    Führerscheins durch einen digitalen Führerschein dessen Inhaber
+    zusätzlich seinen Personalausweis oder Pass mitzuführen und
+    zuständigen Personen auf Verlangen zur Prüfung auszuhändigen hat.
+
+
+
+Das Bundesministerium für Verkehr gibt den Zeitpunkt im
+Bundesgesetzblatt bekannt, zu dem der Lichtbildabruf durch das
+Kraftfahrt-Bundesamt bei allen Pass- und Ausweisbehörden technisch
+möglich geworden ist.
 
 (4) Solange der Abruf des Lichtbildes nach § 2d Absatz 5 Satz 2
 technisch noch nicht möglich ist, muss abweichend von § 2d Absatz 4

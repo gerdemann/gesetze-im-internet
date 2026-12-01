@@ -19,6 +19,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 6 G v. 12.7.2021 I 3091
 
+Änderung durch
+:   Art. 2 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## Eingangsformel
 [Direktlink](https://www.gesetze-im-internet.de/kfsachvg/BJNR020860971.html#BJNR020860971BJNE000100314)

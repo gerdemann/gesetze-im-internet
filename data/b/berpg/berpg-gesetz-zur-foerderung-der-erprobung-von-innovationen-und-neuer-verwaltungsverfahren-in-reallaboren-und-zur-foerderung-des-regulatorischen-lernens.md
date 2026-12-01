@@ -44,7 +44,7 @@ Fundstelle
 
 
 4.  schafft die rechtlichen Grundlagen für einen strukturierten
-    Wissenstransfer im Zusammenhang mit Reallaboren,
+    Wissenstransfer im Zusammenhang mit Reallaboren.
 
 
 

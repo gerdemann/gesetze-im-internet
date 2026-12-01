@@ -18,6 +18,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 1 V v. 12.10.2022 I 1801
 
+Änderung durch
+:   Art. 8 Abs. 1 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 [^F807597_01_BJNR080410019]:     Diese Verordnung dient der Umsetzung der Richtlinie (EU) 2015/2193 des
     Europäischen Parlaments und des Rates vom 25. November 2015 zur
     Begrenzung der Emissionen bestimmter Schadstoffe aus mittelgroßen
@@ -2575,7 +2578,7 @@ Feuerungsanlagen ist zu beachten.
 
 
 ### § 32 Zulassung von Ausnahmen
-[Direktlink](https://www.gesetze-im-internet.de/bimschv_44/BJNR080410019.html#BJNR080410019BJNE003301116)
+[Direktlink](https://www.gesetze-im-internet.de/bimschv_44/BJNR080410019.html#BJNR080410019BJNE003302130)
 
 (1) Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen
 von den Anforderungen nach den §§ 9 bis 17 sowie 21 bis 29 zulassen,
@@ -2596,10 +2599,7 @@ falls unter Berücksichtigung der besonderen Umstände des Einzelfalls
 4.  die Ausnahmen den Anforderungen aus dem Recht der Europäischen Union
     nicht entgegenstehen, insbesondere nicht
 
-    a)  der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates
-        vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung
-        und Verminderung der Umweltverschmutzung) (ABl. L 334 vom 17.12.2010,
-        S. 17; L 158 vom 19.6.2012, S. 25),
+    a)  der Richtlinie 2010/75/EU,
 
 
     b)  der Richtlinie (EU) 2015/2193 des Europäischen Parlaments und des

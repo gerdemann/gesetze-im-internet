@@ -20,10 +20,7 @@ Neugefasst durch
 :   Bek. v. 6.7.1998 I 1791;
 
 Zuletzt geändert durch
-:   Art. 2 Abs. 31 G v. 20.12.2022 I 2752
-
-Änderung durch
-:   Art. 8 G v. 18.6.2026 I Nr. 184 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 8 G v. 18.6.2026 I Nr. 184
 
 
 ## § 1 Anwendungsbereich

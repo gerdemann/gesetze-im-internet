@@ -13,7 +13,7 @@ Ausfertigungsdatum
 :   2025-11-05
 
 Fundstelle
-:   BGBl. I: 2025, Nr. 268 (Nr. 312)
+:   BGBl. I: 2025, Nr. 268 (2025 I Nr. 312)
 
 
 ## Eingangsformel

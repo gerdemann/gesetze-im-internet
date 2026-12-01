@@ -19,6 +19,9 @@ Fundstelle
 Geändert durch
 :   Art. 1 V v. 13.7.2023 I Nr. 186
 
+Änderung durch
+:   Art. 8 Abs. 2 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## Abschnitt 1 - Allgemeine Bestimmungen
 [Direktlink](https://www.gesetze-im-internet.de/ersatzbaustoffv/BJNR259810021.html#BJNR259810021BJNG000100000)
@@ -142,7 +145,7 @@ mineralische Ersatzbaustoffe im Sinne des § 2 Nummer 1 die
 [^F817098_02_BJNR259810021BJNE000201130]: 
 
 ### § 2 Begriffsbestimmungen
-[Direktlink](https://www.gesetze-im-internet.de/ersatzbaustoffv/BJNR259810021.html#BJNR259810021BJNE000301130)
+[Direktlink](https://www.gesetze-im-internet.de/ersatzbaustoffv/BJNR259810021.html#BJNR259810021BJNE000302130)
 
 Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
@@ -246,10 +249,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 8.  Zwischenlager:
 
     Anlagen zum Lagern von Bodenmaterial oder Baggergut, die in Anhang 1
-    Nummern 8.12 und 8.14 der Verordnung über genehmigungsbedürftige
-    Anlagen (4. BImSchV) in der Fassung der Bekanntmachung vom 31. Mai
-    2017 (BGBl. I S. 1440), die durch Artikel 1 der Verordnung vom 12.
-    Januar 2021 (BGBl. I S. 69) geändert worden ist, aufgeführt sind;
+    Nummern 8.5 und 8.7 der Verordnung über genehmigungsbedürftige Anlagen
+    vom 19. November 2026 (BGBl. 2026 I Nr. 352, S. 2) aufgeführt sind;
 
 
 9.  Überwachungsstelle:
@@ -264,7 +265,7 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
         anerkannt ist oder
 
 
-    b)[^f826880_02_BJNR259810021BJNE000301130]
+    b)[^f826880_02_BJNR259810021BJNE000302130]
   nach der DIN EN ISO/IEC 17020 „Konformitätsbewertung – Anforderungen
         an den Betrieb verschiedener Typen von Stellen, die Inspektionen
         durchführen“, Ausgabe Juli 2012 oder der DIN EN ISO/IEC 17065
@@ -495,7 +496,7 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
     DIN-, EN- und ISO-Normen sind im Beuth Verlag GmbH, Berlin und Köln,
     erschienen und beim Deutschen Patent- und Markenamt in München
     archivmäßig gesichert niedergelegt und einsehbar.
-[^f826880_02_BJNR259810021BJNE000301130]: 
+[^f826880_02_BJNR259810021BJNE000302130]: 
 
 ## Abschnitt 2 - Annahme von mineralischen Abfällen
 [Direktlink](https://www.gesetze-im-internet.de/ersatzbaustoffv/BJNR259810021.html#BJNR259810021BJNG000200000)

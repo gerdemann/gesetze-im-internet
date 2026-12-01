@@ -56,7 +56,7 @@ vorgesehen sind.
 
 
 ### § 2 Zuständige Behörde
-[Direktlink](https://www.gesetze-im-internet.de/vschdg/BJNR336710006.html#BJNR336710006BJNE260313129)
+[Direktlink](https://www.gesetze-im-internet.de/vschdg/BJNR336710006.html#BJNR336710006BJNE260314360)
 
 Für die Durchführung der Verordnung (EU) 2017/2394 sind bei Verstößen
 innerhalb der Union, weitverbreiteten Verstößen und weitverbreiteten
@@ -124,6 +124,20 @@ Verstößen mit Unions-Dimension zuständig
             Wertpapierinstitutsgesetzes im Wege des grenzüberschreitenden
             Dienstleistungsverkehrs Wertpapierdienstleistungen oder
             Wertpapiernebendienstleistungen erbringt,
+
+
+
+
+
+    c)  eines Unternehmens handelt, das
+
+        aa) als Kreditgeber im Sinne des § 1 Absatz 1 des
+            Absatzfinanzierungsaufsichtsgesetzes tätig wird oder
+
+
+        bb) Institut im Sinne des § 1 Absatz 2 des
+            Absatzfinanzierungsaufsichtsgesetzes ist und nach § 2 Absatz 2 des
+            Absatzfinanzierungsaufsichtsgesetzes tätig wird,
 
 
 
