@@ -238,7 +238,8 @@ vorgesehenen zeitlichen Nutzungsdauer des jeweilig erstellten
 Lehrformats nicht mehr angerechnet werden als das Doppelte einer
 Präsenzveranstaltung mit vergleichbarer zeitlicher Dauer.
 
-(2) IT-Anwendungen werden nach § 5 Absatz 1 Nummer 3 der Allgemeinen
+(2) IT-Anwendungen werden nach
+§ 5 Absatz 1 Satz 1 Nummer 3 der Allgemeinen
 Lehrverpflichtungsverordnung als Modulprüfungen angerechnet.
 
 (3) Die Korrektur von Probeklausuren, die im Zusammenhang mit der

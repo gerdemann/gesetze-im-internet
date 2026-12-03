@@ -18,7 +18,7 @@ Fundstelle
 :   BAnz: AT 06.07.2016 V1
 
 Zuletzt geändert durch
-:   Art. 14 Abs. 6 G v. 17.7.2017 I 2446 bearbeitet
+:   Art. 14 Abs. 6 G v. 17.7.2017 I 2446
 
 
 ## Eingangsformel
