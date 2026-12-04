@@ -11904,7 +11904,7 @@ melden, wenn die Einreise im Register noch nicht erfasst ist.
     *   Dokument nach § 78 Absatz 1 Satz 2 AufenthG (nach dem Abkommen
         EU/Schweiz freizügigkeitsberechtigte Schweizer Bürger)
         ausgestellt am
-        ausgestellt am
+        gültig bis
 
     *
     *   (2)\*
@@ -11937,7 +11937,8 @@ melden, wenn die Einreise im Register noch nicht erfasst ist.
     *
     *
 
-*    *   Bescheinigung des Daueraufenthaltsrechts EU-/EWR-Bürger ausgestellt am
+*    *   Bescheinigung des Daueraufenthaltsrechts EU-/EWR-Bürger
+        ausgestellt am
 
     *   (3)
 

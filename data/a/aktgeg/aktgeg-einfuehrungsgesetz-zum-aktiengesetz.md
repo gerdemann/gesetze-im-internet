@@ -220,7 +220,7 @@ Anwendung.
 
 
 ### § 5 Mehrstimmrechte. Höchststimmrechte
-[Direktlink](https://www.gesetze-im-internet.de/aktgeg/BJNR011850965.html#BJNR011850965BJNE000504360)
+[Direktlink](https://www.gesetze-im-internet.de/aktgeg/BJNR011850965.html#BJNR011850965BJNE000505129)
 
 (1) Sind Mehrstimmrechte nach § 5 Absatz 1 in der bis einschließlich
 14\. Dezember 2023 geltenden Fassung erloschen oder nach § 5 Absatz 2
@@ -236,7 +236,13 @@ und Absatz 2 des Aktiengesetzes erst ab dem Zeitpunkt, in dem nach dem
 Absatz 2 des Aktiengesetzes wird oder die Aktien der Gesellschaft in
 den Handel im Freiverkehr nach § 48 des Börsengesetzes einbezogen
 werden; die in § 135a Absatz 1 Satz 1 des Aktiengesetzes vorgesehene
-Beschränkung auf Namensaktien gilt nicht.
+Beschränkung auf Namensaktien gilt nicht.§ 135a Absatz 1 Satz 2 des
+Aktiengesetzes gilt zudem auch dann, wenn die Aktien der Gesellschaft
+nach dem 4. Dezember 2026 in den Handel an einem multilateralen
+Handelssystem nach § 2 Absatz 6 des Börsengesetzes einbezogen werden,
+das kein Freiverkehr ist, und die Gesellschaft zu diesem Zeitpunkt
+noch nicht börsennotiert ist und noch keine Aktien in den Handel an
+einem multilateralen Handelssystem einbezogen hatte.
 
 (3) Für Höchststimmrechte bei börsennotierten Gesellschaften, die vor
 dem 1. Mai 1998 von der Satzung bestimmt sind, gelten die Sätze 2 bis

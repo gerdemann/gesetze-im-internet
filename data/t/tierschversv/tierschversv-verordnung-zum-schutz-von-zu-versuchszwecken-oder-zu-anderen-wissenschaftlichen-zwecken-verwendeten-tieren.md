@@ -2408,14 +2408,15 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 (zu § 2 Absatz 2)
 
 ### Anlage 2 Tötungsverfahren
-[Direktlink](https://www.gesetze-im-internet.de/tierschversv/BJNR312600013.html#BJNR312600013BJNE005100001)
+[Direktlink](https://www.gesetze-im-internet.de/tierschversv/BJNR312600013.html#BJNR312600013BJNE005101119)
 
-(Fundstelle: BGBl. I 2013, 3142 - 3143)
+(Fundstelle: BGBl. I 2013, 3142 - 3143;
+bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 
 1.  Zur Tötung von Tieren einer der in Zeile 1 der Tabelle genannten
     Tierkategorien dürfen nur diejenigen Verfahren angewendet werden, die
-    in Spalte 1 Zeile 2 bis 9 gelistet sind und die in der die jeweilige
+    in Spalte 1 Zeile 2 bis 11 gelistet sind und die in der die jeweilige
     Tierkategorie betreffenden Spalte mit einem Kreuz (+) bezeichnet sind,
     unter Beachtung der in den Anmerkungen enthaltenen Maßgaben. Hierbei
     ist immer die am wenigsten belastende Methode zu wählen, soweit dieses
@@ -2440,11 +2441,15 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *   Primaten
 
+        *   Kopffüßer
+
 
     *        *   Überdosis eines Betäubungsmittels
 
-        *[^f781900_02_BJNR312600013BJNE005100001]
+        *[^f781900_02_BJNR312600013BJNE005101119]
    +
+
+        *   +
 
         *   +
 
@@ -2467,7 +2472,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *
         *
-        *[^f781900_03_BJNR312600013BJNE005100001]
+        *[^f781900_03_BJNR312600013BJNE005101119]
    +
 
         *
@@ -2477,6 +2482,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *   +
 
+        *
         *
 
     *        *   Kohlendioxidexposition
@@ -2486,9 +2492,10 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *   +
 
-        *[^f781900_04_BJNR312600013BJNE005100001]
+        *[^f781900_04_BJNR312600013BJNE005101119]
    +
 
+        *
         *
         *
         *
@@ -2499,15 +2506,16 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *
         *
-        *[^f781900_05_BJNR312600013BJNE005100001]
+        *[^f781900_05_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_06_BJNR312600013BJNE005100001]
+        *[^f781900_06_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_07_BJNR312600013BJNE005100001]
+        *[^f781900_07_BJNR312600013BJNE005101119]
    +
 
+        *
         *
         *
         *
@@ -2520,18 +2528,19 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *   +
 
-        *[^f781900_08_BJNR312600013BJNE005100001]
+        *[^f781900_08_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_09_BJNR312600013BJNE005100001]
+        *[^f781900_09_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_10_BJNR312600013BJNE005100001]
+        *[^f781900_10_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_11_BJNR312600013BJNE005100001]
+        *[^f781900_11_BJNR312600013BJNE005101119]
    +
 
+        *
         *
         *
 
@@ -2540,12 +2549,13 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *
         *
-        *[^f781900_12_BJNR312600013BJNE005100001]
+        *[^f781900_12_BJNR312600013BJNE005101119]
    +
 
-        *[^f781900_13_BJNR312600013BJNE005100001]
+        *[^f781900_13_BJNR312600013BJNE005101119]
    +
 
+        *
         *
         *
         *
@@ -2553,7 +2563,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     *        *   Elektrische Betäubung
 
-        *[^f781900_14_BJNR312600013BJNE005100001]
+        *[^f781900_14_BJNR312600013BJNE005101119]
    +
 
         *   +
@@ -2569,21 +2579,23 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *   +
 
         *
+        *
 
-    *        *   Inhalation von Inertgasen (Argon, Stickstoff)
+    *        *   Inhalation von Inertgasen
+            (Argon, Stickstoff)
 
         *
         *
         *
         *   +
 
-        *   +
-
         *
         *
-        *[^f781900_15_BJNR312600013BJNE005100001]
+        *
+        *[^f781900_15_BJNR312600013BJNE005101119]
    +
 
+        *
         *
 
     *        *   Pistolen- oder Gewehrschuss mit angemessenen Waffen und angemessener
@@ -2591,17 +2603,33 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *
         *
-        *[^f781900_16_BJNR312600013BJNE005100001]
+        *[^f781900_16_BJNR312600013BJNE005101119]
    +
 
         *
         *
         *
-        *[^f781900_17_BJNR312600013BJNE005100001]
+        *[^f781900_17_BJNR312600013BJNE005101119]
    +
 
         *   +
 
+        *
+        *
+
+    *        *   Hypothermischer Schock
+
+        *[^f781900_18_BJNR312600013BJNE005101119]
+   +
+
+        *
+        *
+        *
+        *
+        *
+        *
+        *
+        *
         *
 
 
@@ -2627,43 +2655,47 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 
 
+    Die Methoden zur Bestätigung des Todes nach Satz 1 Buchstabe a und e
+    müssen sich für die zu tötende Tierart eignen.
 
 
 
 
     Das Verfahren muss in Verbindung mit einem vorherigen Sedieren der
     Tiere eingesetzt werden, es sei denn, dies ist unangemessen.
-[^f781900_02_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei großen Reptilien angewendet werden.
-[^f781900_03_BJNR312600013BJNE005100001]:     Das Verfahren darf nur unter schrittweiser Befüllung des Behältnisses
+[^f781900_02_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei großen Reptilien angewendet werden.
+[^f781900_03_BJNR312600013BJNE005101119]:     Das Verfahren darf nur unter schrittweiser Befüllung des Behältnisses
     angewendet werden. Das Verfahren darf nicht bei Föten und Neugeborenen
     angewendet werden.
-[^f781900_04_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 1 kg
+[^f781900_04_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 1 kg
     angewendet werden. Vögel mit einem Gewicht von über 250 g müssen zuvor
     sediert werden.
-[^f781900_05_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Nagetieren mit einem Gewicht von unter 1 kg
+[^f781900_05_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Nagetieren mit einem Gewicht von unter 1 kg
     angewendet werden. Nagetiere mit einem Gewicht von über 150 g müssen
     zuvor sediert werden.
-[^f781900_06_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Kaninchen mit einem Gewicht von unter 1 kg
+[^f781900_06_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Kaninchen mit einem Gewicht von unter 1 kg
     angewendet werden. Kaninchen mit einem Gewicht von über 150 g müssen
     zuvor sediert werden.
-[^f781900_07_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 5 kg
+[^f781900_07_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 5 kg
     angewendet werden.
-[^f781900_08_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Nagetieren mit einem Gewicht von unter 1 kg
+[^f781900_08_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Nagetieren mit einem Gewicht von unter 1 kg
     angewendet werden.
-[^f781900_09_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Kaninchen mit einem Gewicht von unter 5 kg
+[^f781900_09_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Kaninchen mit einem Gewicht von unter 5 kg
     angewendet werden.
-[^f781900_10_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Neugeborenen angewendet werden.
-[^f781900_11_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 250 g
+[^f781900_10_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Neugeborenen angewendet werden.
+[^f781900_11_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Vögeln mit einem Gewicht von unter 250 g
     angewendet werden.
-[^f781900_12_BJNR312600013BJNE005100001]:     Das Verfahren darf nur angewendet werden, wenn die Anwendung anderer
+[^f781900_12_BJNR312600013BJNE005101119]:     Das Verfahren darf nur angewendet werden, wenn die Anwendung anderer
     Verfahren nicht möglich ist.
-[^f781900_13_BJNR312600013BJNE005100001]:     Für die Anwendung des Verfahrens sind dafür geeignete Anlagen und
+[^f781900_13_BJNR312600013BJNE005101119]:     Für die Anwendung des Verfahrens sind dafür geeignete Anlagen und
     Geräte erforderlich.
-[^f781900_14_BJNR312600013BJNE005100001]:     Das Verfahren darf nur bei Schweinen angewendet werden.
-[^f781900_15_BJNR312600013BJNE005100001]:     Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur
+[^f781900_14_BJNR312600013BJNE005101119]:     Das Verfahren darf nur bei Schweinen angewendet werden.
+[^f781900_15_BJNR312600013BJNE005101119]:     Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur
     von einem erfahrenen Schützen angewendet werden.
-[^f781900_16_BJNR312600013BJNE005100001]:     Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur
+[^f781900_16_BJNR312600013BJNE005101119]:     Das Verfahren darf nur in den Fällen des § 2 Absatz 1 Satz 3 und nur
     von einem erfahrenen Schützen angewendet werden. Darüber hinaus darf
     es nur dann angewendet werden, wenn die Anwendung anderer Verfahren
     nicht möglich ist.
-[^f781900_17_BJNR312600013BJNE005100001]: 
+[^f781900_17_BJNR312600013BJNE005101119]: [^f781900_18_BJNR312600013BJNE005101119]:     ** 20 °C betragen. Die Fische dürfen nicht direkt mit Eis in Berührung
+    kommen. Die Mindestexpositionsdauer muss 5 Minuten betragen.
+

@@ -1986,10 +1986,10 @@ einem Betrieb kann Beweis auch durch die Vorlegung öffentlicher
 Urkunden angetreten werden.
 
 (4) Der Vorsitzende kann auf Antrag oder von Amts wegen die
-Beweisaufnahmeper Bild- und Tonübertragung gestatten. Das
-Antragsrechtsteht den Verfahrensbeteiligten, Zeugen und
+Beweisaufnahme per Bild- und Tonübertragung gestatten. Das
+Antragsrecht steht den Verfahrensbeteiligten, Zeugen und
 Sachverständigen zu. § 50a Absatz 1, 3 und 4 gilt entsprechend. Satz 1
-gilt nichtfür den Beweis durch Urkunden.
+gilt nicht für den Beweis durch Urkunden.
 
 (5) § 375 Absatz 1 Nummer 2 und 3 der Zivilprozessordnung ist
 entsprechend anzuwenden für den Fall, dass eine Zeugenvernehmung nach

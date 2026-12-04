@@ -16,10 +16,7 @@ Fundstelle
 :   BGBl I: 2005, 1970 (3621)
 
 Zuletzt geändert durch
-:   Art. 1 G v. 30.11.2026 I Nr. 362
-
-Änderung durch
-:   Art. 5 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 5 G v. 30.11.2026 I Nr. 364
 
 Stand: Das G ist gem. Art. 5 Abs. 1 G v. 7.7.2005 I 1970 am 13.7.2005 in Kraft getreten
 Dieses Gesetz dient der Umsetzung der Richtlinie 2003/54/EG des
@@ -20653,7 +20650,7 @@ beträgt die Mindesthöhe des Zwangsgeldes 250 Euro.
     dokumentiert,
 
 
-3r. entgegen § 5d Absatz 1 Satz 2 eine Dokumentation nicht, nicht richtig,
+3e. entgegen § 5d Absatz 1 Satz 2 eine Dokumentation nicht, nicht richtig,
     nicht vollständig oder nicht rechtzeitig übermittelt,
 
 
