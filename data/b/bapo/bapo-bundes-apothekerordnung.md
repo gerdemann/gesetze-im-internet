@@ -19,10 +19,7 @@ Neugefasst durch
 :   Bek. v. 19.7.1989 I 1478, 1842;
 
 Zuletzt geändert durch
-:   Art. 8 Abs. 3a G v. 27.9.2021 I 4530
-
-Änderung durch
-:   Art. 2 G v. 22.7.2026 I Nr. 225 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 2 G v. 22.7.2026 I Nr. 225
 
 
 ## § 1

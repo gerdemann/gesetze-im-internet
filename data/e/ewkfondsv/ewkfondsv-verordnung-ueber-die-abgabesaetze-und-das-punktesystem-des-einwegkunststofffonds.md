@@ -15,6 +15,9 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2023, Nr. 274
 
+Geändert durch
+:   Art. 1 V v. 24.11.2026 I Nr. 363
+
 [^F827630_01_BJNR1120A0023]:     Diese Verordnung dient der Umsetzung von Artikel 8 Absatz 1 bis 7 der
     Richtlinie (EU) 2019/904 des Europäischen Parlaments und des Rates vom
     5\. Juni 2019 über die Verringerung der Auswirkungen bestimmter

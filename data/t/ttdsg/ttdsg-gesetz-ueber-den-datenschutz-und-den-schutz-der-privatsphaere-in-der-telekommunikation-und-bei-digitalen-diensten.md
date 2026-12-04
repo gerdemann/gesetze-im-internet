@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl I: 2021, 1982 (2022 I 1045)
 
 Zuletzt geändert durch
-:   Art. 3 G v. 10.3.2026 I Nr. 64
+:   Art. 4 G v. 30.11.2026 I Nr. 364
 
 [^F816794_01_BJNR198210021]:     Dieses Gesetz dient der Umsetzung der Richtlinie 2002/58/EG des
     Europäischen Parlaments und des Rates vom 12. Juli 2002 über die
@@ -930,7 +930,7 @@ entsprechende Auskunftsdienste-Datenbank aufgenommen werden können.
 
 
 #### § 19 Technische und organisatorische Vorkehrungen
-[Direktlink](https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html#BJNR198210021BJNE002002129)
+[Direktlink](https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html#BJNR198210021BJNE002003131)
 
 (1) Anbieter von digitalen Diensten haben durch technische und
 organisatorische Vorkehrungen sicherzustellen, dass der Nutzer von
@@ -974,6 +974,41 @@ Eine Vorkehrung nach Satz 1 ist insbesondere die Anwendung eines als
 sicher anerkannten Verschlüsselungsverfahrens. Anordnungen des
 Bundesamtes für Sicherheit in der Informationstechnik nach § 17 Satz 1
 des BSI-Gesetzes bleiben unberührt.
+
+(5) Wird einem Anbieter von digitalen Diensten eine Störung bekannt,
+die im Zuge der Inanspruchnahme durch einen Nutzer von einem seiner
+Dienste ausgeht, hat er den Nutzer, soweit ihm dieser bekannt ist,
+unverzüglich darüber zu benachrichtigen. Soweit technisch möglich und
+wirtschaftlich zumutbar, hat der Anbieter den Nutzer im Rahmen seiner
+jeweiligen Verantwortlichkeit für geschäftsmäßig angebotene digitale
+Dienste auf angemessene, wirksame und zugängliche technische Mittel
+hinzuweisen, mit denen er die Störung erkennen und beseitigen kann.
+Wurde dem Anbieter die Störung durch das Bundesamt für Sicherheit in
+der Informationstechnik mitgeteilt, hat der Anbieter dabei alle in der
+Störungsmeldung mitgelieferten Informationen, mit denen die Störung
+erkannt und beseitigt werden kann, an den Nutzer weiterzuleiten. Der
+Anbieter darf die Teile des Datenverkehrs von und zu einem in Anspruch
+genommenen Dienst, von dem eine Störung ausgeht, umleiten, soweit dies
+erforderlich ist, um den Nutzer über die Störung benachrichtigen zu
+können.
+
+(6) Wird ein Anbieter von digitalen Diensten vom Bundesamt für
+Sicherheit in der Informationstechnik über konkrete Gefahren für die
+Sicherheit in der Informationstechnik informiert, die im Zuge der
+Inanspruchnahme durch einen Nutzer von einem seiner Dienste ausgehen
+oder diese betreffen, hat er den Nutzer, soweit ihm dieser bekannt
+ist, unverzüglich darüber zu benachrichtigen. Dabei hat der Anbieter
+insbesondere alle in der Mitteilung des Bundesamts für Sicherheit in
+der Informationstechnik nach Satz 1 enthaltenen Informationen, mit
+denen die Gefahren erkannt und ihnen vorgebeugt werden können, an den
+Nutzer weiterzuleiten. Werden einem Anbieter digitaler Dienste
+Gefahren für die Sicherheit in der Informationstechnik bekannt, die im
+Zuge der Inanspruchnahme durch einen Nutzer von einem seiner Dienste
+ausgehen oder diese betreffen, kann er den Nutzer darüber
+benachrichtigen. Soweit technisch möglich und wirtschaftlich zumutbar,
+kann er den Nutzer auf angemessene, wirksame und zugängliche
+technische Mittel hinweisen, mit denen er diese Gefahren erkennen und
+ihnen vorbeugen kann.
 
 
 #### § 20 Verarbeitung personenbezogener Daten Minderjähriger

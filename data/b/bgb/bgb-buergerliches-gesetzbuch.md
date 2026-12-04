@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 2.1.2002 I 42, 2909; 2003, 738;
 
 Zuletzt geändert durch
-:   Art. 6 G v. 23.7.2026 I Nr. 226
+:   Art. 1 G v. 30.11.2026 I Nr. 361
 
 Dieses Gesetz dient der Umsetzung folgender Richtlinien:
 

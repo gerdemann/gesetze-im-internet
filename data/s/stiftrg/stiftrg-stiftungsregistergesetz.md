@@ -15,11 +15,8 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2021, 2947, 2953
 
-Geändert durch
-:   Art. 34 G v. 8.12.2025 I Nr. 319
-
-Mittelbare änderung durch
-:   Art. 33 G v. 8.12.2025 I Nr. 319 ist berücksichtigt
+Zuletzt geändert durch
+:   Art. 2 G v. 30.11.2026 I Nr. 361
 
 
 ## Abschnitt 1 - (zukünftig in Kraft)

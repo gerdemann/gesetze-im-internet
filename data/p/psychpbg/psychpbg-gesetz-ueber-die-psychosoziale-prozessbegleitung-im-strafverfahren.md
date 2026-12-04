@@ -15,6 +15,9 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2015, 2525, 2529
 
+Geändert durch
+:   Art. 2 G v. 30.11.2026 I Nr. 360
+
 Dieses Gesetz dient der Umsetzung der Richtlinie 2012/29/EU des
 Europäischen Parlaments und des Rates vom 25. Oktober 2012 über
 Mindeststandards für die Rechte, die Unterstützung und den Schutz von

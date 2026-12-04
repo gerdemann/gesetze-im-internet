@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 1965, 1089
 
 Zuletzt geändert durch
-:   Art. 23 G v. 4.2.2026 I Nr. 33
+:   Art. 4 G v. 30.11.2026 I Nr. 361
 
 
 ## Eingangsformel

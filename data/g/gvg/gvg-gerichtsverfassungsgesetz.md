@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 9.5.1975 I 1077;
 
 Zuletzt geändert durch
-:   Art. 3 G v. 22.10.2026 I Nr. 320
+:   Art. 3 G v. 30.11.2026 I Nr. 360
 
 
 ## Erster Titel - Gerichtsbarkeit

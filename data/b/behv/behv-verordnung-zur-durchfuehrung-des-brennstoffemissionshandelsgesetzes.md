@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2020, 3026
 
 Zuletzt geändert durch
-:   Art. 1 V v. 11.9.2025 I Nr. 209
+:   Art. 2 G v. 30.11.2026 I Nr. 359
 
 
 ## Eingangsformel
@@ -104,7 +104,7 @@ geltenden Fassung die folgenden Begriffsbestimmungen:
 
 
 #### § 3 Zuständige Stelle, beauftragte Stelle, Delegation der Veräußerung
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE000502130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE000503130)
 
 (1) Zuständige Stelle nach § 10 Absatz 3 Satz 2 Nummer 1 des
 Brennstoffemissionshandelsgesetzes ist die zuständige Behörde. Die
@@ -128,12 +128,12 @@ Abschnitts
 1.  für die Jahre 2021 bis 2025 zu einem Festpreis verkauft,
 
 
-2.  für das Jahr 2026 innerhalb eines Preiskorridors versteigert und
-    hinsichtlich der Überschussmenge und der Nachkaufmenge jeweils zu
+2.  für die Jahre 2026 und 2027 innerhalb eines Preiskorridors versteigert
+    und hinsichtlich der Überschussmenge und der Nachkaufmenge jeweils zu
     einem Festpreis verkauft und
 
 
-3.  für die Jahre ab 2027 zu einem marktbasierten Preis verkauft.
+3.  für die Jahre ab 2028 zu einem marktbasierten Preis verkauft.
 
 
 
@@ -296,7 +296,7 @@ zu erheben, zu speichern, zu verwenden und sich gegenseitig zu
 
 
 #### § 8 Transaktionsentgelte
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE001001130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE001002130)
 
 (1) Die beauftragte Stelle kann gegenüber der zuständigen Stelle keine
 Kosten geltend machen.
@@ -311,7 +311,7 @@ Die beauftragte Stelle hat vor dem Beginn des Veräußerungsverfahrens
 die Höhe des Entgeltes auf ihrer Internetseite zu veröffentlichen.
 
 (3) Für den Verkauf von Emissionszertifikaten zu einem marktbasierten
-Preis für die Jahre ab 2027 gemäß § 16 kann die beauftragte Stelle von
+Preis für die Jahre ab 2028 gemäß § 16 kann die beauftragte Stelle von
 Absatz 2 abweichende Entgelte verlangen, um der reduzierten
 Gesamtveräußerungsmenge Rechnung zu tragen.
 
@@ -373,12 +373,12 @@ Abgabeverpflichtung für dieses Kalenderjahr gültig sind.
 beauftragten Stelle beträgt ein Emissionszertifikat.
 
 
-### Unterabschnitt 3 - Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für das Jahr 2026
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNG001500130)
+### Unterabschnitt 3 - Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für die Jahre 2026 und 2027
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNG001501130)
 
 
 #### § 11 Versteigerungsmenge, Versteigerungstermine
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004700130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004701130)
 
 (1) Die Gesamtversteigerungsmenge für das Jahr 2026 ergibt sich aus
 der in § 44 Absatz 2 für das Jahr 2026 vorgesehenen jährlichen
@@ -393,17 +393,26 @@ Zusatzbedarf im Umfang von 39 Millionen Emissionszertifikaten. Die
 zuständige Stelle veröffentlicht die Gesamtversteigerungsmenge nach
 Satz 1 bis zum 30. April 2026 auf ihrer Internetseite.
 
-(2) Sinkt die nach einem Versteigerungstermin verbleibende
-Gesamtversteigerungsmenge unter das Dreifache der pro
+(1a) Die Gesamtversteigerungsmenge für das Jahr 2027 ergibt sich aus
+der in § 44 Absatz 2 für das Jahr 2027 vorgesehenen jährlichen
+Emissionsmenge zuzüglich der gemäß § 45 für das Jahr 2027
+veröffentlichten jährlichen Erhöhungsmenge. Die zuständige Stelle
+veröffentlicht die Gesamtversteigerungsmenge nach Satz 1 bis zum 31.
+Dezember 2026 auf ihrer Internetseite.
+
+(2) Sinkt in einem der Kalenderjahre 2026 oder 2027 die nach einem
+Versteigerungstermin verbleibende Gesamtversteigerungsmenge für das
+jeweilige Kalenderjahr unter das Dreifache der pro
 Versteigerungstermin vorgesehenen Menge, finden nach diesem
-Versteigerungstermin nur noch zwei weitere Versteigerungstermine im
-Jahr 2026 statt. In dem letzten Versteigerungstermin im Jahr 2026 wird
-die gesamte noch verbleibende Versteigerungsmenge angeboten. Für die
-in Satz 1 genannten zwei weiteren Versteigerungstermine findet § 12
-Absatz 4 Satz 1 bis 3 keine Anwendung. Sofern etwaig wegfallende
-Versteigerungstermine bereits im Versteigerungskalender angekündigt
-worden sind, gilt für die Information über die Aufhebung dieser
-Termine eine verkürzte Ankündigungsfrist von einer Woche.
+Versteigerungstermin nur noch zwei weitere Versteigerungstermine in
+dem jeweiligen Kalenderjahr statt. In dem letzten Versteigerungstermin
+des jeweiligen Kalenderjahres wird die gesamte noch verbleibende
+Versteigerungsmenge angeboten. Für die in Satz 1 genannten zwei
+weiteren Versteigerungstermine findet § 12 Absatz 4 Satz 1 bis 3 keine
+Anwendung. Sofern etwaig wegfallende Versteigerungstermine bereits im
+Versteigerungskalender angekündigt worden sind, gilt für die
+Information über die Aufhebung dieser Termine eine verkürzte
+Ankündigungsfrist von einer Woche.
 
 (3) Ein Versteigerungstermin wird annulliert, wenn
 
@@ -420,15 +429,15 @@ Versteigerungstermine wegen einer technischen Störung nicht zur
 Verfügung steht, findet der vorgesehene Versteigerungstermin nicht
 statt. In den Fällen der Sätze 1 und 2 wird die für den annullierten
 Versteigerungstermin vorgesehene Versteigerungsmenge nicht von der
-verbleibenden Gesamtversteigerungsmenge für das Jahr 2026 abgezogen.
-Soweit erforderlich, wird der nach Satz 1 oder 2 entfallene
+verbleibenden Gesamtversteigerungsmenge für das jeweilige Kalenderjahr
+abgezogen. Soweit erforderlich, wird der nach Satz 1 oder 2 entfallene
 Versteigerungstermin unverzüglich nachgeholt. Für die Ankündigung
 dieses Nachholtermins gilt eine verkürzte Ankündigungsfrist von
 mindestens einer Woche.
 
 
 #### § 12 Versteigerungsverfahren
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004800130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004801130)
 
 (1) Die Mindestgebotsmenge beträgt ein Emissionszertifikat. In einem
 Versteigerungstermin darf die Summe der einzelnen Gebote eines
@@ -437,6 +446,20 @@ Prozent der für diesen Versteigerungstermin vorgesehenen
 Versteigerungsmenge. Für das Versteigerungsverfahren sind nur Gebote
 zugelassen, bei denen der gebotene Preis je Emissionszertifikat
 (Gebotspreis) mindestens 55 Euro und maximal 65 Euro beträgt.
+
+(1a) Für die Versteigerungen im Kalenderjahr 2027 gelten abweichend
+von Absatz 1 Satz 2 die folgenden Vorgaben für die Gebotsabgabe:
+
+1.  zulässig sind nur Gebote zur Auslieferung auf ein Compliance-Konto
+    nach § 19 Absatz 1 Nummer 2 und
+
+
+2.  die Summe der einzelnen Gebote je Compliance-Konto in einem
+    Versteigerungstermin darf nicht höher sein als 20 Prozent der für
+    diesen Versteigerungstermin vorgesehenen Versteigerungsmenge.
+
+
+
 
 (2) Das Versteigerungsverfahren erfolgt nach dem
 Einheitspreisverfahren mit einer Bieterrunde pro Versteigerung. Jeder
@@ -468,12 +491,13 @@ jedes Gebot im Verhältnis der doppelten vorgesehenen
 Versteigerungsmenge zur Gesamtgebotsmenge zum Zuschlagspreis
 zugeteilt. Die nach den Sätzen 1 und 2 über die vorgesehene
 Versteigerungsmenge hinaus zugeteilten Emissionszertifikate werden von
-der verbleibenden Gesamtversteigerungsmenge für das Jahr 2026
-abgezogen und die Anzahl der verbleibenden Versteigerungstermine wird
-abweichend von § 6 Satz 1 entsprechend reduziert. Sofern die
-wegfallenden Versteigerungstermine bereits im Versteigerungskalender
-angekündigt worden sind, gilt für die Information über die Aufhebung
-dieser Termine eine verkürzte Ankündigungsfrist von einer Woche.
+der verbleibenden Gesamtversteigerungsmenge für das jeweilige
+Kalenderjahr abgezogen und die Anzahl der verbleibenden
+Versteigerungstermine wird abweichend von § 6 Satz 1 entsprechend
+reduziert. Sofern die wegfallenden Versteigerungstermine bereits im
+Versteigerungskalender angekündigt worden sind, gilt für die
+Information über die Aufhebung dieser Termine eine verkürzte
+Ankündigungsfrist von einer Woche.
 
 (5) Beträgt die gesamte noch verbleibende Versteigerungsmenge vor
 einem Versteigerungstermin weniger als ein Drittel der
@@ -482,7 +506,7 @@ Versteigerungstermin keine Anwendung.
 
 
 #### § 13 Berichtspflichten und Überwachung durch die beauftragte Stelle
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004900130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004901130)
 
 (1) Die beauftragte Stelle unterrichtet die zuständige Stelle nach
 jedem Versteigerungstermin über
@@ -508,7 +532,7 @@ jedem Versteigerungstermin über
 
 
     e)  die nach dem Versteigerungstermin noch verbleibende
-        Gesamtversteigerungsmenge für das Jahr 2026.
+        Gesamtversteigerungsmenge für das jeweilige Kalenderjahr.
 
 
 
@@ -527,101 +551,92 @@ Gegenmaßnahmen. Sie informiert die börsenrechtlich zuständige
 Aufsichtsbehörde sowie die zuständige Stelle unverzüglich über die
 ergriffenen Maßnahmen. Im Fall einer Information nach Satz 3 oder § 7
 Absatz 3 Satz 3 kann die zuständige Stelle die Gesamtgebotsmenge je
-Bieter über § 12 Absatz 1 Satz 2 hinaus beschränken oder sonstige bei
-Versteigerungen von Berechtigungen übliche Gegenmaßnahmen festlegen.
-Die beauftragte Stelle stellt sicher, dass die Maßnahmen börsenüblich
-bekannt gemacht werden.
+Bieter über § 12 Absatz 1 Satz 2 oder Absatz 1a hinaus beschränken
+oder sonstige bei Versteigerungen von Berechtigungen übliche
+Gegenmaßnahmen festlegen. Die beauftragte Stelle stellt sicher, dass
+die Maßnahmen börsenüblich bekannt gemacht werden.
 
 
 #### § 14 Verkauf der Überschussmenge
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005000130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005001130)
 
-Nach vollständiger Versteigerung der Gesamtversteigerungsmenge nach
-§ 11 Absatz 1 verkauft die beauftragte Stelle im Jahr 2026
-Emissionszertifikate zu einem Überschussmengenpreis von 68 Euro pro
-Emissionszertifikat. Für die Durchführung dieses Verkaufs gelten die
-Regelungen nach den §§ 9 und 10 entsprechend.
+Nach vollständiger Versteigerung der jeweiligen
+Gesamtversteigerungsmenge nach § 11 verkauft die beauftragte Stelle
+Emissionszertifikate
+
+1.  im Jahr 2026 zu einem Überschussmengenpreis von 68 Euro pro
+    Emissionszertifikat und
+
+
+2.  im Jahr 2027 zu einem Überschussmengenpreis von 71 Euro pro
+    Emissionszertifikat.
+
+
+
+Für die Durchführung dieses Verkaufs gelten die Regelungen nach den
+§§ 9 und 10 entsprechend.
 
 
 #### § 15 Verkauf der Nachkaufmenge
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005100130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005101130)
 
-Im Jahr 2027 verkauft die beauftragte Stelle bis zum 31. August
-weitere Emissionszertifikate für das Jahr 2026 zu einem
-Nachkaufmengenpreis von 70 Euro pro Emissionszertifikat.
-Verantwortliche können bis zu 10 Prozent der im Jahr 2026 erworbenen
-Emissionszertifikate in dem in Satz 1 genannten Zeitraum zur Erfüllung
-der Abgabepflicht nach § 8 des Brennstoffemissionshandelsgesetzes für
-das Jahr 2026 erwerben. Für die Durchführung des Verkaufs nach Satz 1
+Die beauftragte Stelle verkauft
+
+1.  bis zum 31. August 2027 weitere Emissionszertifikate für das Jahr 2026
+    zu einem Nachkaufmengenpreis von 70 Euro pro Emissionszertifikat und
+
+
+2.  bis zum 31. August 2028 weitere Emissionszertifikate für das Jahr 2027
+    zu einem Nachkaufmengenpreis von 73 Euro pro Emissionszertifikat.
+
+
+
+Verantwortliche können bis zu 10 Prozent der in dem jeweils
+vorangegangenen Kalenderjahr erworbenen Emissionszertifikate in dem in
+Satz 1 genannten Zeitraum zur Erfüllung der Abgabepflicht nach § 8 des
+Brennstoffemissionshandelsgesetzes für das jeweils vorangegangene
+Kalenderjahr erwerben. Für die Durchführung des Verkaufs nach Satz 1
 gelten die Regelungen nach den §§ 9 und 10 entsprechend.
 
 
-### Unterabschnitt 4 - Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2027
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNG001600130)
+### Unterabschnitt 4 - Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2028
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNG001601130)
 
 
-#### § 16 Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2027
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005200130)
+#### § 16 Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2028
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005201130)
 
-(1) Für die Jahre ab 2027 ist die Veräußerung nicht auf die nach § 44
-Absatz 2a festgelegte Emissionsmenge beschränkt. Für den Fall der
+(1) Für die Jahre ab 2028 ist die Veräußerung nicht auf die nach § 44
+Absatz 2 festgelegte Emissionsmenge beschränkt. Für den Fall der
 Überschreitung der Emissionsmenge gilt § 5 Absatz 1 des
 Brennstoffemissionshandelsgesetzes entsprechend.
 
-(2) Für Brennstoffemissionen in den Jahren ab 2027 findet § 10 Absatz
+(2) Für Brennstoffemissionen in den Jahren ab 2028 findet § 10 Absatz
 1 Satz 2 des Brennstoffemissionshandelsgesetzes keine Anwendung.
 Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des
-Brennstoffemissionshandelsgesetzes einem der Kalenderjahre ab 2027
+Brennstoffemissionshandelsgesetzes einem der Kalenderjahre ab 2028
 zugeordnet sind, werden in dem betreffenden Kalenderjahr zu einem
-marktbasierten Preis verkauft. Im Jahr 2027 beginnt der Verkauf von
-Emissionszertifikaten ab dem dritten Quartal. Für die Durchführung
-dieses Verkaufs gelten die Regelungen nach den §§ 9 und 10
-entsprechend. Abweichend von § 6 Satz 1 ist die beauftragte Stelle
-verpflichtet, ab dem Beginn des Verkaufsverfahrens mindestens einen
-Termin pro Monat zum Verkauf der Emissionszertifikate anzubieten. Satz
-5 gilt nicht im Fall von Anordnungen der zuständigen Stelle zur
-Gewährleistung eines geordneten Verkaufsbetriebs.
+marktbasierten Preis verkauft. Für die Durchführung dieses Verkaufs
+gelten die Regelungen nach den §§ 9 und 10 entsprechend. Abweichend
+von § 6 Satz 1 ist die beauftragte Stelle verpflichtet, ab dem Beginn
+des Verkaufsverfahrens mindestens einen Termin pro Monat zum Verkauf
+der Emissionszertifikate anzubieten. Satz 5 gilt nicht im Fall von
+Anordnungen der zuständigen Stelle zur Gewährleistung eines geordneten
+Verkaufsbetriebs.
 
 (3) Der marktbasierte Preis nach Absatz 2 Satz 2 entspricht dem
 mengengewichteten Durchschnittspreis der Versteigerungen von
 Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-
 Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen
-Quartal. Die zuständige Stelle veröffentlicht auf ihrer Internetseite
-die Höhe des marktbasierten Preises für jedes Quartal mit einem
-Vorlauf von mindestens zwei Monaten vor Beginn des jeweiligen
-Quartals.
-
-(4) Im Fall der Verschiebung nach § 17 beginnt der Verkauf von
-Emissionszertifikaten, die gemäß § 9 Absatz 1 Satz 1 des
-Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2028 zugeordnet
-sind, ab dem dritten Quartal des Jahres 2028. Für den Verkauf von
-Emissionszertifikaten nach Satz 1 findet Absatz 3 Satz 1 entsprechende
-Anwendung.
+Quartal. Im Jahr 2028 beginnt der Verkauf von Emissionszertifikaten ab
+dem dritten Quartal. Die zuständige Stelle veröffentlicht auf ihrer
+Internetseite die Höhe des marktbasierten Preises für jedes Quartal
+mit einem Vorlauf von mindestens zwei Monaten vor Beginn des
+jeweiligen Quartals.
 
 
-#### § 17 Sonderregelung bei Verschiebung des Beginns des EU-Brennstoffemissionshandels
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005300130)
-
-(1) Im Fall der Verschiebung des Beginns des EU-
-Brennstoffemissionshandels nach Artikel 30k Absatz 2 der Richtlinie
-2003/87/EG wird das Brennstoffemissionshandelsgesetz in seinem am 31.
-Dezember 2026 geltenden Anwendungsbereich für Brennstoffemissionen des
-Jahres 2027 fortgeführt. § 16 Absatz 1 und 2 Satz 1 gilt für diesen
-Fall entsprechend.
-
-(2) Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des
-Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2027 zugeordnet
-sind, werden ab dem dritten Quartal 2027 zu einem marktbasierten Preis
-verkauft. Dieser marktbasierte Preis entspricht dem mengengewichteten
-Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10
-Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils
-vorletzten vorangegangenen Quartal.
-
-(3) Die zuständige Stelle veröffentlicht die Höhe des marktbasierten
-Preises nach Absatz 2 Satz 2 für jedes Quartal mit einem Vorlauf von
-mindestens zwei Monaten vor Beginn des jeweiligen Quartals. Für die
-Durchführung des Verkaufs nach Absatz 2 Satz 1 gelten die Regelungen
-nach den §§ 9 und 10 entsprechend.
+#### § 17 (weggefallen)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005301130)
 
 
 ## Abschnitt 3 - Nationales Emissionshandelsregister (zu § 12 des Gesetzes)
@@ -1163,13 +1178,18 @@ Emissionszertifikate von dem Nationalkonto auf das Veräußerungskonto
 der beauftragten Stelle.
 
 
-#### § 29 Einschränkung der Gültigkeit von dem Kalenderjahr 2026 zugeordneten Emissionszertifikaten
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005400130)
+#### § 29 Einschränkung der Gültigkeit von den Kalenderjahren 2026 und 2027 zugeordneten Emissionszertifikaten
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE005401130)
 
-Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des
+Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des
 Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2026 zugeordnet
 sind, sind abweichend von § 9 Absatz 1 Satz 1 und 2 des
 Brennstoffemissionshandelsgesetzes nur für das Kalenderjahr 2026 für
+die Abdeckung der Brennstoffemissionen dieses Kalenderjahres oder der
+Vorjahre gültig. Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1
+des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2027
+zugeordnet sind, sind abweichend von § 9 Absatz 1 Satz 1 und 2 des
+Brennstoffemissionshandelsgesetzes nur für das Kalenderjahr 2027 für
 die Abdeckung der Brennstoffemissionen dieses Kalenderjahres oder der
 Vorjahre gültig.
 
@@ -1605,7 +1625,7 @@ in nicht personenbezogener Form im nationalen Emissionshandelsregister
 
 
 ### § 44 Festlegung der jährlichen Emissionsmengen
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004201130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004202130)
 
 (1) Der prozentuale Anteil der nicht vom EU-Emissionshandel erfassten
 Brennstoffemissionen an den nicht vom EU-Emissionshandel erfassten
@@ -1667,27 +1687,27 @@ Brennstoffemissionshandelsgesetzes festgelegt:
 
 *    *   2026
 
-    *   254 774 703
+    *   252 366 567
 
 
 *    *   2027
 
-    *   236 220 646
+    *   234 418 353
 
 
 *    *   2028
 
-    *   217 666 514
+    *   216 470 033
 
 
 *    *   2029
 
-    *   199 112 382
+    *   198 521 712
 
 
 *    *   2030
 
-    *   180 558 250
+    *   180 573 392
 
 
 
@@ -1705,24 +1725,23 @@ Emissionsmengen
 
 2.  unverzüglich nach Inkrafttreten des jeweiligen
     Durchführungsrechtsaktes im Lichte der durch die Europäische
-    Kommission festgelegten jährlichen Emissionszuweisungen anpassen.
+    Kommission festgelegten jährlichen Emissionszuweisungen die
+    dementsprechend angepassten jährlichen Emissionsmengen im
+    Bundesanzeiger bekannt machen.
 
 
 
 
-(4) Die in Absatz 2 für die Jahre 2027 bis 2030 festgelegten
+(4) Die in Absatz 2 für die Jahre 2028 bis 2030 festgelegten
 jährlichen Emissionsmengen werden unter Berücksichtigung von
-Anpassungen nach Absatz 3 anteilig reduziert um die ab dem Jahr 2027
+Anpassungen nach Absatz 3 anteilig reduziert um die ab dem Jahr 2028
 nicht mehr vom Anwendungsbereich des
 Brennstoffemissionshandelsgesetzes erfassten Emissionsmengen. Die
 zuständige Behörde gibt die nach Satz 1 reduzierten jährlichen
-Emissionsmengen für die Jahre 2027 bis 2030 bis zum 30. Juni 2026
-sowie eine etwaige Anpassung der jährlichen Emissionsmenge für das
-Jahr 2026 nach Absatz 3 unverzüglich im Bundesanzeiger bekannt. Im
-Fall der Verschiebung des Beginns des EU-Brennstoffemissionshandels
-nach Artikel 30k Absatz 2 der Richtlinie 2003/87/EG finden die Sätze 1
-und 2 für die in Absatz 2 für das Jahr 2027 festgelegte jährliche
-Emissionsmenge keine Anwendung.
+Emissionsmengen für die Jahre 2028 bis 2030 bis zum 30. Juni 2027
+sowie eine etwaige Anpassung der jährlichen Emissionsmenge für die
+Jahre 2026 und 2027 nach Absatz 3 unverzüglich im Bundesanzeiger
+bekannt.
 
 
 ### § 45 Bestimmung der jährlichen Erhöhungsmenge
@@ -1780,9 +1799,9 @@ zuständige Behörde die jährliche Erhöhungsmenge für die Kalenderjahre
 
 
 ### § 46 Bereinigter Zusatzbedarf
-[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004401130)
+[Direktlink](https://www.gesetze-im-internet.de/behv/BJNR302600020.html#BJNR302600020BJNE004402130)
 
-(1) Für die Kalenderjahre 2021 bis 2026 bestimmt die zuständige
+(1) Für die Kalenderjahre 2021 bis 2027 bestimmt die zuständige
 Behörde jeweils den bereinigten Zusatzbedarf an Emissionszertifikaten.
 Zur Bestimmung des bereinigten Zusatzbedarfs für ein Kalenderjahr wird
 von der Menge an Brennstoffemissionen, für die Emissionszertifikate
@@ -1825,7 +1844,7 @@ auf ihrer Internetseite
 1.  für das Kalenderjahr 2021 bis zum Ablauf des 31. März 2024 und
 
 
-2.  für die Kalenderjahre 2022 bis 2026 bis zum Ablauf des 31. März des
+2.  für die Kalenderjahre 2022 bis 2027 bis zum Ablauf des 31. März des
     zweiten auf das betreffende Kalenderjahr folgenden Kalenderjahres.
 
 

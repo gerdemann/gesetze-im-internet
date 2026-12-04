@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl. I: 2025, Nr. 301, 2
 
 Zuletzt geändert durch
-:   Art. 1 G v. 20.11.2026 I Nr. 355
+:   Art. 2 G v. 30.11.2026 I Nr. 364
 
 Stand: Ersetzt G 206-2 v. 14.8.2009 I 2821 (BSIG 2009)
 
@@ -637,7 +637,7 @@ verweisen.
 
 
 #### § 4 Zentrale Meldestelle für die Sicherheit in der Informationstechnik des Bundes
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000500000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000501131)
 
 (1) Das Bundesamt ist die zentrale Meldestelle für die Zusammenarbeit
 der Einrichtungen der Bundesverwaltung in Angelegenheiten der
@@ -652,9 +652,9 @@ Sicherheit in der Informationstechnik.
     beobachteten Vorgehensweise, zu sammeln und auszuwerten,
 
 
-2.  die Einrichtungen der Bundesverwaltung unverzüglich über die sie
-    betreffenden Informationen nach Nummer 1 und die in Erfahrung
-    gebrachten Zusammenhänge zu unterrichten,
+2.  die Einrichtungen der Bundesverwaltung und der Bundeswehr unverzüglich
+    über die sie betreffenden Informationen nach Nummer 1 und die in
+    Erfahrung gebrachten Zusammenhänge zu unterrichten,
 
 
 3.  den Einrichtungen der Bundesverwaltung Empfehlungen zum Umgang mit den
@@ -880,7 +880,7 @@ Berichtsjahr folgenden Jahres über die Anwendung dieser Vorschrift.
 
 
 #### § 8 Abwehr von Schadprogrammen und Gefahren für die Kommunikationstechnik des Bundes
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000900000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE000901131)
 
 (1) Das Bundesamt darf zur Abwehr von Gefahren für die
 Kommunikationstechnik des Bundes
@@ -912,37 +912,43 @@ Schnittstellendaten nach Satz 1 Nummer 2 sicherzustellen.
 Protokolldaten der Bundesgerichte dürfen nur in deren Einvernehmen
 erhoben werden.
 
-(2) Protokolldaten nach Absatz 1 Satz 1 Nummer 1 dürfen über den für
-die automatisierte Auswertung nach Absatz 1 Satz 1 Nummer 1
-erforderlichen Zeitraum hinaus, längstens jedoch für 18 Monate,
-gespeichert werden, soweit tatsächliche Anhaltspunkte dafür bestehen,
-dass diese im Falle der Bestätigung eines Verdachts nach Absatz 4 Satz
-2 zur Abwehr von Gefahren, die von dem gefundenen Schadprogramm
-ausgehen, oder zur Erkennung und Abwehr anderer Schadprogramme oder
-sonstiger erheblicher Gefahren für die Kommunikationstechnik des
-Bundes erforderlich sein können. Durch organisatorische und technische
-Maßnahmen ist sicherzustellen, dass eine Auswertung der nach diesem
-Absatz gespeicherten Daten nur automatisiert erfolgt und dass ein
-Zugriff auf Daten, die länger als drei Monate gespeichert sind, nur
-bei Vorliegen tatsächlicher Erkenntnisse über die Betroffenheit des
-Bundes mit einem Schadprogramm oder einer sonstigen erheblichen Gefahr
-für die Kommunikationstechnik des Bundes erfolgt. Die Daten sind zu
+(2) Protokolldaten nach Absatz 1 Satz 1 Nummer 1 und an den
+Schnittstellen der Kommunikationstechnik des Bundes anfallende Daten
+nach Absatz 1 Satz 1 Nummer 2, soweit diese aus einer Zeichenfolge
+bestehen, die auf eine Ressource im Internet verweist, dürfen über den
+für die automatisierte Auswertung erforderlichen Zeitraum hinaus,
+längstens jedoch für 18 Monate, gespeichert werden, soweit
+tatsächliche Anhaltspunkte dafür bestehen, dass sie im Fall der
+Bestätigung eines Verdachts nach Absatz 4 Satz 2 zur Abwehr von
+Gefahren, die von dem gefundenen Schadprogramm ausgehen, oder zur
+Erkennung und Abwehr anderer Schadprogramme oder sonstiger erheblicher
+Gefahren für die Kommunikationstechnik des Bundes erforderlich sein
+können. Durch organisatorische und technische Maßnahmen ist
+sicherzustellen, dass eine Auswertung der nach Satz 1 gespeicherten
+Daten nur automatisiert erfolgt und ein Zugriff auf Daten, die länger
+als drei Monate gespeichert sind, nur bei Vorliegen tatsächlicher
+Erkenntnisse darüber erfolgt, dass der Bund von einem Schadprogramm
+oder einer sonstigen erheblichen Gefahr für seine
+Kommunikationstechnik betroffen ist. Die Daten sind zu
 pseudonymisieren, soweit dies automatisiert möglich ist. Eine nicht
 automatisierte Verarbeitung ist nur nach Maßgabe der nachfolgenden
 Absätze zulässig. Soweit hierzu die Wiederherstellung
-pseudonymisierter Protokolldaten erforderlich ist, muss diese durch
-die Präsidentin oder den Präsidenten des Bundesamtes oder die
-Vertretung im Amt angeordnet werden. Die Entscheidung ist zu
+pseudonymisierter Daten erforderlich ist, muss diese durch die
+Präsidentin oder den Präsidenten des Bundesamtes oder durch einen von
+ihr oder ihm beauftragten Bediensteten, der die Befähigung zum
+Richteramt hat, angeordnet werden. Die Entscheidung ist zu
 dokumentieren.
 
-(3) Protokolldaten dürfen vor ihrer Pseudonymisierung und Speicherung
-nach Absatz 2 zur Sicherstellung einer fehlerfreien automatisierten
-Auswertung manuell verarbeitet werden. Liegen Hinweise vor, dass die
-fehlerfreie automatisierte Auswertung wegen eines erheblichen Fehlers
-erschwert wird, darf der Personenbezug von Protokolldaten zur
-Sicherstellung der fehlerfreien automatisierten Auswertung
-wiederhergestellt werden, sofern dies im Einzelfall erforderlich ist.
-Absatz 2 Satz 3 bis 6 gilt entsprechend.
+(3) Die an den Schnittstellen der Kommunikationstechnik des Bundes
+anfallenden Daten sowie Protokolldaten dürfen vor ihrer
+Pseudonymisierung und Speicherung nach Absatz 2 zur Sicherstellung
+einer fehlerfreien automatisierten Auswertung manuell verarbeitet
+werden. Liegen Hinweise darauf vor, dass die fehlerfreie
+automatisierte Auswertung wegen eines erheblichen Fehlers erschwert
+wird, darf der Personenbezug von Protokolldaten zur Sicherstellung der
+fehlerfreien automatisierten Auswertung wiederhergestellt werden,
+sofern dies im Einzelfall erforderlich ist. Absatz 2 Satz 3 bis 6 gilt
+entsprechend.
 
 (4) Eine über die Absätze 1 und 2 hinausgehende Verwendung
 personenbezogener Daten ist nur zulässig, wenn bestimmte Tatsachen den
@@ -1022,8 +1028,8 @@ Strafprozessordnung entsprechend anzuwenden.
 Daten an die Strafverfolgungsbehörden zur Verfolgung einer mittels
 eines Schadprogramms oder im Rahmen einer sonstigen erheblichen Gefahr
 für die Kommunikationstechnik des Bundes begangenen Straftat nach den
-§§ 202a, 202b, 303a oder 303b des Strafgesetzbuches übermitteln. Es
-kann diese Daten ferner übermitteln
+§§ 202a, 202b, 202c, 202d, 263a, 303a und 303b des Strafgesetzbuches
+übermitteln. Es kann diese Daten ferner übermitteln
 
 1.  an die Polizeien des Bundes und der Länder zur Abwehr einer Gefahr für
     die öffentliche Sicherheit, die unmittelbar von einem Schadprogramm
@@ -1044,7 +1050,11 @@ kann diese Daten ferner übermitteln
     wirkender informationstechnischer Mittel auf die Vertraulichkeit,
     Integrität oder Verfügbarkeit von IT-Systemen in Fällen von
     erheblicher Bedeutung mit Bezug zur Bundesrepublik Deutschland
-    erkennen lassen.
+    erkennen lassen,
+
+
+4.  an die Bundeswehr zur Unterrichtung über Tatsachen, die eine Bedeutung
+    für die Erfüllung der Aufgaben der Verteidigung erkennen lassen.
 
 
 
@@ -1067,24 +1077,24 @@ Satz 1 übermitteln
     den Militärischen Abschirmdienst, wenn tatsächliche Anhaltspunkte für
     Bestrebungen in der Bundesrepublik Deutschland vorliegen, die durch
     Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen
-    gegen die in § 3 Absatz 1 des Bundesverfassungsschutzgesetzes oder § 1
+    gegen die in § 3 Absatz 1 des Bundesverfassungsschutzgesetzes oder § 1
     Absatz 1 des MAD-Gesetzes genannten Schutzgüter gerichtet sind,
 
 
 4.  an den Bundesnachrichtendienst, wenn tatsächliche Anhaltspunkte für
-    den Verdacht bestehen, dass jemand Straftaten nach § 3 Absatz 1 Nummer
-    8 des Artikel 10-Gesetzes plant, begeht oder begangen hat und dies von
-    außen- und sicherheitspolitischer Bedeutung für die Bundesrepublik
-    Deutschland ist.
+    den Verdacht bestehen, dass jemand Straftaten nach § 3 Absatz 1 Satz 1
+    Nummer 8 des Artikel 10-Gesetzes plant, begeht oder begangen hat und
+    dies von außen- und sicherheitspolitischer Bedeutung für die
+    Bundesrepublik Deutschland ist.
 
 
 
-Die Übermittlung nach Satz 2 Nummer 1 und 2 bedarf der vorherigen
-gerichtlichen Zustimmung. Für das Verfahren nach Satz 2 Nummer 1 und 2
+Die Übermittlung nach Satz 1 Nummer 1 und 2 bedarf der vorherigen
+gerichtlichen Zustimmung. Für das Verfahren nach Satz 1 Nummer 1 und 2
 gelten die Vorschriften des Gesetzes über das Verfahren in
 Familiensachen und in den Angelegenheiten der freiwilligen
 Gerichtsbarkeit entsprechend. Zuständig ist das Amtsgericht, in dessen
-Bezirk das Bundesamt seinen Sitz hat. Die Übermittlung nach Satz 2
+Bezirk das Bundesamt seinen Sitz hat. Die Übermittlung nach Satz 1
 Nummer 3 und 4 erfolgt nach Anordnung des Bundesministeriums des
 Innern. Die §§ 9 bis 16 des Artikel 10-Gesetzes gelten entsprechend.
 
@@ -1189,22 +1199,32 @@ entsprechend.
 
 
 #### § 11 Wiederherstellung der Sicherheit oder Funktionsfähigkeit informationstechnischer Systeme in herausgehobenen Fällen
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001201130)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001202131)
 
-(1) Handelt es sich bei einer Beeinträchtigung der Sicherheit oder
-Funktionsfähigkeit eines informationstechnischen Systems einer
-Einrichtung der Bundesverwaltung oder einer besonders wichtigen
-Einrichtung oder einer wichtigen Einrichtung um einen herausgehobenen
-Fall, so kann das Bundesamt auf Ersuchen der betroffenen Einrichtung
-oder des betroffenen Betreibers oder einer anderen für die Einrichtung
-oder den Betreiber zuständigen Behörde die Maßnahmen treffen, die zur
-Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
-betroffenen informationstechnischen Systems erforderlich sind. Soweit
-das Bundesamt erste Maßnahmen zur Schadensbegrenzung und
-Sicherstellung des Notbetriebes vor Ort ergreift, werden hierfür keine
-Gebühren oder Auslagen für die Tätigkeit des Bundesamtes erhoben.
-Hiervon unberührt bleiben etwaige Kosten für die Hinzuziehung
-qualifizierter Dritter.
+(1) Ist die Sicherheit oder Funktionsfähigkeit eines
+informationstechnischen Systems einer Einrichtung der Bundesverwaltung
+oder einer besonders wichtigen Einrichtung oder einer wichtigen
+Einrichtung beeinträchtigt oder liegen tatsächliche Anhaltspunkte für
+eine solche Beeinträchtigung vor, kann das Bundesamt in
+herausgehobenen Fällen auf Ersuchen der betroffenen Einrichtung oder
+des betroffenen Betreibers oder einer anderen für die Einrichtung oder
+den Betreiber zuständigen Behörde die Maßnahmen treffen, die
+erforderlich sind
+
+1.  zur Suche und Identifikation der Beeinträchtigung der Sicherheit oder
+    Funktionsfähigkeit ihrer informationstechnischen Systeme oder
+
+
+2.  zur Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
+    betroffenen informationstechnischen Systems.
+
+
+
+Soweit das Bundesamt erste Maßnahmen zur Schadensbegrenzung und
+Sicherstellung des Notbetriebes vor Ort ergreift, werden für diese
+Tätigkeit des Bundesamts keine Gebühren oder Auslagen erhoben. Hiervon
+unberührt bleiben etwaige Kosten für die Hinzuziehung qualifizierter
+Dritter.
 
 (2) Ein herausgehobener Fall nach Absatz 1 liegt insbesondere dann
 vor, wenn es sich um einen Angriff von besonderer technischer Qualität
@@ -1214,17 +1234,19 @@ besonderem öffentlichem Interesse ist.
 
 (3) Das Bundesamt darf bei Maßnahmen nach Absatz 1 personenbezogene
 oder dem Fernmeldegeheimnis unterliegende Daten verarbeiten, soweit
-dies zur Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
+dies zur Suche und Identifikation von Beeinträchtigungen oder zur
+Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
 betroffenen informationstechnischen Systems erforderlich und
 angemessen ist. Die Daten sind unverzüglich zu löschen, sobald sie für
-die Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
+die Suche und Identifikation von Beeinträchtigungen oder die
+Wiederherstellung der Sicherheit oder Funktionsfähigkeit des
 informationstechnischen Systems nicht mehr benötigt werden. Wenn die
 Daten in Fällen des Absatzes 4 an eine andere Behörde zur Erfüllung
-von deren gesetzlichen Aufgaben weitergegeben worden sind, darf das
+ihrer gesetzlichen Aufgaben weitergegeben worden sind, darf das
 Bundesamt die Daten abweichend von Satz 2 bis zur Beendigung der
-Unterstützung dieser Behörden weiterverarbeiten. Eine Nutzung zu
-anderen Zwecken ist unzulässig. § 8 Absatz 8 ist entsprechend
-anzuwenden.
+Unterstützung dieser Behörde weiterverarbeiten. Eine Nutzung zu
+anderen Zwecken ist unzulässig. § 8 Absatz 8 Satz 2 bis 8 ist
+entsprechend anzuwenden.
 
 (4) Das Bundesamt darf Informationen, von denen es im Rahmen dieser
 Vorschrift Kenntnis erlangt, nur mit Einwilligung des Ersuchenden
@@ -1481,7 +1503,7 @@ Absatz 2 Satz 2 gilt entsprechend.
 
 
 #### § 15 Detektion von Angriffsmethoden und von Sicherheitsrisiken für die Netz- und IT-Sicherheit
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001600000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001601131)
 
 (1) Das Bundesamt kann im Rahmen seiner Aufgaben nach § 3 Absatz 1
 Satz 2 Nummer 1 zur Detektion von bekannten Schwachstellen und anderen
@@ -1543,9 +1565,37 @@ Angriffsmethoden zu erheben und auszuwerten. Das Bundesamt darf dabei
 die zur Auswertung der Funktionsweise der Schadprogramme und
 Angriffsmethoden erforderlichen Daten verarbeiten.
 
+(6) Das Bundesamt kann zur Erfüllung seiner Aufgaben nach § 3 Absatz 1
+Satz 2 Nummer 1 und 2 von einem Anbieter von öffentlich zugänglichen
+Telekommunikationsdiensten oder einem geschäftsmäßigen Anbieter von
+digitalen Diensten Auskunft über sicherheitsrelevante technische
+Informationen verlangen, die Rückschlüsse erlauben auf
+
+1.  Schadaktivitäten gegenüber informationstechnischen Systemen,
+
+
+2.  Schwachstellen oder Verwundbarkeiten informationstechnischer Systeme
+    oder
+
+
+3.  aktuelle Bedrohungen für die Sicherheit informationstechnischer
+    Systeme.
+
+
+
+Der Anbieter hat die ihm vorliegenden Informationen nach Satz 1
+bereitzustellen, sofern und soweit er dazu technisch in der Lage ist
+und es ihm wirtschaftlich zumutbar ist. Er darf personenbezogene Daten
+verarbeiten, soweit dies zur Erfüllung seiner Pflicht nach den Sätzen
+1 und 2 erforderlich ist. Das Bundesamt darf die bereitgestellten
+Daten ausschließlich zur Erfüllung seiner in Satz 1 genannten Aufgaben
+verwenden. Es hat die Daten unverzüglich zu löschen, sobald sie für
+diese Zwecke nicht mehr erforderlich sind, spätestens jedoch nach 24
+Monaten.
+
 
 #### § 16 Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von Telekommunikationsdiensten
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001700000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001701131)
 
 (1) Zur Abwehr erheblicher Gefahren für die in Absatz 3 genannten
 Schutzgüter kann das Bundesamt anordnen, dass ein Anbieter von
@@ -1568,7 +1618,13 @@ wirtschaftlich zumutbar ist. Vor der Anordnung der Maßnahmen nach Satz
 Benehmen zu setzen. Vor der Anordnung der Maßnahme nach Satz 1 Nummer
 2 durch das Bundesamt ist zusätzlich Einvernehmen mit der oder dem
 Bundesbeauftragten für den Datenschutz und die Informationsfreiheit
-herzustellen. Die Daten, auf die mit der Maßnahme nach Satz 1 Nummer 2
+herzustellen. Für Anordnungen nach Satz 1 Nummer 1 kann das Bundesamt
+ergänzend zur eindeutigen Bezeichnung der Störquelle auf eine Liste
+mit Domain-Namen oder IP-Adressen verweisen. Werden nach der Anordnung
+Änderungen bezüglich Domain-Namen oder IP-Adressen der Störquelle, die
+Gegenstand der Anordnung ist, bekannt, kann das Bundesamt die
+betreffenden Domain-Namen oder IP-Adressen der Liste hinzufügen oder
+streichen. Die Daten, auf die mit der Maßnahme nach Satz 1 Nummer 2
 zugegriffen werden soll, sind in der Anordnung zu benennen. § 8 Absatz
 8 Satz 2 bis 8 gilt entsprechend. Widerspruch und Anfechtungsklage
 gegen die Anordnungen nach Satz 1 haben keine aufschiebende Wirkung.
@@ -1585,8 +1641,8 @@ Erstellung und Verteilung des Befehls notwendig sind.
 (3) Schutzgüter gemäß Absatz 1 Satz 1 sind die Verfügbarkeit,
 Integrität oder Vertraulichkeit
 
-1.  der Kommunikationstechnik des Bundes, einer besonders wichtigen
-    Einrichtung oder einer wichtigen Einrichtung,
+1.  der Kommunikationstechnik des Bundes und der Bundeswehr, einer
+    besonders wichtigen Einrichtung oder einer wichtigen Einrichtung,
 
 
 2.  von Informations- oder Kommunikationsdiensten oder
@@ -1612,22 +1668,64 @@ Schadprogramme oder andere Sicherheitsrisiken in
 informationstechnischen Systemen zu erlangen. Die übermittelten Daten
 dürfen durch das Bundesamt so lange gespeichert werden, wie dies für
 die Erfüllung des in Satz 1 genannten Zwecks erforderlich ist,
-längstens jedoch für drei Monate. § 8 Absatz 8 Satz 2 bis 8 gilt
-entsprechend. Das Bundesamt unterrichtet die Bundesbeauftragte oder
-den Bundesbeauftragten für den Datenschutz und die
+längstens jedoch für 24 Monate. § 8 Absatz 6, 7 und 8 Satz 2 bis 8
+gilt entsprechend. Das Bundesamt unterrichtet die Bundesbeauftragte
+oder den Bundesbeauftragten für den Datenschutz und die
 Informationsfreiheit jeweils bis zum 30. Juni des Folgejahres über die
 Gesamtzahl der angeordneten Datenumleitungen.
 
+(6) Das Bundesamt nimmt Informationen zu Domain-Namen, von denen
+Sicherheitsrisiken für die Informationstechnik ausgehen, entgegen,
+wertet diese Informationen aus und stellt geeignete Informationen
+hierzu öffentlich zur Verfügung. Das Bundesamt hat dem Berechtigten an
+einem Domain-Namen, zu der Informationen öffentlich zur Verfügung
+gestellt werden, eine Beschwerdemöglichkeit zu eröffnen und ihm das
+Ergebnis der auf eine Beschwerde folgenden Überprüfung mitzuteilen.
+
+(7) DNS-Diensteanbieter nach § 2 Nummer 8 Buchstabe a, die mindestens
+50 Mitarbeiter beschäftigen oder einen Jahresumsatz und eine
+Jahresbilanzsumme von jeweils über 10 Millionen Euro aufweisen, sind
+ab dem 3. Dezember 2027 verpflichtet, auf Grundlage der vom Bundesamt
+veröffentlichten Informationen nach Absatz 6 ihren Nutzern einen DNS-
+basierten Schutz vor Angriffen in Verbindung mit Domain-Namen, von
+denen Sicherheitsrisiken für die Informationstechnik ausgehen,
+anzubieten. § 28 Absatz 4 gilt entsprechend.
+
+
+#### § 16a Anordnungen des Bundesamtes gegenüber Top Level Domain Name Registries und Domain-Name-Registry-Dienstleistern
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE007500131)
+
+(1) Zur Abwehr erheblicher Gefahren für die in § 16 Absatz 3 genannten
+Schutzgüter kann das Bundesamt gegenüber einem Top Level Domain Name
+Registry oder einem Domain-Name-Registry-Dienstleister anordnen, dass
+er die Nameserver-Einträge eines vom Bundesamt benannten Domain-Namens
+ändert oder neue Einträge hinzufügt, soweit er dazu technisch in der
+Lage ist und es ihm wirtschaftlich zumutbar ist. Widerspruch und
+Anfechtungsklage gegen die Anordnung nach Satz 1 haben keine
+aufschiebende Wirkung.
+
+(2) Ordnet das Bundesamt eine Maßnahme nach Absatz 1 Satz 1 an, so
+kann es gegenüber einem Top Level Domain Name Registry und Domain-
+Name-Registry-Dienstleistern auch anordnen, die an eine bestimmte
+Second-Level- oder eine auf einer Ebene darunter liegende Domain
+gerichteten Nameserveranfragen an einen vom Bundesamt benannten
+Nameserver umzuleiten. § 16 Absatz 5 gilt entsprechend.
+
+(3) Maßnahmen nach Absatz 1 Satz 1 müssen beendet werden, wenn
+feststeht, dass von dem Dienst, auf den die vom Bundesamt benannten
+Domain-Namen verweisen, keine Gefahr nach Absatz 1 Satz 1 mehr
+ausgeht.
+
 
 #### § 17 Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von digitalen Diensten
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001800000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE001801131)
 
-Das Bundesamt kann in Einzelfällen zur Abwehr erheblicher Gefahren für
-informationstechnische Systeme einer Vielzahl von Nutzern, die von
+(1) Das Bundesamt kann in Einzelfällen zur Abwehr erheblicher Gefahren
+für informationstechnische Systeme einer Vielzahl von Nutzern, die von
 digitalen Diensten von Anbietern von digitalen Diensten nach § 2
 Absatz 2 Nummer 1 des Telekommunikation-Digitale-Dienste-Datenschutz-
 Gesetzes ausgehen, die durch ungenügende technische und
-organisatorische Vorkehrungen nach § 19 Absatz 4 des
+organisatorische Vorkehrungen nach § 19 Absatz 4 des
 Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes unzureichend
 gesichert sind und dadurch keinen hinreichenden Schutz bieten vor
 
@@ -1647,6 +1745,14 @@ technischen und organisatorischen Maßnahmen ergreift, um den
 ordnungsgemäßen Zustand seiner digitalen Dienste herzustellen. Die
 Zuständigkeit der Aufsichtsbehörden der Länder bleibt im Übrigen
 unberührt.
+
+(2) Zur Abwehr erheblicher Gefahren für die in § 16 Absatz 3 genannten
+Schutzgüter kann das Bundesamt gegenüber einem Anbieter nach § 2
+Nummer 4, 5, 25, 26 oder 35 anordnen, den Datenverkehr an einen vom
+Bundesamt benannten Domain-Namen oder eine vom Bundesamt benannte
+Anschlusskennung umzuleiten oder zu unterbinden, soweit der Anbieter
+dazu technisch in der Lage ist und es ihm wirtschaftlich zumutbar ist.
+§ 16 Absatz 5 gilt entsprechend.
 
 
 #### § 18 Anordnungen von Maßnahmen des Bundesamtes gegenüber Herstellern von IKT-Produkten
@@ -2262,7 +2368,7 @@ entsprechend.
 
 
 #### § 31 Besondere Anforderungen an die Risikomanagementmaßnahmen von Betreibern kritischer Anlagen
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE003200000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE003201131)
 
 (1) Für Betreiber kritischer Anlagen gelten für die
 informationstechnischen Systeme, Komponenten und Prozesse, die für die
@@ -2281,12 +2387,49 @@ Funktionsfähigkeit der von ihnen betriebenen kritischen Anlagen
 maßgeblich sind, Systeme zur Angriffserkennung einzusetzen. Die
 eingesetzten Systeme zur Angriffserkennung müssen geeignete Parameter
 und Merkmale aus dem laufenden Betrieb kontinuierlich und automatisch
-erfassen und auswerten. Sie sollten dazu in der Lage sein, fortwährend
+erfassen und auswerten. Sie sollten dazu in der Lage sein, vom
+Bundesamt bereitgestellte Angriffsindikatoren und Informationen über
+Schwachstellen empfangen und verarbeiten zu können, fortwährend
 Bedrohungen zu identifizieren und zu vermeiden sowie für eingetretene
-Störungen geeignete Beseitigungsmaßnahmen vorzusehen. Dabei soll der
+Störungen geeignete Beseitigungsmaßnahmen vorzusehen.
+
+(3) Betreiber kritischer Anlagen sind verpflichtet, innerhalb von
+zwölf Monaten, nachdem sie erstmals oder erneut als Betreiber
+kritischer Anlagen gelten, jedoch nicht früher als zwölf Monate nach
+der Veröffentlichung der Anforderungen gemäß Absatz 6, Folgendes an
+das Bundesamt automatisiert zu übermitteln:
+
+1.  kontinuierlich Verfügbarkeitsindikatoren der informationstechnischen
+    Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der
+    von ihnen betriebenen kritischen Anlagen maßgeblich sind, und
+
+
+2.  Indikatoren zu tatsächlichen und potentiellen Angriffen sowie
+    Informationen zu Schwachstellen, die in Systemen zur Angriffserkennung
+    nach Absatz 2 zu erheblichen Bedrohungen, Störungen oder
+    Beeinträchtigungen der Sicherheit in der Informationstechnik anfallen.
+
+
+
+Das Bundesamt kann gegenüber dem Betreiber der kritischen Anlage auf
+eine Anbindung und Übermittlung der in Satz 1 genannten Informationen
+verzichten.
+
+(4) Betreiber kritischer Anlagen dürfen personenbezogene Daten
+verarbeiten, soweit dies zur Erfüllung der Pflichten nach Absatz 3
+Satz 1 erforderlich ist. Das Bundesamt darf die ausgeleiteten Daten
+zur Erfüllung seiner Aufgaben nach § 3 Absatz 1 Satz 2 Nummer 1, 2,
+22, 24 und 25 verarbeiten.
+
+(5) Bei der Erfüllung der Pflichten nach den Absätzen 2 und 3 soll der
 Stand der Technik eingehalten werden. Der hierfür erforderliche
 Aufwand soll nicht außer Verhältnis zu den Folgen eines Ausfalls oder
 einer Beeinträchtigung der betroffenen kritischen Anlage stehen.
+
+(6) Das Bundesamt legt die Anforderungen an die Anbindung und
+Ausleitung gemäß den Absätzen 2, 3 und 5 nach Anhörung der betroffenen
+Betreiber und der betroffenen Wirtschaftsverbände fest und
+veröffentlicht sie auf seiner Internetseite.
 
 
 #### § 32 Meldepflichten
@@ -2610,26 +2753,26 @@ der Einrichtung erbrachten Dienste beurteilen zu können.
 
 
 #### § 39 Nachweispflichten für Betreiber kritischer Anlagen
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE004001130)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE004002131)
 
 (1) Betreiber kritischer Anlagen haben die Umsetzung der Maßnahmen in
 Bezug auf kritische Anlagen nach § 30 Absatz 1 Satz 1 in Verbindung
-mit § 31 Absatz 1 und 2 Satz 1 zu einem vom Bundesamt im Benehmen mit
-dem Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
-festgelegten Zeitpunkt, frühestens drei Jahre nachdem sie erstmals
-oder spätestens drei Jahre nachdem sie erneut als ein Betreiber einer
-kritischen Anlage gelten, und anschließend alle drei Jahre dem
-Bundesamt durch Sicherheitsaudits, Prüfungen oder Zertifizierungen
-nachzuweisen. Die Betreiber übermitteln dem Bundesamt die Ergebnisse
-der durchgeführten Audits, Prüfungen oder Zertifizierungen
-einschließlich Angaben über die dabei aufgedeckten Sicherheitsmängel.
-Das Bundesamt kann die Vorlage der Dokumentation, die der Überprüfung
-zugrunde gelegt wurde, verlangen. Es kann bei Sicherheitsmängeln die
-Vorlage eines geeigneten Mängelbeseitigungsplanes und im Einvernehmen
-mit der zuständigen Aufsichtsbehörde des Bundes oder im Benehmen mit
-der sonst zuständigen Aufsichtsbehörde die Beseitigung der
-Sicherheitsmängel verlangen. Das Bundesamt kann die Vorlage eines
-geeigneten Nachweises über die erfolgte Mängelbeseitigung verlangen.
+mit § 31 Absatz 1 zu einem vom Bundesamt im Benehmen mit dem Bundesamt
+für Bevölkerungsschutz und Katastrophenhilfe festgelegten Zeitpunkt,
+frühestens drei Jahre nachdem sie erstmals oder spätestens drei Jahre
+nachdem sie erneut als ein Betreiber einer kritischen Anlage gelten,
+und anschließend alle drei Jahre dem Bundesamt durch
+Sicherheitsaudits, Prüfungen oder Zertifizierungen nachzuweisen. Die
+Betreiber übermitteln dem Bundesamt die Ergebnisse der durchgeführten
+Audits, Prüfungen oder Zertifizierungen einschließlich Angaben über
+die dabei aufgedeckten Sicherheitsmängel. Das Bundesamt kann die
+Vorlage der Dokumentation, die der Überprüfung zugrunde gelegt wurde,
+verlangen. Es kann bei Sicherheitsmängeln die Vorlage eines geeigneten
+Mängelbeseitigungsplanes und im Einvernehmen mit der zuständigen
+Aufsichtsbehörde des Bundes oder im Benehmen mit der sonst zuständigen
+Aufsichtsbehörde die Beseitigung der Sicherheitsmängel verlangen. Das
+Bundesamt kann die Vorlage eines geeigneten Nachweises über die
+erfolgte Mängelbeseitigung verlangen.
 
 (2) Das Bundesamt kann zur Ausgestaltung des Verfahrens der Prüfungen
 und Erbringung der Nachweise nach Absatz 1 folgende Anforderungen
@@ -3229,17 +3372,18 @@ Namens die nicht personenbezogenen Domain-Namen-Registrierungsdaten
 
 
 ### § 50 Verpflichtung zur Zugangsgewährung
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE005100000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE005101131)
 
-(1) Top Level Domain Name Registries und Domain-Name-Registry-
-Dienstleister haben einem berechtigten Zugangsnachfrager auf
-begründeten Antrag unter Darlegung eines berechtigten Interesses und
-soweit dies für die Erfüllung seiner Aufgaben erforderlich ist
-unverzüglich und in jedem Fall innerhalb von 72 Stunden nach Eingang
-des Antrags Zugang zu den Domain-Namen-Registrierungsdaten zu
-gewähren. Liegen die angefragten Informationen nicht vor, so ist dies
-innerhalb von 24 Stunden nach Eingang des Antrags auf Zugang
-mitzuteilen.
+(1) Ein Top Level Domain Name Registry oder Domain-Name-Registry-
+Dienstleister hat einem berechtigten Zugangsnachfrager nach § 2 Nummer
+2 auf Antrag unter Angabe der Bestimmung, die ihm die Erhebung
+erlaubt, soweit dies für die Erfüllung seiner Aufgaben erforderlich
+ist, unverzüglich und in jedem Fall 72 Stunden nach Eingang des
+Antrags Zugang zu den Domain-Namen-Registrierungsdaten zu gewähren.
+Liegen die angefragten Informationen nicht vor, so ist dies dem
+berechtigten Zugangsnachfrager innerhalb von 24 Stunden nach Eingang
+des Antrags mitzuteilen. Die Verantwortung für die Zulässigkeit des
+Antrags tragen die ersuchenden Zugangsnachfrager.
 
 (2) Die Top Level Domain Name Registries und Domain-Name-Registry-
 Dienstleister haben die Vorgaben und Verfahren im Hinblick auf die
@@ -3777,11 +3921,11 @@ betrifft nur den Sektor im Sinne des § 2 Nummer 24, für den das
 jeweilige Bundesministerium in § 41 Absatz 1 genannt wird.
 
 
-### § 57 Einschränkung von Grundrechten
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE005800000)
+### § 57 Einschränkung eines Grundrechts
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE005801131)
 
-Das Fernmeldegeheimnis (Artikel 10 des Grundgesetzes) wird durch die
-§§ 7, 8, 9, 11, 12, 15 und 16 eingeschränkt.
+Das Fernmeldegeheimnis (Artikel 10 Absatz 1 des Grundgesetzes) wird
+durch die §§ 7, 8, 9, 11, 12, 15, 16, 16a, 17 und 31 eingeschränkt.
 
 
 ### § 58 Berichtspflichten des Bundesamtes
@@ -3855,7 +3999,7 @@ der Vorschriften in Teil 3
 
 
 ### § 60 Zentrale Zuständigkeit in der Europäischen Union für bestimmte Einrichtungsarten
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE006100000)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE006101131)
 
 (1) Abweichend von § 59 ist das Bundesamt für DNS-Diensteanbieter, Top
 Level Domain Name Registries, Domain-Name-Registry-Dienstleister,
@@ -3886,7 +4030,7 @@ Union hat.
 Einrichtungsart keine Niederlassung in der Europäischen Union, bietet
 aber Dienste innerhalb der Europäischen Union an, so ist sie
 verpflichtet, einen Vertreter zu benennen. Der Vertreter muss in einem
-Mitgliedstaat der Europäischen Union niedergelassen sein, in der die
+Mitgliedstaat der Europäischen Union niedergelassen sein, in dem die
 Einrichtung die Dienste anbietet. Ist der Vertreter in der
 Bundesrepublik Deutschland niedergelassen, ist das Bundesamt für die
 Einrichtung zuständig. Hat eine Einrichtung der in Absatz 1 Satz 1
@@ -3905,7 +4049,7 @@ Absatz 1 Satz 1 genannten Einrichtungsart erhalten, so ist das
 Bundesamt befugt, innerhalb der Grenzen dieses Ersuchens geeignete
 Aufsichts- und Durchsetzungsmaßnahmen in Bezug auf die betreffende
 Einrichtung zu ergreifen, die in der Bundesrepublik Deutschland
-Dienste anbietet oder eine informationstechnisches System, eine
+Dienste anbietet oder ein informationstechnisches System, eine
 informationstechnische Komponente oder einen informationstechnischen
 Prozess betreibt. Satz 1 gilt entsprechend bei Amtshilfeersuchen eines
 anderen Mitgliedstaats der Europäischen Union, der für eine
@@ -4360,7 +4504,7 @@ Mitgliedstaat Einwände nach Artikel 43 Absatz 5 der Verordnung (EU)
 
 
 ### Anlage 1 Sektoren besonders wichtiger und wichtiger Einrichtungen
-[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE006701131)
+[Direktlink](https://www.gesetze-im-internet.de/bsig_2025/BJNR12D0B0025.html#BJNR12D0B0025BJNE006702131)
 
 (Fundstelle: BGBl. 2025 I Nr. 301, S. 43 - 46)
 
@@ -4401,28 +4545,28 @@ Mitgliedstaat Einwände nach Artikel 43 Absatz 5 der Verordnung (EU)
 
     *
     *
-    *   Stromlieferanten nach § 3 Nummer 31c EnWG
+    *   Stromlieferanten nach § 3 Nummer 94 EnWG
 
 
 *    *   1.1.2
 
     *
     *
-    *   Betreiber von Elektrizitätsverteilernetzen nach § 3 Nummer 3 EnWG
+    *   Betreiber von Elektrizitätsverteilernetzen nach § 3 Nummer 9 EnWG
 
 
 *    *   1.1.3
 
     *
     *
-    *   Betreiber von Übertragungsnetzen nach § 3 Nummer 10 EnWG
+    *   Betreiber von Übertragungsnetzen nach § 3 Nummer 16 EnWG
 
 
 *    *   1.1.4
 
     *
     *
-    *   Betreiber von Erzeugungsanlagen nach § 3 Nummer 18d EnWG
+    *   Betreiber von Erzeugungsanlagen nach § 3 Nummer 43 EnWG
 
 
 *    *   1.1.5
@@ -4437,21 +4581,21 @@ Mitgliedstaat Einwände nach Artikel 43 Absatz 5 der Verordnung (EU)
 
     *
     *
-    *   Aggregatoren nach § 3 Nummer 1a EnWG
+    *   Digitale Energiedienste nach § 3 Nummer 26 EnWG
 
 
 *    *   1.1.7
 
     *
     *
-    *   Betreiber von Energiespeicheranlagen nach § 3 Nummer 15d EnWG
+    *   Betreiber von Energiespeicheranlagen nach § 3 Nummer 36 EnWG
 
 
 *    *   1.1.8
 
     *
     *
-    *   Anbieter von Ausgleichsleistungen nach § 3 Nummer 1b EnWG
+    *   Anbieter von Ausgleichsleistungen nach § 3 Nummer 3 EnWG
 
 
 *    *   1.1.9

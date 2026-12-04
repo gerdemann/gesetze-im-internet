@@ -16,7 +16,7 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2021, 4530
 
-Neufassung durch
+Neugefasst durch
 :   Bek. v. 21.5.2026 I Nr. 160
 
 [^f818426_01_BJNR453010021]:     Dieses Gesetz dient der Durchführung der Verordnung (EU) 2019/6 des

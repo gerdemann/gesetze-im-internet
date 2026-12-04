@@ -16,7 +16,10 @@ Fundstelle
 :   BGBl I: 2005, 1970 (3621)
 
 Zuletzt geändert durch
-:   Art. 3 G v. 20.11.2026 I Nr. 355
+:   Art. 1 G v. 30.11.2026 I Nr. 362
+
+Änderung durch
+:   Art. 5 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 Stand: Das G ist gem. Art. 5 Abs. 1 G v. 7.7.2005 I 1970 am 13.7.2005 in Kraft getreten
 Dieses Gesetz dient der Umsetzung der Richtlinie 2003/54/EG des
@@ -1590,7 +1593,7 @@ Ermittlungsverfahren in Kenntnis setzen.
 
 
 ### § 5c IT-Sicherheit im Anlagen- und im Netzbetrieb, Festlegungskompetenz
-[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE034401129)
+[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE034402129)
 
 (1) Die folgenden Betreiber haben für die genannten Systeme einen
 angemessenen Schutz gegen Bedrohungen zu gewährleisten:
@@ -1769,6 +1772,59 @@ des Energiewirtschaftsgesetzes in der am 5. Dezember 2025 geltenden
 Fassung erlassene Allgemeinverfügung ist mit dem Inkrafttreten einer
 Rechtsverordnung nach § 56 Absatz 6 des BSI-Gesetzes für
 Energieversorgungsnetze und Energieanlagen aufzuheben.
+
+(7) Der Betreiber nach Absatz 1 Satz 1 Nummer 1 bis 3 ist
+verpflichtet, spätestens zwölf Monate, nachdem er erstmals oder erneut
+als Betreiber kritischer Anlagen gilt, jedoch nicht früher als zwölf
+Monate nach der Veröffentlichung der Anforderungen nach Absatz 10 Satz
+1, Folgendes an das Bundesamt für Sicherheit in der
+Informationstechnik automatisiert zu übermitteln:
+
+1.  kontinuierlich Verfügbarkeitsindikatoren in Bezug auf kritische
+    Komponenten oder kritische Funktionen gemäß der Festlegung nach Absatz
+    6 oder der Rechtsverordnung nach § 56 Absatz 6 des BSI-Gesetzes und
+
+
+2.  Indikatoren zu potenziellen und tatsächlichen Angriffen sowie
+    Informationen zu Schwachstellen, die in Systemen zur Angriffserkennung
+    nach Absatz 4 Nummer 11 zu erheblichen Bedrohungen, Störungen oder
+    Beeinträchtigungen der Sicherheit in der Informationstechnik anfallen.
+
+
+
+Der Umfang der zu übermittelnden Daten soll dabei in einem
+angemessenen Verhältnis zum Nutzen für die Erkennung und Abwehr von
+Gefahren für die Betreiber kritischer Anlagen nach der BSI-
+Kritisverordnung vom 22. April 2016 (BGBl. I S. 958), die zuletzt
+durch Artikel 9 des Gesetzes vom 11. März 2026 (BGBl. 2026 I Nr. 66)
+geändert worden ist, stehen.
+
+(8) Der Betreiber nach Absatz 1 Satz 1 Nummer 1 bis 3 darf
+personenbezogene Daten verarbeiten, soweit dies zur Erfüllung der
+Pflichten nach Absatz 7 Satz 1 erforderlich ist. Das Bundesamt für
+Sicherheit in der Informationstechnik darf die übermittelten Daten zur
+Erfüllung seiner Aufgaben nach § 3 Absatz 1 Satz 2 Nummer 1, 2, 22, 24
+und 25 des BSI-Gesetzes verarbeiten.
+
+(9) Die Übermittlung an das Bundesamt für Sicherheit in der
+Informationstechnik nach Absatz 7 muss unidirektional und
+rückwirkungsfrei erfolgen. Dabei soll der Stand der Technik
+eingehalten werden. Der hierfür erforderliche Aufwand soll nicht außer
+Verhältnis zu den Folgen eines Ausfalls oder einer Beeinträchtigung
+der betroffenen kritischen Anlage stehen.
+
+(10) Die Anforderungen an die Übermittlung und die hierfür
+erforderliche technische Anbindung werden von der Bundesnetzagentur im
+Einvernehmen mit dem Bundesamt für Sicherheit in der
+Informationstechnik durch Festlegung nach § 29 Absatz 1 bestimmt. Die
+Bundesnetzagentur beteiligt die Betreiber nach Absatz 1 Satz 1 Nummer
+1 bis 3 und deren Branchenverbände entsprechend ihrer Betroffenheit.
+Im Rahmen der Festlegung können bestimmte Betreibergruppen von der
+Verpflichtung nach Absatz 7 ausgenommen werden. Die Festlegung kann
+als Teil des IT-Sicherheitskatalog nach Absatz 2 erfolgen.
+
+(11) Durch die Absätze 7 und 8 wird das Fernmeldegeheimnis (Artikel 10
+Absatz 1 des Grundgesetzes) eingeschränkt.
 
 
 ### § 5d Dokumentations-, Melde-, Registrierungspflicht
@@ -10545,6 +10601,83 @@ abweichend von § 20 Absatz 1 Satz 1 berechtigt, auf dieser Grundlage
 ihre Netzentgelte zu demselben Datum anzupassen.
 
 
+#### § 24d Zuschuss zur anteiligen Finanzierung der Übertragungsnetzkosten der Jahre 2027 bis 2029; Zahlungsmodalitäten; Festlegungskompetenz
+[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE036100129)
+
+(1) Die Übertragungsnetzbetreiber mit Regelzonenverantwortung haben in
+den Kalenderjahren 2027 bis einschließlich 2029 einen Anspruch gegen
+die Bundesrepublik Deutschland auf Zahlung eines jährlichen Zuschusses
+in Höhe von 5,525 Milliarden Euro pro Jahr zur anteiligen Deckung
+ihrer Netzkosten. Der Zuschuss wird in den Kalenderjahren 2027 bis
+einschließlich 2029 in jeweils zehn gleichen Raten gezahlt.
+
+(2) Die Zahlung an einen Übertragungsnetzbetreiber mit
+Regelzonenverantwortung erfolgt im jeweiligen Kalenderjahr auf dessen
+Anforderung zum 15. eines Kalendermonats, beginnend mit dem 15.
+Februar und endend mit dem 15. November, in Höhe seines Anteils nach
+Absatz 3 an dem Gesamtbetrag von 5,525 Milliarden Euro. § 20 Absatz 1
+Satz 1 bleibt unberührt.
+
+(3) Die Aufteilung der Raten auf die Übertragungsnetzbetreiber mit
+Regelzonenverantwortung erfolgt entsprechend dem jeweiligen Anteil
+ihrer Erlösobergrenze im jeweiligen Kalenderjahr an der Summe der
+Erlösobergrenzen aller Übertragungsnetzbetreiber mit
+Regelzonenverantwortung in diesem Kalenderjahr. Bei der Aufteilung ist
+in zeitlicher Hinsicht jeweils auf die Erlösobergrenzen abzustellen,
+die der Veröffentlichung der Übertragungsnetzentgelte für das
+jeweilige Kalenderjahr nach § 20 Absatz 1 Satz 1 zugrunde liegen. Die
+Zahlungsanforderung durch einen Übertragungsnetzbetreiber mit
+Regelzonenverantwortung nach Absatz 2 und die Zahlung der Raten an den
+Übertragungsnetzbetreiber mit Regelzonenverantwortung erfolgen
+entsprechend diesem Verhältnis.
+
+(4) Nähere Bestimmungen zu den Zahlungen der Bundesrepublik
+Deutschland nach den Absätzen 1 bis 3 sind in einem öffentlich-
+rechtlichen Vertrag zwischen den Übertragungsnetzbetreibern mit
+Regelzonenverantwortung und der Bundesrepublik Deutschland zu regeln.
+Die Bundesrepublik Deutschland wird bei dem Vertrag durch das
+Bundesministerium für Wirtschaft und Energie vertreten. Der Vertrag
+bedarf des Einvernehmens mit dem Bundesministerium der Finanzen. Er
+kann insbesondere nähere Bestimmungen zu der Aufteilung der Mittel
+zwischen den Übertragungsnetzbetreibern mit Regelzonenverantwortung
+enthalten.
+
+(5) Die Übertragungsnetzbetreiber mit Regelzonenverantwortung haben
+den Zuschuss nach Absatz 1 Satz 1 bei der Ermittlung der
+bundeseinheitlichen Übertragungsnetzentgelte, die auf der Grundlage
+des § 24 und der Stromnetzentgeltverordnung vom 25. Juli 2005 (BGBl. I
+S. 2225), die zuletzt durch Artikel 3 des Gesetzes vom 22. Dezember
+2023 (BGBl. 2023 I Nr. 405) geändert worden ist, oder auf der
+Grundlage von Festlegungen der Bundesnetzagentur nach § 29 Absatz 1 in
+Verbindung mit den §§ 21 und 21a erfolgt, für das jeweilige
+Kalenderjahr rechnerisch von dem Gesamtbetrag der in die Ermittlung
+der bundeseinheitlichen Übertragungsnetzentgelte einfließenden
+Erlösobergrenzen abzuziehen und zur Minderung der von
+Letztverbrauchern und Betreibern von Elektrizitätsverteilernetzen zu
+entrichtenden Übertragungsnetzentgelte entsprechend einzusetzen. Die
+Bundesnetzagentur ist berechtigt, durch Festlegung nach § 29 Absatz 1
+nähere Vorgaben zur Berücksichtigung des Zuschusses bei der Ermittlung
+der bundeseinheitlichen Übertragungsnetzentgelte zu machen.
+
+(6) Ist eine Zahlung der monatlichen Raten nach Absatz 2 nicht
+entsprechend Absatz 3 erfolgt oder war eine solche Zahlung aus
+rechtlichen Gründen nicht möglich, so sind die
+Übertragungsnetzbetreiber mit Regelzonenverantwortung abweichend von §
+20 Absatz 1 Satz 1 berechtigt, ihre Netzentgelte im jeweiligen
+Kalenderjahr einmalig unterjährig zum ersten Tag eines Monats
+anzupassen. Die Entscheidung zur Anpassung der
+Übertragungsnetzentgelte ist von allen Übertragungsnetzbetreibern mit
+Regelzonenverantwortung gemeinsam zu treffen. Die beabsichtigte
+Anpassung ist sechs Wochen vor ihrem Wirksamwerden der
+Bundesnetzagentur mitzuteilen und auf der gemeinsamen Internetseite zu
+veröffentlichen. Sofern die Übertragungsnetzbetreiber mit
+Regelzonenverantwortung das Recht nach Satz 1 zur einmaligen
+unterjährigen Anpassung ihrer Netzentgelte nutzen, sind auch die
+Betreiber von Elektrizitätsverteilernetzen abweichend von § 20 Absatz
+1 Satz 1 berechtigt, auf dieser Grundlage ihre Netzentgelte zu
+demselben Datum anzupassen.
+
+
 #### § 25 Ausnahmen vom Zugang zu den Gasversorgungsnetzen im Zusammenhang mit unbedingten Zahlungsverpflichtungen; Verordnungsermächtigung
 [Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE003104123)
 
@@ -15611,7 +15744,7 @@ beschränkt werden.
 
 
 ### § 43k Zurverfügungstellung von Geodaten
-[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE024300118)
+[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE024301129)
 
 Soweit für die Planfeststellung, die Plangenehmigung oder das
 Anzeigeverfahren Geodaten, die bei einer Behörde oder einem Dritten
@@ -15621,13 +15754,12 @@ Beauftragten oder den zuständigen Planfeststellungsbehörden der Länder
 für die Zwecke der Planfeststellung, der Plangenehmigung oder des
 Anzeigeverfahrens zur Verfügung zu stellen. Der Betreiber von
 Einheiten Kritischer Infrastrukturen im Sinne von § 2 Absatz 5 der
-Verordnung zur Bestimmung Kritischer Infrastrukturen nach dem BSI-
-Gesetz kann die Herausgabe von Geodaten verweigern, wenn diese Daten
-besonders schutzbedürftig sind. Der Betreiber kann in diesem Fall die
-Geodaten über ein geeignetes Verfahren zur Verfügung stellen, wenn ihm
-die Datenhoheit über seine Geodaten garantiert wird. Die §§ 8 und 9
-des Umweltinformationsgesetzes und entsprechende Regelungen des
-Landesrechts bleiben unberührt.
+BSI-Kritisverordnung kann die Herausgabe von Geodaten verweigern, wenn
+diese Daten besonders schutzbedürftig sind. Der Betreiber kann in
+diesem Fall die Geodaten über ein geeignetes Verfahren zur Verfügung
+stellen, wenn ihm die Datenhoheit über seine Geodaten garantiert wird.
+Die §§ 8 und 9 des Umweltinformationsgesetzes und entsprechende
+Regelungen des Landesrechts bleiben unberührt.
 
 
 ### § 43l Regelungen zum Auf- und Ausbau von Wasserstoffnetzen
@@ -20460,7 +20592,7 @@ beträgt die Mindesthöhe des Zwangsgeldes 250 Euro.
 
 
 #### § 95 Bußgeldvorschriften
-[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE010622123)
+[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE010623129)
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
@@ -20510,20 +20642,26 @@ beträgt die Mindesthöhe des Zwangsgeldes 250 Euro.
     gewährleistet,
 
 
-3c. entgegen § 5d Absatz 1 Satz 1 die Einhaltung der Anforderungen des IT-
+3c. entgegen § 5c Absatz 7 Satz 1 einen dort genannten Indikator oder eine
+    dort genannte Information nicht, nicht richtig, nicht vollständig,
+    nicht in der vorgeschriebenen Weise oder nicht rechtzeitig
+    übermittelt,
+
+
+3d. entgegen § 5d Absatz 1 Satz 1 die Einhaltung der Anforderungen des IT-
     Sicherheitskatalogs nicht, nicht richtig oder nicht vollständig
     dokumentiert,
 
 
-3d. entgegen § 5d Absatz 1 Satz 2 eine Dokumentation nicht, nicht richtig,
+3r. entgegen § 5d Absatz 1 Satz 2 eine Dokumentation nicht, nicht richtig,
     nicht vollständig oder nicht rechtzeitig übermittelt,
 
 
-3e. entgegen § 5d Absatz 3 Satz 1 eine Meldung nicht, nicht richtig, nicht
+3f. entgegen § 5d Absatz 3 Satz 1 eine Meldung nicht, nicht richtig, nicht
     vollständig oder nicht rechtzeitig macht,
 
 
-3f. entgegen § 5f Absatz 5 Satz 1 das Betreten eines Geschäfts- oder
+3g. entgegen § 5f Absatz 5 Satz 1 das Betreten eines Geschäfts- oder
     Betriebsraums oder einen dort genannten Zugang nicht gestattet, eine
     Aufzeichnung, ein Schriftstück oder eine Unterlage nicht, nicht
     richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder eine
@@ -20531,20 +20669,20 @@ beträgt die Mindesthöhe des Zwangsgeldes 250 Euro.
     rechtzeitig erteilt,
 
 
-3g. entgegen § 13b Absatz 1 Satz 2 oder Absatz 5 Satz 1 eine dort genannte
+3h. entgegen § 13b Absatz 1 Satz 2 oder Absatz 5 Satz 1 eine dort genannte
     Anlage stilllegt,
 
 
-3h. entgegen § 13e Absatz 4 Satz 1 Nummer 1 Erzeugungsleistung oder
+3i. entgegen § 13e Absatz 4 Satz 1 Nummer 1 Erzeugungsleistung oder
     Erzeugungsarbeit veräußert,
 
 
-3i. entgegen § 13e Absatz 4 Satz 1 Nummer 2 oder § 13g Absatz 1 Satz 1
+3j. entgegen § 13e Absatz 4 Satz 1 Nummer 2 oder § 13g Absatz 1 Satz 1
     oder 3 eine dort genannte Anlage nicht oder nicht rechtzeitig
     stilllegt,
 
 
-3j. entgegen § 13g Absatz 4 Satz 1 Strom erzeugt,
+3k. entgegen § 13g Absatz 4 Satz 1 Strom erzeugt,
 
 
 4.  entgegen § 30 Abs. 1 Satz 1 eine Marktstellung missbraucht,
@@ -20691,7 +20829,7 @@ Maß hinaus einschränkt.
 
 (2) Die Ordnungswidrigkeit kann geahndet werden:
 
-1.  in den Fällen des Absatzes 1 Nummer 3b bis 3e
+1.  in den Fällen des Absatzes 1 Nummer 3b, 3d bis 3f
 
     a)  bei besonders wichtigen Einrichtungen nach § 28 Absatz 1 Satz 1 des
         BSI-Gesetzes mit einer Geldbuße bis zu zehn Millionen Euro und
@@ -20704,12 +20842,12 @@ Maß hinaus einschränkt.
 
 
 
-2.  in den Fällen des Absatzes 1 Nummer 3g bis 3j mit einer Geldbuße bis
+2.  in den Fällen des Absatzes 1 Nummer 3h bis 3k mit einer Geldbuße bis
     zu fünf Millionen Euro,
 
 
-3.  in den Fällen des Absatzes 1 Nummer 1a, 1d, 3 Buchstabe b, Nummer 4
-    und 5 Buchstabe b, des Absätze 1b und 1c Nummer 2 und 6 mit einer
+3.  in den Fällen des Absatzes 1 Nummer 1a, 1d, 3 Buchstabe b, Nummer 3c,
+    4 und 5 Buchstabe b, des Absätze 1b und 1c Nummer 2 und 6 mit einer
     Geldbuße bis zu einer Million Euro,
 
 
@@ -22218,7 +22356,7 @@ deren Bekanntgabe überwiegt.
 
 
 ### § 118 Übergangsregelungen
-[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE013052129)
+[Direktlink](https://www.gesetze-im-internet.de/enwg_2005/BJNR197010005.html#BJNR197010005BJNE013053129)
 
 (1) Das Bundesministerium für Wirtschaft und Energie legt spätestens
 zum 1. Juli 2027 einen Bericht zur Evaluierung der Grundversorgung
@@ -22286,6 +22424,26 @@ verpflichtet, die von ihnen belieferten Letztverbraucher mit der
 Rechnung auf den Zuschuss nach § 24c sowie auf die Veröffentlichung
 des Betreibers von Elektrizitätsverteilernetzen nach Satz 2
 hinzuweisen.
+
+(5b) Betreiber von Übertragungsnetzen mit Regelzonenverantwortung sind
+für die Kalenderjahre 2027 bis einschließlich 2029 jeweils
+verpflichtet, auf ihrer Internetseite neben dem unter Berücksichtigung
+des Zuschusses nach § 24d für das jeweilige Kalenderjahr kalkulierten
+bundeseinheitlichen Übertragungsnetzentgelt auch das ohne
+Berücksichtigung dieses Zuschusses kalkulierte bundeseinheitliche
+Übertragungsnetzentgelt zu veröffentlichen. Betreiber von
+Elektrizitätsverteilernetzen sind für die Kalenderjahre 2027 bis
+einschließlich 2029 jeweils verpflichtet, auf ihrer Internetseite für
+typisierte Abnahmefälle neben dem Netzentgelt, das sich für das
+jeweilige Kalenderjahr unter Berücksichtigung des reduzierten
+Übertragungsnetzentgelts nach Satz 1 ergibt, auch ein fiktives
+Netzentgelt zu veröffentlichen, wie es sich ohne Berücksichtigung des
+reduzierten Übertragungsnetzentgelts nach Satz 1 ergäbe.
+Stromlieferanten sind für die Kalenderjahre 2027 bis einschließlich
+2029 jeweils verpflichtet, die von ihnen belieferten Letztverbraucher
+mit der Rechnung für das jeweilige Kalenderjahr auf den Zuschuss nach
+§ 24d sowie auf die Veröffentlichung des Betreibers von
+Elektrizitätsverteilernetzen nach Satz 2 hinzuweisen.
 
 (6) Nach dem 31. Dezember 2008 neu errichtete Anlagen zur Speicherung
 elektrischer Energie, die ab 4. August 2011, innerhalb von 18 Jahren

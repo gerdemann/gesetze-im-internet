@@ -16,7 +16,7 @@ Fundstelle
 :   RGBl: 1892, 477
 
 Zuletzt geändert durch
-:   Art. 21 G v. 23.10.2024 I Nr. 323
+:   Art. 5 G v. 30.11.2026 I Nr. 361
 
 
 ## Abschnitt 1 - Errichtung der Gesellschaft
