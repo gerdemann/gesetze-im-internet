@@ -1762,13 +1762,13 @@ mit § 1 Absatz 3, genannten Zwecke erforderlich ist,
         Energiewertes, ihrer Beschaffenheit oder ihrer Zusammensetzung,
 
 
-    8a. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an
-        Tierhalter oder deren Verwendung von einer tierärztlichen
-        Verschreibung abhängig zu machen sowie die Voraussetzungen und das
-        Verfahren für die Verschreibung zu regeln,
 
 
 
+8a. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an
+    Tierhalter oder deren Verwendung von einer tierärztlichen
+    Verschreibung abhängig zu machen sowie die Voraussetzungen und das
+    Verfahren für die Verschreibung zu regeln,
 
 
 9.  für bestimmte Einzelfuttermittel oder Mischfuttermittel eine Wartezeit

@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2015, 1776
 
 Zuletzt geändert durch
-:   Art. 9 Abs. 5 G v. 30.9.2025 I Nr. 233
+:   Art. 1 V v. 2.12.2026 I Nr. 366
 
 Stand: Ersetzt V 2129-43-1 v. 6.7.2005 I 2020 (ElektroGKostV)
 

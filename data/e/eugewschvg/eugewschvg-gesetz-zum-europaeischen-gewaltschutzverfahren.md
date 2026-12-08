@@ -15,11 +15,8 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2014, 1964
 
-Geändert durch
-:   Art. 5 G v. 10.8.2021 I 3424
-
-Änderung durch
-:   Art. 6 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+Zuletzt geändert durch
+:   Art. 6 G v. 2.7.2026 I Nr. 198
 
 
 ## Abschnitt 1 - Allgemeine Verfahrensvorschrift
