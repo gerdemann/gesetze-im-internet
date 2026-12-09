@@ -175,7 +175,7 @@ elektronisch bereithalten, sind diese zu verwenden.
 
 
 ### § 5 Sammelantrag
-[Direktlink](https://www.gesetze-im-internet.de/gapinvekosg/BJNR352300021.html#BJNR352300021BJNE000601000)
+[Direktlink](https://www.gesetze-im-internet.de/gapinvekosg/BJNR352300021.html#BJNR352300021BJNE000602129)
 
 (1) Die Beantragung der Direktzahlungen erfolgt in einem einzigen
 Antrag je Betriebsinhaber (Sammelantrag).
@@ -187,12 +187,11 @@ Form gestellt werden.
 und zur Kontrolle der Konditionalität erforderlichen Angaben
 enthalten.
 
-(4) Der Betriebsinhaber kann den Sammelantrag jederzeit zurücknehmen.
-Hat die zuständige Behörde den Betriebsinhaber bereits auf einen
-Verstoß hingewiesen, ihn von ihrer Absicht unterrichtet, eine
-Kontrolle vor Ort durchzuführen, oder wird bei einer Kontrolle vor Ort
-ein Verstoß festgestellt, so können die von dem Verstoß betroffenen
-Teile des Sammelantrags nicht zurückgenommen werden.
+(4) Der Sammelantrag kann jederzeit insgesamt zurückgenommen werden.
+Der Sammelantrag kann nach Maßgabe des Artikels 7 der
+Durchführungsverordnung (EU) 2022/1173 bis zum Ablauf des 30.
+September des Antragsjahres geändert oder teilweise zurückgenommen
+werden.
 
 
 ### § 6 Fristen

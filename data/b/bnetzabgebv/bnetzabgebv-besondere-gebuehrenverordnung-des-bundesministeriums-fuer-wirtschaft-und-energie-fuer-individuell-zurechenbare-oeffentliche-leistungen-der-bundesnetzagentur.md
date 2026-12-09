@@ -17,10 +17,7 @@ Fundstelle
 :   BGBl I: 2021, 3715
 
 Zuletzt geändert durch
-:   Art. 2 V v. 17.2.2025 I Nr. 42
-
-Änderung durch
-:   Art. 2 G v. 21.7.2026 I Nr. 210a textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 2 G v. 21.7.2026 I Nr. 210a
 
 
 ## Eingangsformel

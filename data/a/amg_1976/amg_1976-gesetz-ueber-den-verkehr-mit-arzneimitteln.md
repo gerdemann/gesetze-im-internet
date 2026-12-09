@@ -9981,7 +9981,7 @@ werden. In diesen Fällen gilt Absatz 2 Satz 2 auf Länderebene.
 
 
 ### § 79 Ausnahmeermächtigungen für Krisenzeiten
-[Direktlink](https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html#BJNR024480976BJNE010916311)
+[Direktlink](https://www.gesetze-im-internet.de/amg_1976/BJNR024480976.html#BJNR024480976BJNE010917130)
 
 (1) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem
 Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung
@@ -10026,12 +10026,7 @@ beauftragte Stellen beschaffen, lagern und in Verkehr bringen. § 3 der
 Medizinischer Bedarf Versorgungssicherstellungsverordnung vom 25. Mai
 2020 (BAnz AT 26.05.2020 V1), die zuletzt durch Artikel 8b des
 Gesetzes vom 16. September 2022 (BGBl. I S. 1454) geändert worden ist,
-findet entsprechende Anwendung. Soweit gemäß § 3 Absatz 4 Satz 1 und 2
-der Medizinischer Bedarf Versorgungssicherstellungsverordnung in
-Verbindung mit Satz 2 die Haftung ausgeschlossen oder eingeschränkt
-wird, gilt dies nicht für die Haftung nach dem Produkthaftungsgesetz.
-§ 15 Absatz 1 des Produkthaftungsgesetzes ist insoweit nicht
-anzuwenden.
+findet entsprechende Anwendung.
 
 (5) Im Falle eines Versorgungsmangels der Bevölkerung mit
 Arzneimitteln, die zur Vorbeugung oder Behandlung lebensbedrohlicher

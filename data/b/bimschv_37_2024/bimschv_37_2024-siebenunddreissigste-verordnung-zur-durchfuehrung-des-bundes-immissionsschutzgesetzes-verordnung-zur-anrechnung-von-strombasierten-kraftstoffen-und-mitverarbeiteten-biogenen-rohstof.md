@@ -18,11 +18,8 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2024, Nr. 131
 
-Geändert durch
-:   Art. 3 G v. 22.12.2025 I Nr. 348
-
-Änderung durch
-:   Art. 2 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+Zuletzt geändert durch
+:   Art. 2 G v. 1.6.2026 I Nr. 163
 
 Stand: Ersetzt V 2129-8-37 v. 15.5.2017 I 1195 (BImSchV 37)
 [^F829792_01_BJNR0830A0024]:     Diese Verordnung dient der Umsetzung der Delegierten Verordnung (EU)
@@ -1543,14 +1540,13 @@ an den Nachweispflichtigen liefert, in dem Nachweis zu bestätigen.
 [Direktlink](https://www.gesetze-im-internet.de/bimschv_37_2024/BJNR0830A0024.html#BJNR0830A0024BJNE002101130)
 
 (1) Um die Herkunft erneuerbarer Kraftstoffe nicht biogenen Ursprungs
-und anderen Kraft- und Brennstoffen lückenlos über die gesamte
-Herstellungs- und Lieferkette nachzuweisen, sind Schnittstellen und
-Lieferanten verpflichtet, die zum Nachweis der Einhaltung der
-Mindestanforderungen an die Treibhausgaseinsparungen nach § 10 Absatz
-1 erforderlichen Angaben in Massenbilanzsystemen wahrheitsgemäß zu
-machen. Die Angaben müssen sich auf die gesamte Herstellungs- und
-Lieferkette beziehen. Die Massenbilanzsysteme müssen die Anforderungen
-nach Absatz 2 erfüllen.
+lückenlos über die gesamte Herstellungs- und Lieferkette nachzuweisen,
+sind Schnittstellen und Lieferanten verpflichtet, die zum Nachweis der
+Einhaltung der Mindestanforderungen an die Treibhausgaseinsparungen
+nach § 10 Absatz 1 erforderlichen Angaben in Massenbilanzsystemen
+wahrheitsgemäß zu machen. Die Angaben müssen sich auf die gesamte
+Herstellungs- und Lieferkette beziehen. Die Massenbilanzsysteme müssen
+die Anforderungen nach Absatz 2 erfüllen.
 
 (2) Schnittstellen und Lieferanten sind verpflichtet, ein
 Massenbilanzsystem zu verwenden, das
@@ -2633,7 +2629,8 @@ Absatz 1 zu speichern und zu verwenden:
     Absatz 1 oder einen Antrag auf Registrierung nach § 35a Absatz 2
     gestellt haben, das Datum der Anerkennung oder Registrierung sowie die
     Namen, Mailadressen und Telefonnummern der verantwortlichen Personen
-    dieser Zertifizierungsstellen,
+    dieser Zertifizierungsstellen
+    ,
 
 
 3.  Daten nach § 26 zu den Zertifikaten der Schnittstellen,

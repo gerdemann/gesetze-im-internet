@@ -15,8 +15,8 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl. I: 2026, Nr. 318
 
-Änderung durch
-:   Art. 1 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+Geändert durch
+:   Art. 1 G v. 30.11.2026 I Nr. 364
 
 Stand: Ersetzt G 13-7-2 v. 19.10.1994 I 2978, 2979 (BGSG 1994)
 

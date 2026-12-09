@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 1954, 354
 
 Zuletzt geändert durch
-:   Art. 5 G v. 14.6.2021 I 1766
+:   Art. 2 G v. 3.12.2026 I Nr. 368
 
 
 ## Eingangsformel
@@ -38,7 +38,7 @@ bestimmt den Sitz des Luftfahrt-Bundesamts.
 
 
 ## § 2
-[Direktlink](https://www.gesetze-im-internet.de/lfbag/BJNR003540954.html#BJNR003540954BJNE000310360)
+[Direktlink](https://www.gesetze-im-internet.de/lfbag/BJNR003540954.html#BJNR003540954BJNE000311119)
 
 (1) Das Luftfahrt-Bundesamt hat insbesondere folgende Aufgaben:
 
@@ -155,7 +155,12 @@ bestimmt den Sitz des Luftfahrt-Bundesamts.
     unbemannte Luftfahrzeugsysteme und Drittlandbetreiber unbemannter
     Luftfahrzeugsysteme (ABl. L 152 vom 11.6.2019, S. 1), die durch die
     Delegierte Verordnung (EU) 2020/1058 (ABl. L 232 vom 20.7.2020, S. 1)
-    geändert worden ist.
+    geändert worden ist,
+
+
+21. zuständige Behörde gemäß Artikel 11 Absatz 1 der Verordnung (EU)
+    2023/2405 in Bezug auf Luftfahrzeugbetreiber und Leitungsorgane von
+    Flughäfen der Union.
 
 
 

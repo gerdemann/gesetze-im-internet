@@ -2861,7 +2861,7 @@ gemäß § 287 der Zivilprozessordnung möglich ist.
 
 
 ### § 37 Haftung nach anderen Rechtsvorschriften
-[Direktlink](https://www.gesetze-im-internet.de/gentg/BJNR110800990.html#BJNR110800990BJNE005404116)
+[Direktlink](https://www.gesetze-im-internet.de/gentg/BJNR110800990.html#BJNR110800990BJNE005405130)
 
 (1) Wird infolge der Anwendung eines Arzneimittels, das im
 Geltungsbereich des Arzneimittelgesetzes an den Verbraucher abgegeben
@@ -2870,13 +2870,13 @@ Rechtsverordnung von der Zulassung befreit worden ist, jemand getötet
 oder an Körper oder Gesundheit verletzt, so sind die §§ 32 bis 36
 nicht anzuwenden.
 
-(2) Das gleich gilt, wenn Produkte, die gentechnisch veränderte
+(2) Das Gleiche gilt, wenn Produkte, die gentechnisch veränderte
 Organismen enthalten oder aus solchen bestehen, auf Grund einer
-Genehmigung nach § 16 Abs. 2 oder einer Zulassung oder Genehmigung
-nach sonstigen Rechtsvorschriften im Sinne des § 14 Abs. 2 in den
+Genehmigung nach § 16 Absatz 2 oder einer Zulassung oder Genehmigung
+nach sonstigen Rechtsvorschriften im Sinne des § 14 Absatz 2 in den
 Verkehr gebracht werden. In diesem Fall findet für die Haftung
 desjenigen Herstellers, dem die Zulassung oder Genehmigung für das
-Inverkehrbringen erteilt worden ist, § 1 Abs. 2 Nr. 5 des
+Inverkehrbringen erteilt worden ist, § 9 Absatz 1 Nummer 3 des
 Produkthaftungsgesetzes keine Anwendung, wenn der Produktfehler auf
 gentechnischen Arbeiten beruht.
 

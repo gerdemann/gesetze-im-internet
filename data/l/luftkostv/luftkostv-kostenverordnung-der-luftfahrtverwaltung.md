@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 1984, 346
 
 Zuletzt geändert durch
-:   Art. 29 V v. 11.12.2024 I Nr. 411
+:   Art. 3 G v. 3.12.2026 I Nr. 368
 
 
 ## Eingangsformel
@@ -207,7 +207,7 @@ Der Bundesminister für Verkehr
 Gebührenverzeichnis
 
 ## Anlage (zu § 2 Absatz 1)
-[Direktlink](https://www.gesetze-im-internet.de/luftkostv/BJNR003460984.html#BJNR003460984BJNE001339119)
+[Direktlink](https://www.gesetze-im-internet.de/luftkostv/BJNR003460984.html#BJNR003460984BJNE001340119)
 
 (Fundstelle: BGBl. I 2010, 1225 - 1242;
 bzgl. der einzelnen Änderungen vgl. Fußnote)
@@ -4952,6 +4952,42 @@ entsprechenden Fassungen der Übersetzung von
             Nachweisverfahren (Anhang Vc und Vd der Verordnung (EU) Nr. 1321/2014)
 
         *   100 bis 10 000 EUR
+
+
+    *        *   37.
+
+        *   Bearbeitung eines Antrags auf vorübergehende Ausnahme von der
+            Betankungspflicht (Artikel 5 Absatz 3 bis 11 der Verordnung (EU)
+            2023/2405)
+
+        *   1 250 EUR
+
+
+    *        *   38.
+
+        *   Prüfung und Nachverfolgung der Informationen und der Maßnahmen der
+            Leitungsorgane der Flughäfen der Europäischen Union zur Bereitstellung
+            von nachhaltigen Flugkraftstoffen nach Artikel 6 Absatz 2 und 3 der
+            Verordnung (EU) 2023/2405
+
+        *   1 215 EUR
+
+
+    *        *   39.
+
+        *   Prüfung der nach Artikel 8 Absatz 1 und 2 der Verordnung (EU)
+            2023/2405 jährlich vorzulegenden Berichte der Luftfahrzeugbetreiber
+            über die Vertankung von Flugkraftstoffen und über den Kauf
+            nachhaltiger Flugkraftstoffe
+
+        *   530 EUR
+
+
+    *        *   40.
+
+        *   Festsetzung der Abgabe nach § 29d Absatz 1 des Luftverkehrsgesetzes
+
+        *   2 100 EUR
 
 
 
