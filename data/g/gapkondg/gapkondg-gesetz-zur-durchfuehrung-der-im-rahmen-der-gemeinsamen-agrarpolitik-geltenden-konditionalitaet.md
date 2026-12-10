@@ -16,7 +16,7 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2021, 2996; 2022, 2262
 
-Zuletzt eändert durch
+Zuletzt geändert durch
 :   Art. 2 G v. 3.12.2026 I Nr. 369
 
 Stand: Gem. § 24 Abs. 2 dieses G iVm Nr. 1 Bek. v. 5.12.2022 I 2262 ist dieses G im Übrigen am 22.11.2022 in Kraft getreten

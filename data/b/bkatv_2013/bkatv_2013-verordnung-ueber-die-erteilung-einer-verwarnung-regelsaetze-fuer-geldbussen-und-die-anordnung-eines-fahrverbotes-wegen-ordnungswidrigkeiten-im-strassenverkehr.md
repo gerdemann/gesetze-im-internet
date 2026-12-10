@@ -7723,6 +7723,21 @@ Abschnitt I
     *   70 €
 
 
+
+
+*    *   Lfd. Nr.
+
+    *   Tatbestand
+
+    *   ElektrokleinstfahrzeugeVerordnung
+        (eKFV)
+
+    *   Regelsatz
+        in Euro (€),
+        Fahrverbot
+        in Monaten
+
+
 *    *
     *   **e) Elektrokleinstfahrzeuge-Verordnung (eKFV)**
 
@@ -8417,6 +8432,20 @@ Abschnitt II
     *   10 €
 
 
+
+
+*    *   Lfd. Nr.
+
+    *   Tatbestand
+
+    *   StVZO
+
+    *   Regelsatz
+        in Euro (€),
+        Fahrverbot
+        in Monaten
+
+
 *    *
     *   Verkehrseinrichtungen zum Schutz der Infrastruktur ****
 
@@ -8441,6 +8470,20 @@ Abschnitt II
     *   500 €
         Fahrverbot
         **2 Monate**
+
+
+
+
+*    *   Lfd. Nr.
+
+    *   Tatbestand
+
+    *   FeV
+
+    *   Regelsatz
+        in Euro (€),
+        Fahrverbot
+        in Monaten
 
 
 *    *
@@ -8475,6 +8518,20 @@ Abschnitt II
         § 75 Nummer 9
 
     *   70 €
+
+
+
+
+*    *   Lfd. Nr.
+
+    *   Tatbestand
+
+    *   FZV
+
+    *   Regelsatz
+        in Euro (€),
+        Fahrverbot
+        in Monaten
 
 
 *    *
@@ -8519,6 +8576,20 @@ Abschnitt II
         § 77 Nummer 6
 
     *   70 €
+
+
+
+
+*    *   Lfd. Nr.
+
+    *   Tatbestand
+
+    *   StVZO
+
+    *   Regelsatz
+        in Euro (€),
+        Fahrverbot
+        in Monaten
 
 
 *    *

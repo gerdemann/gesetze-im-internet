@@ -16,7 +16,7 @@ Fundstelle
 :   RGBl: 1897, 219
 
 Zuletzt geändert durch
-:   Art. 3 G v. 3011.2026 I Nr. 361
+:   Art. 3 G v. 30.11.2026 I Nr. 361
 
 Mittelbare änderung durch
 :   Art. 59 Nr. 1 G v. 4.2.2026 I Nr. 33 ist berücksichtigt

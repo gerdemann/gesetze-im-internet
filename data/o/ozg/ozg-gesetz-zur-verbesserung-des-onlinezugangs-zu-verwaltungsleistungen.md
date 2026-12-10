@@ -16,13 +16,7 @@ Fundstelle
 :   BGBl I: 2017, 3122, 3138
 
 Zuletzt geändert durch
-:   Art. 1 G v. 19.7.2024 I Nr. 245
-
-Änderung durch
-:   Art. 21 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-
-Änderung durch
-:   Art. 3 G v. 6.10.2026 I Nr. 289 ist berücksichtigt
+:   Art. 3 G v. 6.10.2026 I Nr. 289
 
 
 ## § 1 Anwendungsbereich

@@ -16,6 +16,9 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2021, 3523; 2022, 2262
 
+Geändert durch
+:   Art. 1 G v. 3.12.2026 I Nr. 369
+
 Stand: Gem. § 18 Abs. 2 iVm Nr. 3 Bek. v. 5.12.2022 I 2262 ist dieses G mit Ausnahme der §§ 1 u. 17 am 22.11.2022 in Kraft getreten
 
 ## Kapitel 1 - Anwendungsbereich, Kommunikation
