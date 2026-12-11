@@ -3259,7 +3259,7 @@ der effektiven Bewertungsrelationen, die aus § 17b Absatz 4 des
 Krankenhausfinanzierungsgesetzes in Verbindung mit § 6a, aus § 17b
 Absatz 4b des Krankenhausfinanzierungsgesetzes in Verbindung mit § 6b,
 aus § 6c, aus § 115f des Fünften Buches Sozialgesetzbuch oder aus
-§ 17b Absatz 2a des Krankenhausfinanzierungsgesetzesentsteht, ist im
+§ 17b Absatz 2a des Krankenhausfinanzierungsgesetzes entsteht, ist im
 Erlösvolumen entsprechend verändernd zu berücksichtigen, so dass
 hieraus keine Veränderung des zu vereinbarenden Landesbasisfallwerts
 entsteht. Als Ausgangsgrundlage für die Vereinbarung des
