@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl I: 2010, 1460
 
 Zuletzt geändert durch
-:   Art. 3 V v. 30.1.2026 I Nr. 31
+:   Art. 12 G v. 8.12.2026 I Nr. 372
 
 
 ## Eingangsformel
@@ -843,7 +843,7 @@ bei dem Sperrlistenbetreiber nach.
 
 
 ### § 17 Erhalt der Geheimnummer und der Entsperrnummer
-[Direktlink](https://www.gesetze-im-internet.de/pauswv/BJNR146000010.html#BJNR146000010BJNE001904130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswv/BJNR146000010.html#BJNR146000010BJNE001905129)
 
 (1) Die antragstellende Person erhält von der Personalausweisbehörde
 die Geheimnummer und die Entsperrnummer des Personalausweises in einem
@@ -871,7 +871,7 @@ Entsperrnummer erhalten können.
 
 (4) Die Absätze 1 bis 3 sind nicht anzuwenden, wenn die Person, für
 die der Personalausweis ausgestellt werden soll, bis zum Ablauf der
-Gültigkeitsdauer des auszustellenden Personalausweises ihr 16.
+Gültigkeitsdauer des auszustellenden Personalausweises ihr 13.
 Lebensjahr nicht vollenden wird.
 
 
@@ -1022,7 +1022,7 @@ Personalausweis in den dafür vorgesehenen Datenfeldern.
 
 
 ### § 20 Neusetzung und Änderung der Geheimnummer für den elektronischen Identitätsnachweis mit dem Personalausweis
-[Direktlink](https://www.gesetze-im-internet.de/pauswv/BJNR146000010.html#BJNR146000010BJNE002204130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswv/BJNR146000010.html#BJNR146000010BJNE002205129)
 
 (1) Kennt der Ausweisinhaber die ursprüngliche Geheimnummer nicht,
 kann die Personalausweisbehörde die Neusetzung der Geheimnummer durch
@@ -1052,13 +1052,13 @@ auch die Möglichkeit eröffnen, eine neue Geheimnummer über ein
 sicheres elektronisches Verfahren festzulegen, wenn sich der
 Ausweisinhaber zuvor mit einem elektronischen Identifizierungsmittel,
 das auf dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2
-Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert oder
-zertifiziert worden ist, elektronisch identifiziert hat. Der
-Ausweishersteller ist berechtigt, die zur Durchführung des Verfahrens
-benötigten Daten zu verarbeiten, soweit dies zum Zweck der Neusetzung
-und Änderung der Geheimnummer erforderlich ist. Die Maßnahmen in den
-Sätzen 1 und 2 sowie 5, 7 bis 8 können vollständig durch automatische
-Einrichtungen vorgenommen werden.
+Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist,
+elektronisch identifiziert hat. Der Ausweishersteller ist berechtigt,
+die zur Durchführung des Verfahrens benötigten Daten zu verarbeiten,
+soweit dies zum Zweck der Neusetzung und Änderung der Geheimnummer
+erforderlich ist. Die Maßnahmen in den Sätzen 1 und 2 sowie 5, 7 bis 8
+können vollständig durch automatische Einrichtungen vorgenommen
+werden.
 
 (3) Die antragstellende Person kann bei der Nutzung des elektronischen
 Formulars des Ausweisherstellers eine gültige E-Mail-Adresse

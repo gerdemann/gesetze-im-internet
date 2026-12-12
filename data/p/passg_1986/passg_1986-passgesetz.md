@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 30.10.2023 I Nr. 291
 
 Zuletzt geändert durch
-:   Art. 12 Abs. 13 G v. 22.10.2026 I Nr. 318
+:   Art. 9 G v. 8.12.2026 I Nr. 372
 
 
 ## Erster Abschnitt - Passvorschriften
@@ -717,12 +717,13 @@ aufschiebende Wirkung.
 
 
 ### § 15 Pflichten des Inhabers
-[Direktlink](https://www.gesetze-im-internet.de/passg_1986/BJNR105370986.html#BJNR105370986BJNE001807130)
+[Direktlink](https://www.gesetze-im-internet.de/passg_1986/BJNR105370986.html#BJNR105370986BJNE001808129)
 
 Der Inhaber eines Passes ist verpflichtet, der Passbehörde
 unverzüglich
 
-1.  den Pass vorzulegen, wenn eine Eintragung unzutreffend ist;
+1.  den Pass vorzulegen, wenn eine Eintragung mit Ausnahme des Wohnortes
+    unzutreffend ist;
 
 
 2.  auf Verlangen den alten Pass beim Empfang eines neuen Passes
@@ -1150,7 +1151,7 @@ Daten speichern. Absatz 4 gilt entsprechend.
 
 
 ### § 22 Verarbeitung und Nutzung der Daten im Passregister
-[Direktlink](https://www.gesetze-im-internet.de/passg_1986/BJNR105370986.html#BJNR105370986BJNE002508130)
+[Direktlink](https://www.gesetze-im-internet.de/passg_1986/BJNR105370986.html#BJNR105370986BJNE002510129)
 
 (1) Die Passbehörden dürfen personenbezogene Daten nur nach Maßgabe
 dieses Gesetzes, anderer Gesetze oder Rechtsverordnungen erheben,
@@ -1160,7 +1161,7 @@ verarbeiten oder nutzen.
 Verfahren Daten des Passregisters übermitteln oder Daten aus
 Passregistern, die in Zuständigkeit anderer Passbehörden geführt
 werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten
-erforderlich ist. Dies gilt nicht für biometrische Daten.
+erforderlich ist.
 
 (2) Die Passbehörden dürfen anderen Behörden auf deren Ersuchen Daten
 aus dem Passregister übermitteln. Voraussetzung ist, dass

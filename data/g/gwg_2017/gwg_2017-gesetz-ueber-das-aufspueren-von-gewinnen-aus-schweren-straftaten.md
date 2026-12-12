@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2017, 1822
 
 Zuletzt geändert durch
-:   Art. 12 Abs. 4 G v. 29.6.2026 I Nr. 197
+:   Art. 6 G v. 8.12.2026 I Nr. 372
 
 Änderung durch
 :   Art. 41 Nr. 1 G v. 2.12.2024 I Nr. 387 mWv 6.12.2024 ist nicht ausführbar, da § 50c nicht vorhanden ist
@@ -1255,7 +1255,7 @@ Kündigungsfrist berechtigt ist.
 
 
 ### § 8 Aufzeichnungs- und Aufbewahrungspflicht
-[Direktlink](https://www.gesetze-im-internet.de/gwg_2017/BJNR182210017.html#BJNR182210017BJNE000905128)
+[Direktlink](https://www.gesetze-im-internet.de/gwg_2017/BJNR182210017.html#BJNR182210017BJNE000906128)
 
 (1) Vom Verpflichteten aufzuzeichnen und aufzubewahren sind
 
@@ -1344,7 +1344,13 @@ deren Validierung aufzuzeichnen. Bei Einholung von Angaben und
 Informationen durch Einsichtnahme in elektronisch geführte Register
 oder Verzeichnisse gemäß § 12 Absatz 2 gilt die Anfertigung eines
 Ausdrucks als Aufzeichnung der darin enthaltenen Angaben oder
-Informationen.
+Informationen. Bei der Überprüfung der Identität anhand einer
+Europäischen Brieftasche für die Digitale Identität nach Artikel 3
+Nummer 42 der Verordnung (EU) Nr. 910/2014 sind abweichend von Satz 1
+die elektronischen Daten über die Durchführung des Verfahrens zur
+Authentifizierung und Validierung von Personenidentifizierungsdaten
+gemäß Artikel 5b Absatz 9 Satz 1 der Verordnung (EU) Nr. 910/2014
+aufzuzeichnen; Satz 2 gilt für diese Aufzeichnung entsprechend.
 
 (3) Die Aufzeichnungen können auch digital auf einem Datenträger
 gespeichert werden. Die Verpflichteten müssen sicherstellen, dass die
@@ -1890,7 +1896,7 @@ zurückgreift.
 
 
 ### § 12 Überprüfung von Angaben zum Zweck der Identifizierung, Verordnungsermächtigung
-[Direktlink](https://www.gesetze-im-internet.de/gwg_2017/BJNR182210017.html#BJNR182210017BJNE001307128)
+[Direktlink](https://www.gesetze-im-internet.de/gwg_2017/BJNR182210017.html#BJNR182210017BJNE001308128)
 
 (1) Die Überprüfung der nach § 11 Absatz 4 erhobenen Angaben zum
 Vertragspartner und gegebenenfalls für diesen auftretende Personen hat
@@ -1918,7 +1924,11 @@ bei natürlichen Personen zu erfolgen anhand
 
 4.  eines nach Artikel 8 Absatz 2 Buchstabe c in Verbindung mit Artikel 9
     der Verordnung (EU) Nr. 910/2014 notifizierten elektronischen
-    Identifizierungssystems oder
+    Identifizierungssystems,
+
+
+4a. einer Europäischen Brieftasche für die Digitale Identität im Sinne des
+    Artikels 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
 
 
 5.  von Dokumenten nach § 1 Absatz 1 der Zahlungskonto-
@@ -1936,29 +1946,7 @@ bei natürlichen Personen zu erfolgen anhand
 Im Fall der Identitätsüberprüfung anhand einer qualifizierten
 elektronischen Signatur gemäß Satz 1 Nummer 3 hat der Verpflichtete
 eine Validierung der qualifizierten elektronischen Signatur nach
-Artikel 32 Absatz 1 der Verordnung (EU) Nr. 910/2014 vorzunehmen. Er
-hat in diesem Falle auch sicherzustellen, dass eine Transaktion
-unmittelbar von einem Zahlungskonto im Sinne des § 1 Absatz 17 des
-Zahlungsdiensteaufsichtsgesetzes erfolgt, das auf den Namen des
-Vertragspartners lautet, bei einem Verpflichteten nach § 2 Absatz 1
-Satz 1 Nummer 1 oder Nummer 3 oder bei einem Kreditinstitut, das
-ansässig ist in einem
-
-1.  anderen Mitgliedstaat der Europäischen Union,
-
-
-2.  Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder
-
-
-3.  Drittstaat, in dem das Kreditinstitut Sorgfalts- und
-    Aufbewahrungspflichten unterliegt, die den in der Richtlinie (EU)
-    2015/849 festgelegten Sorgfalts- und Aufbewahrungspflichten
-    entsprechen und deren Einhaltung in einer mit Kapitel IV Abschnitt 2
-    der Richtlinie (EU) 2015/849 im Einklang stehenden Weise beaufsichtigt
-    wird.
-
-
-
+Artikel 32 Absatz 1 der Verordnung (EU) Nr. 910/2014 vorzunehmen.
 
 (2) Die Überprüfung der nach § 11 Absatz 4 erhobenen Angaben zum
 Vertragspartner und gegebenenfalls für diesen auftretende Personen hat

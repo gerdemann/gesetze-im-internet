@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl I: 2021, 1982 (2022 I 1045)
 
 Zuletzt geändert durch
-:   Art. 4 G v. 30.11.2026 I Nr. 364
+:   Art. 7 G v. 8.12.2026 I Nr. 372
 
 [^F816794_01_BJNR198210021]:     Dieses Gesetz dient der Umsetzung der Richtlinie 2002/58/EG des
     Europäischen Parlaments und des Rates vom 12. Juli 2002 über die
@@ -312,7 +312,7 @@ der Technik anzupassen.
 
 
 #### § 7 Verlangen eines amtlichen Ausweises
-[Direktlink](https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html#BJNR198210021BJNE000800000)
+[Direktlink](https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html#BJNR198210021BJNE000801131)
 
 (1) Anbieter und mitwirkende Personen nach § 3 Absatz 2 Satz 1 Nummer
 1 und 2 können im Zusammenhang mit dem Begründen und dem Ändern eines
@@ -323,9 +323,33 @@ erforderlich ist. Die Pflicht nach § 172 des
 Telekommunikationsgesetzes bleibt unberührt.
 
 (2) Um dem Verlangen nach Vorlage eines amtlichen Ausweises zu
-entsprechen, kann der Endnutzer den elektronischen Identitätsnachweis
-gemäß § 18 des Personalausweisgesetzes, gemäß § 12 des eID-Karte-
-Gesetzes oder gemäß § 78 Absatz 5 des Aufenthaltsgesetzes nutzen.
+entsprechen, kann der Endnutzer verwenden:
+
+1.  einen elektronischen Identitätsnachweis gemäß § 18 des
+    Personalausweisgesetzes, gemäß § 12 des eID-Karte-Gesetzes oder gemäß
+    § 78 Absatz 5 des Aufenthaltsgesetzes,
+
+
+2.  eine Europäische Brieftasche für die Digitale Identität nach Artikel 3
+    Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
+
+
+3.  ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6
+    der Verordnung (EU) Nr. 910/2014
+
+    a)  auf dem Vertrauensniveau „substantiell“ im Sinne des Artikels 8 Absatz
+        2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist
+        oder
+
+
+    b)  auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2
+        Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist.
+
+
+
+
+
+
 
 (3) Von dem Ausweis darf eine Kopie erstellt werden. Die Kopie ist
 unverzüglich nach Feststellung der für den Vertragsabschluss

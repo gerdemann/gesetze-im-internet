@@ -1,0 +1,44 @@
+---
+Title: Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen
+  nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt
+jurabk: LBA-ErmÜbertrV
+layout: default
+origslug: BJNR1760A0026
+slug: lba-ermuebertrv
+
+---
+
+# Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt (LBA-ErmÜbertrV)
+
+Ausfertigungsdatum
+:   2026-12-10
+
+Fundstelle
+:   BGBl. I: 2026, Nr. 374
+
+
+## Eingangsformel
+[Direktlink](https://www.gesetze-im-internet.de/lba-erm_bertrv/BJNR1760A0026.html#BJNR1760A0026BJNE000100000)
+
+Das Bundesministerium für Verkehr verordnet aufgrund des § 32 Absatz 4
+Nummer 9 und 10, Absatz 4a Satz 1 und Absatz 4d des
+Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 10. Mai
+2007 (BGBl. I S. 698), das zuletzt durch Artikel 1 des Gesetzes vom 3.
+Dezember 2026 (BGBl. 2026 I Nr. 368) geändert worden ist:
+
+
+## § 1 Ermächtigungsübertragung gemäß § 32 Absatz 4d des Luftverkehrsgesetzes
+[Direktlink](https://www.gesetze-im-internet.de/lba-erm_bertrv/BJNR1760A0026.html#BJNR1760A0026BJNE000200000)
+
+Das Luftfahrt-Bundesamt wird ermächtigt, Verordnungen nach Maßgabe des
+§ 32 Absatz 4 Nummer 9 und 10 sowie Absatz 4a Satz 1 des
+Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 10. Mai
+2007 (BGBl. I S. 698), das zuletzt durch Artikel 1 des Gesetzes vom 3.
+Dezember 2026 (BGBl. 2026 I Nr. 368) geändert worden ist, zu erlassen.
+
+
+## § 2 Inkrafttreten
+[Direktlink](https://www.gesetze-im-internet.de/lba-erm_bertrv/BJNR1760A0026.html#BJNR1760A0026BJNE000300000)
+
+Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+

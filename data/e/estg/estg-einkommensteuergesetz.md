@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 8.10.2009 I 3366, 3862;
 
 Zuletzt geändert durch
-:   Art. 1 G v. 15.10.2026 I Nr. 307
+:   Art. 3 G v. 8.12.2026 I Nr. 371
 
 
 ## I. - Steuerpflicht

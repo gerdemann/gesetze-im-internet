@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2001, 1310, 1322
 
 Zuletzt geändert durch
-:   Art. 7 G v. 26.5.2026 I Nr. 156
+:   Art. 6 G v. 8.12.2026 I Nr. 371
 
 
 ## § 1 Begriffsbestimmungen zum Altersvorsorgevertrag

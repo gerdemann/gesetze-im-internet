@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2016, 1730
 
 Zuletzt geändert durch
-:   Art. 28 G v. 4.2.2026 I Nr. 33
+:   Art. 4 G v. 8.12.2026 I Nr. 371
 
 Stand: Ersetzt G 610-6-15 v. 15.12.2003 I 2676, 2724 (InvStG)
 

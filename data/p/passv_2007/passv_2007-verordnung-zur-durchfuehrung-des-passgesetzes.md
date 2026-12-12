@@ -15,7 +15,7 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2007, 2386
 
-Stand: Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339
+Stand: Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 
 ## Abschnitt 1 - Allgemeine Vorschriften
 [Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNG000600130)
@@ -450,7 +450,7 @@ Verfügung.
 
 
 ### § 13 Muster des Reisepasses; Änderung von Daten
-[Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNE000203130)
+[Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNE000204129)
 
 (1) Der Reisepass der Bundesrepublik Deutschland ist nach dem in der
 Anlage 2 oder Anlage 2a abgedruckten Muster auszustellen. Für die
@@ -459,15 +459,8 @@ einzutragenden Daten gelten die formalen Anforderungen der Anlage 11.
 (2) Zur Änderung des Wohnortes kann ein Änderungsaufkleber nach dem in
 der Anlage 2b abgedruckten Muster verwendet werden.
 
-(3) Hat der Passinhaber eine elektronische Anmeldung nach § 23a des
-Bundesmeldegesetzes durchgeführt, wird ein Aufkleber nach Anlage 2c
-mit dem neuen Wohnort durch die Passbehörde auf dem Postweg an die
-Zuzugsanschrift der antragstellenden Person versendet. Der Passinhaber
-hat den Aufkleber unverzüglich nach Erhalt auf dem Pass auf dem für
-den Wohnort vorgesehenen Feld anzubringen.
-
-(4) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach
-dem in der Anlage 2d abgedruckten Muster verwendet werden.
+(3) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach
+dem in der Anlage 2c abgedruckten Muster verwendet werden.
 
 
 ### § 14 Muster des vorläufigen Reisepasses; Änderung von Daten
@@ -1517,22 +1510,10 @@ werden am unteren Rand mit der Seriennummer perforiert.
 ![bgbl1_2024_j01250_0460.jpg](bgbl1_2024_j01250_0460.jpg)
 
 
-### Anlage 2c Muster des Aufklebers zur Änderung des Wohnortes nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
-[Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNE003801130)
+### Anlage 2c Muster des Aufklebers zur Eintragung amtlicher Vermerke
+[Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNE003902129)
 
-(Fundstelle: BGBl. I 2021, 3684;
-bzgl. der einzelnen Änderungen vgl. Fußnote)
-
-
-*    *        ![bgbl1_2021_j3682-1_0020.jpg](bgbl1_2021_j3682-1_0020.jpg)
-
-
-
-
-### Anlage 2d Muster des Aufklebers zur Eintragung amtlicher Vermerke
-[Direktlink](https://www.gesetze-im-internet.de/passv_2007/BJNR238610007.html#BJNR238610007BJNE003901130)
-
-   (Fundstelle: BGBl. I 2021, 3685;
+(Fundstelle: BGBl. I 2021, 3685;
 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 

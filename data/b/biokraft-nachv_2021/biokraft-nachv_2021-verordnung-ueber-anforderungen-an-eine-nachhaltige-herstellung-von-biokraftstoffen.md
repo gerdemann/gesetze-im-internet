@@ -1042,7 +1042,7 @@ Massenbilanzsystem zu verwenden, das
         erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs
         oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen sollen,
         ist für jeden Output ein gesonderter Umrechnungsfaktor anzuwenden und
-        eine gesonderte Massenbilanz zugrunde zu legen und
+        eine gesonderte Massenbilanz zugrunde zu legen, und
 
 
 

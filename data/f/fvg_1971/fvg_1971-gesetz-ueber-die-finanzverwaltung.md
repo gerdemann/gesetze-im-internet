@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 4.4.2006 I 846, 1202;
 
 Zuletzt geändert durch
-:   Art. 4 G v. 26.5.2026 I Nr. 156
+:   Art. 5 G v. 8.12.2026 I Nr. 371
 
 
 ## Abschnitt I - Allgemeine Vorschriften

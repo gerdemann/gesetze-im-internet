@@ -1,5 +1,5 @@
 ---
-Title: Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr
+Title: Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung
   für telekommunikationsrechtliche Tätigkeiten
 jurabk: BMDVTKBGebV
 layout: default
@@ -8,7 +8,7 @@ slug: bmdvtkbgebv
 
 ---
 
-# Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr für telekommunikationsrechtliche Tätigkeiten (BMDVTKBGebV)
+# Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten (BMDVTKBGebV)
 
 Ausfertigungsdatum
 :   2023-12-20
@@ -17,12 +17,12 @@ Fundstelle
 :   BGBl I: 2024, Nr. 1
 
 Zuletzt geändert durch
-:   Art. 2 V v. 6.2.2025 I Nr. 32
+:   Art. 5 G v. 8.12.2026 I Nr. 372
 
 Stand: Die Anlage zu § 2 Absatz 1, Abschnitte 3 und 4 ist gem. § 6 Abs. 2 dieser V am 1.2.2024 in Kraft getreten
 
 ## Eingangsformel
-[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000100000)
+[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000101131)
 
 Auf Grund des § 22 Absatz 4 Satz 1 in Verbindung mit Absatz 1 Satz 2
 und 3 des Bundesgebührengesetzes vom 7. August 2013 (BGBl. I S. 3154)
@@ -30,7 +30,7 @@ verordnet das Bundesministerium für Digitales und Verkehr:
 
 
 ## § 1 Erhebung von Gebühren und Auslagen
-[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000202129)
+[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000203131)
 
 (1) Die Bundesnetzagentur, das Bundesamt für Sicherheit in der
 Informationstechnik und die oder der Bundesbeauftragte für den
@@ -65,24 +65,24 @@ aufgrund der folgenden Rechtsvorschriften erbracht werden:
     jeweils geltenden Fassung,
 
 
-5.  Vertrauensdienstegesetz vom 18. Juli 2017 (BGBl. I S. 2745), das durch
-    Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert
-    worden ist, in der jeweils geltenden Fassung,
+5.  Vertrauensdienstegesetz vom 18. Juli 2017 (BGBl. I S. 2745), das
+    zuletzt durch Artikel 3 des Gesetzes vom 8. Dezember 2026 (BGBl. 2026
+    I Nr. 372) geändert worden ist, in der jeweils geltenden Fassung,
 
 
 6.  Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz vom 23. Juni
-    2021 (BGBl. I S. 1982; 2022 I S. 1045), das zuletzt durch Artikel 8
-    des Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) geändert worden
-    ist,
+    2021 (BGBl. I S. 1982; 2022 I S. 1045), das zuletzt durch Artikel 7
+    des Gesetzes vom 8. Dezember 2026 (BGBl. 2026 I Nr. 372) geändert
+    worden ist, in der jeweils geltenden Fassung,
 
 
 7.  Einwilligungsverwaltungsverordnung vom 6. Februar 2025 (BGBl. 2025 I
     Nr. 32),
 
 
-8.  Amateurfunkgesetz vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt
-    durch Artikel 53 des Gesetzes vom 23. Juni 2021 (BGBl. I S. 1858)
-    geändert worden ist, in der jeweils geltenden Fassung,
+8.  Amateurfunkverordnung vom 15. Februar 2005 (BGBl. I S. 242), die
+    zuletzt durch Artikel 1 der Verordnung vom 27. Mai 2024 (BGBl. 2024 I
+    Nr. 175) geändert worden ist, in der jeweils geltenden Fassung.
 
 
 9.  Amateurfunkverordnung vom 15. Februar 2005 (BGBl. I S. 242), die
@@ -131,7 +131,7 @@ Umfang der eingeräumten Gebührenermäßigung entspricht.
 
 
 ## § 4 Gebührenbefreiung und -ermäßigung
-[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000500000)
+[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000501131)
 
 (1) Behörden und Organisationen mit Sicherheitsaufgaben sowie
 vergleichbare Organisationen sind, soweit nicht bereits nach § 8
@@ -142,13 +142,13 @@ individuell zurechenbare öffentliche Leistung zur Erfüllung ihrer
 Aufgaben benötigen, die ihnen aufgrund eines Gesetzes oder durch
 öffentlich-rechtliche Vereinbarung übertragen worden sind. Zuständig
 für die Feststellung der Vergleichbarkeit der Organisationen nach Satz
-1 ist das Bundesministerium des Innern und für Heimat. Satz 1 gilt
-auch für die in § 4 der Funkrichtlinie Digitalfunk BOS –
-Anerkennungsrichtlinie – vom 7. Juli 2021 (GMBl S. 999) oder in § 4
-der Bestimmungen für Frequenzzuteilungen zur Nutzung für das Betreiben
-von Funkanlagen der Behörden und Organisationen mit
-Sicherheitsaufgaben (BOS) – BOS-Funkrichtlinie – vom 7. September 2009
-(GMBl S. 803) in der jeweils geltenden Fassung genannten Berechtigten.
+1 ist das Bundesministerium des Innern. Satz 1 gilt auch für die in §
+4 der Funkrichtlinie Digitalfunk BOS – Anerkennungsrichtlinie – vom 7.
+Juli 2021 (GMBl S. 999) oder in § 4 der Bestimmungen für
+Frequenzzuteilungen zur Nutzung für das Betreiben von Funkanlagen der
+Behörden und Organisationen mit Sicherheitsaufgaben (BOS) – BOS-
+Funkrichtlinie – vom 7. September 2009 (GMBl S. 803) in der jeweils
+geltenden Fassung genannten Berechtigten.
 
 (2) Die Gebührenfreiheit tritt nicht ein, sofern die in Absatz 1
 Genannten berechtigt sind, die ohne die Gebührenbefreiung zu
@@ -159,16 +159,16 @@ Angaben von Amts wegen zu machen.
 (3) Individuell zurechenbare öffentliche Leistungen nach der Anlage
 Abschnitt 1 Unterabschnitt 3 Nummer 3.1 bis 3.11 werden im Einzelfall
 gebührenfrei erbracht, sofern das Bundesministerium für Wirtschaft und
-Klimaschutz im Rahmen seiner Zuständigkeit feststellt, dass für die
+Energie im Rahmen seiner Zuständigkeit feststellt, dass für die
 Erbringung dieser Leistungen ein besonderes öffentliches Interesse
 vorliegt. Die Beteiligung des Bundesministeriums der Finanzen stellt
-das Bundesministerium für Wirtschaft und Klimaschutz sicher.
+das Bundesministerium für Wirtschaft und Energie sicher.
 
 
 ## § 5 Zeitgebühr
-[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000601129)
+[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000602131)
 
-Für den Zeitaufwand von Verwaltungsbeschäftigten der
+(1) Für den Zeitaufwand von Verwaltungsbeschäftigten der
 Bundesnetzagentur, des Bundesamtes für Sicherheit in der
 Informationstechnik und der oder des Bundesbeauftragten für den
 Datenschutz und die Informationsfreiheit des mittleren, gehobenen und
@@ -177,6 +177,12 @@ Abschnitt 1 Nummer 1 der Allgemeinen Gebührenverordnung vom 11.
 Februar 2015 (BGBl. I S. 130), die zuletzt durch Artikel 1 der
 Verordnung vom 11. Februar 2021 (BGBl. I S. 204) geändert worden ist,
 in der jeweils geltenden Fassung.
+
+(2) Für den Einsatz von besonderen Sachmitteln der Bundesnetzagentur
+gilt § 5 Absatz 2 der Besonderen Gebührenverordnung des
+Bundesministeriums für Wirtschaft und Energie für individuell
+zurechenbare öffentliche Leistungen der Bundesnetzagentur, in der
+jeweils geltenden Fassung, entsprechend.
 
 
 ## § 6 Übergangsvorschrift
@@ -203,7 +209,7 @@ Februar 2024 in Kraft.
 (zu § 2 Absatz 1)
 
 ## Anlage Gebühren- und Auslagenverzeichnis
-[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000806129)
+[Direktlink](https://www.gesetze-im-internet.de/bmdvtkbgebv/BJNR0010A0024.html#BJNR0010A0024BJNE000807131)
 
 (Fundstelle: BGBl. 2024 I Nr. 1, S. 4 - 12; bzgl. der einzelnen
 Änderungen vgl. Fußnote)
@@ -1370,7 +1376,7 @@ Vertrauensdienstegesetz (VDG)
 *    *   2
 
     *   Beaufsichtigung qualifizierter Vertrauensdiensteanbieter und der von
-        ihnen erbrachten qualifizierten Vertrauensdienste nach Artikel 17
+        ihnen erbrachten qualifizierten Vertrauensdienste nach Artikel 46b
         Absatz 3 Buchstabe a, Absatz 4 der Verordnung (EU) Nr. 910/2014 in
         Verbindung mit § 4 Absatz 2 VDG
 
@@ -1380,8 +1386,9 @@ Vertrauensdienstegesetz (VDG)
 *    *   3
 
     *   Durchführung von Aufsichtsmaßnahmen in Bezug auf nichtqualifizierte
-        Vertrauensdiensteanbieter nach Artikel 17 Absatz 3 Buchstabe b, Absatz
-        4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz 2 VDG
+        Vertrauensdiensteanbieter nach Artikel 46b Absatz 3 Buchstabe b,
+        Absatz 4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz
+        2 VDG
 
     *   nach Zeitaufwand
 

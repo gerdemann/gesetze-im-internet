@@ -21,7 +21,7 @@ Neugefasst durch
 :   Bek. v. 28.2.2005 I 487;
 
 Zuletzt geändert durch
-:   Art. 10 G v. 26.5.2026 I Nr. 156
+:   Art. 7 G v. 8.12.2026 I Nr. 371
 
 
 ## Abschnitt 1 - Grundsätze der Datenübermittlung

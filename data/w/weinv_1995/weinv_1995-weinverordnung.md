@@ -19,10 +19,7 @@ Neugefasst durch
 :   Bek. v. 21.4.2009 I 827;
 
 Zuletzt geändert durch
-:   Art. 6 V v. 24.6.2024 I Nr. 215
-
-Änderung durch
-:   Art. 2 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 2 V v. 24.8.2026 I Nr. 243
 
 Diese Verordnung dient der Umsetzung folgender Richtlinien für
 Erzeugnisse des Weinsektors:

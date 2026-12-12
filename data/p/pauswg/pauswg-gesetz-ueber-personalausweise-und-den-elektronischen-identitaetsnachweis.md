@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2009, 1346
 
 Zuletzt geändert durch
-:   Art. 3 G v. 16.7.2026 I Nr. 213
+:   Art. 11 G v. 8.12.2026 I Nr. 372
 
 
 ## Abschnitt 1 - Allgemeine Vorschriften
@@ -405,10 +405,15 @@ nach § 18.
 
 
 ### § 6 Gültigkeitsdauer des Ausweises; vorzeitige Beantragung; räumliche Beschränkungen
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE000703130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE000704129)
 
 (1) Personalausweise werden für eine Gültigkeitsdauer von zehn Jahren
-ausgestellt.
+ausgestellt. Ausnahmsweise kann ein Personalausweis nach Ablauf der
+angegebenen Gültigkeit weiterverwendet werden, wenn die Person bei
+Beantragung des Personalausweises 70 Jahre oder älter war. Die
+betreffende Person genügt damit ihrer Ausweispflicht nach § 1 Absatz 1
+Satz 1. Eine Weiterverwendung des elektronischen Identitätsnachweises
+nach Ablauf der angegebenen Gültigkeit ist ausgeschlossen.
 
 (2) Vor Ablauf der Gültigkeit eines Personalausweises kann ein neuer
 Personalausweis beantragt werden, wenn ein berechtigtes Interesse an
@@ -497,7 +502,7 @@ zuständig.
 
 
 ### § 7 Sachliche Zuständigkeit
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE000803116)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE000804129)
 
 (1) Für Ausweisangelegenheiten in Deutschland sind die von den Ländern
 bestimmten Behörden zuständig (Personalausweisbehörden).
@@ -521,6 +526,13 @@ elektronischen Speicher- und Verarbeitungsmedium des Personalausweises
 auf ein elektronisches Speicher- und Verarbeitungsmedium in einem
 mobilen Endgerät nach § 10a Absatz 1 sowie für die Auskunft nach § 10a
 Absatz 5 ist der Ausweishersteller zuständig.
+
+(3c) Für die Übermittlung von Daten aus dem elektronischen Speicher-
+und Verarbeitungsmedium des Personalausweises in eine Europäische
+Brieftasche für die Digitale Identität gemäß der Verordnung (EU) Nr.
+910/2014 sind die nach § 2 Absatz 2 Satz 1 Nummer 1 Buchstabe f des
+Gesetzes über die Europäische Brieftasche für die Digitale Identität
+benannten Stellen zuständig.
 
 (4) Für die Erteilung und Aufhebung von Berechtigungen nach § 21 ist
 die Vergabestelle für Berechtigungszertifikate nach § 4 Abs. 3
@@ -699,20 +711,20 @@ bis 3 sowie die Absätze 4 und 5 gelten entsprechend.
 
 
 ### § 10 Einschaltung, Sperrung und Entsperrung der Funktion des elektronischen Identitätsnachweises mit dem Personalausweis
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE001105130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE001106129)
 
 (1) Der Personalausweis wird mit einer Funktion zum elektronischen
 Identitätsnachweis nach § 18 ausgegeben.
 
 (2) Der Ausweishersteller schaltet die Funktion aus, wenn die
-antragstellende Person zum Zeitpunkt der Antragstellung noch nicht 16
+antragstellende Person zum Zeitpunkt der Antragstellung noch nicht 13
 Jahre alt ist.
 
 (3) Auf Antrag des Ausweisinhabers und unter Vorlage des
 Personalausweises kann ein ausgeschalteter elektronischer
 Identitätsnachweis während der Gültigkeitsdauer des Personalausweises
 eingeschaltet werden, wenn der Ausweisinhaber zum Zeitpunkt der
-Antragstellung bereits 16 Jahre alt ist.
+Antragstellung bereits 13 Jahre alt ist.
 
 (3a) Das Bundesministerium des Innern und für Heimat soll nach Prüfung
 durch das Bundesamt für Sicherheit in der Informationstechnik für
@@ -1024,9 +1036,9 @@ auslesen und unter den Voraussetzungen des § 16 Absatz 2 speichern. §
 
 
 ### § 18 Elektronischer Identitätsnachweis
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE001906130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE001907129)
 
-(1) Der Personalausweisinhaber, der mindestens 16 Jahre alt ist, kann
+(1) Der Personalausweisinhaber, der mindestens 13 Jahre alt ist, kann
 den elektronischen Identitätsnachweis dazu verwenden, seine Identität
 gegenüber öffentlichen und nichtöffentlichen Stellen elektronisch
 nachzuweisen. Dies gilt auch dann, wenn er für eine andere Person, ein
@@ -1362,7 +1374,7 @@ unzulässig.
 
 
 ### § 20a Hoheitliche Berechtigungszertifikate
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE004400360)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE004401129)
 
 (1) Zur Identitätsfeststellung berechtigte Behörden erhalten
 hoheitliche Berechtigungszertifikate, die ausschließlich für die
@@ -1377,6 +1389,13 @@ Ausweishersteller jeweils zugewiesenen Zuständigkeiten.
 (3) Das Bundesamt für Sicherheit in der Informationstechnik erhält
 hoheitliche Berechtigungszertifikate zur Qualitätssicherung anhand von
 Testausweisen.
+
+(4) Die nach § 2 Absatz 2 Satz 1 Nummer 1 Buchstabe f des Gesetzes
+über die Europäische Brieftasche für die Digitale Identität benannten
+Stellen erhalten hoheitliche Berechtigungszertifikate. Umfang und
+Inhalt der hoheitlichen Berechtigungszertifikate bestimmen sich nach
+den in § 20 Absatz 1 des Gesetzes über die Europäische Brieftasche für
+die Digitale Identität zugewiesenen Aufgaben.
 
 
 ### § 21 Berechtigungen für Diensteanbieter
@@ -1604,7 +1623,7 @@ biometrischen Daten speichern. Absatz 4 gilt entsprechend.
 
 
 ### § 24 Verwendung im Personalausweisregister gespeicherter Daten
-[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE002504130)
+[Direktlink](https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html#BJNR134610009BJNE002506129)
 
 (1) Die Personalausweisbehörden dürfen personenbezogene Daten nur nach
 Maßgabe dieses Gesetzes, anderer Gesetze oder Rechtsverordnungen
@@ -1614,8 +1633,7 @@ erheben oder verwenden.
 automatisierten Verfahren Daten des Personalausweisregisters
 übermitteln oder Daten aus Personalausweisregistern, die in
 Zuständigkeit anderer Personalausweisbehörden geführt werden, abrufen,
-sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist. Dies
-gilt nicht für biometrische Daten.
+sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist.
 
 (2) Die Personalausweisbehörden dürfen anderen Behörden auf deren
 Ersuchen Daten aus dem Personalausweisregister übermitteln, wenn
